@@ -1,0 +1,5 @@
+videos/**/*.mp4
+videos/**/*.wav
+videos/**/seg/
+videos/**/stills/
+.work/
