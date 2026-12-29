@@ -106,3 +106,12 @@ function text(ctx, str, x, y, size, fill = '#fff', stroke = INK, sw = 0, font = 
   if (sw) { ctx.lineWidth = sw; ctx.strokeStyle = stroke; ctx.lineJoin = 'round'; ctx.strokeText(str, x, y); }
   ctx.fillStyle = fill; ctx.fillText(str, x, y);
 }
+
+// Draws draw(c) on its own layer and blurs that layer once. Setting ctx.filter around a whole scene blurs every
+// single path instead, which takes seconds a frame without a GPU. The sharp copy underneath keeps the edges opaque.
+function blurLayer(ctx, px, draw) {
+  const cv = document.createElement('canvas'); cv.width = ctx.canvas.width; cv.height = ctx.canvas.height;
+  const c = cv.getContext('2d'); c.setTransform(ctx.getTransform()); draw(c);
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.drawImage(cv, 0, 0); ctx.filter = `blur(${px}px)`; ctx.drawImage(cv, 0, 0); ctx.restore();
+}
