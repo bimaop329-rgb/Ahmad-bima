@@ -3,3 +3,4 @@ videos/**/*.wav
 videos/**/seg/
 videos/**/stills/
 .work/
+videos/**/voices/
