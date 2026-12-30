@@ -11,3 +11,4 @@ Videos are made with the skills in `animation-skills/` (third-party, MIT), linke
 - `videos/grandma-hands` is the quality bar for new videos: cartoon cast (`web/toon.js`) on real 3D sets rendered once in Blender (`sets3d/sets.py`, plates in `web/plates/`, no need to re-render unless a set changes).
 - Blender for sets: `python3 -m venv <scratch>/bl && <scratch>/bl/bin/pip install bpy==5.2.6` (about 400 MB, keep it out of the repo). CPU only: 0.5 to 5 min a plate, so preview at scale 0.3 first.
 - Never show a single bare 3D finger on its own: show neighbouring fingers or a whole hand.
+- Final sound: use `alimiter` at 192 kHz plus `lowpass=f=15000` (see `videos/crispy-fries/youtube.md`). A plain limiter leaves crunch sounds peaking above 0 dBFS after AAC, which distorts.
