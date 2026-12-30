@@ -183,6 +183,6 @@ const LAB = (ctx, cam) => plate(ctx, 'lab', cam, .9), labFg = ctx => ctx.drawIma
   const g = 56.35, s = hit(t, g, 24), k = Math.max(0, t - g), sw = t > g ? Math.sin(k * 9) * .22 * Math.exp(-k * 1.6) : 0, cam = camK(t, [[56.05, 540, 960, 1.0], [57.7, 540, 980, 1.14]]); cam.x += s[0]; cam.y += s[1]; plate(ctx, 'line', cam); const LY = 795, dy = kf(t, [[56.05, -1500], [g, 0, x => x]]);
   for (const [x, c] of [[95, '#ffcf3f'], [985, '#4fb6e8']]) tee(ctx, x, LY + 4, 1.2, c, Math.sin(t * 2.4 + x) * .1 + sw);
   ctx.save(); ctx.translate(540, LY + dy); ctx.rotate(sw); ctx.translate(-540, -LY);
-  toon(ctx, { x: 540, y: LY + 890, s: 900, who: BOY, t, shadow: false, cape: '#e23b3b', fright: .2, armLen: 1.35, arms: { L: { ik: [-.25, -.965], bend: -1 }, R: { ik: [.25, -.965], bend: -1 } }, legs: { L: [.15 + sw * 2, -.1], R: [.15 - sw * 2, -.1] }, face: k > .45 ? { eyes: 'happy', mouth: 'grin' } : { eyes: 'wide', mouth: 'teeth', browUp: 1 } }); ctx.restore();
+  toon(ctx, { x: 540, y: LY + 788, s: 900, who: BOY, t, shadow: false, cape: '#e23b3b', fright: .2, armLen: 1.5, armsFront: true, arms: { L: { ik: [-.215, -.87], bend: -1 }, R: { ik: [.215, -.87], bend: -1 } }, legs: { L: [.15 + sw * 2, -.1], R: [.15 - sw * 2, -.1] }, face: k > .45 ? { eyes: 'happy', mouth: 'grin' } : { eyes: 'wide', mouth: 'teeth', browUp: 1 } }); ctx.restore();
   hen(ctx, 830, 1640, 1.0, t, { flip: -1, look: -.4, wide: true }); if (k > .5) for (const [x, y, d] of [[210, 640, 0], [860, 620, .1]]) sparkle(ctx, x, y, 80, at(t, g + .55 + d, .15));
 });
