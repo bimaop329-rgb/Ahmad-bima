@@ -126,7 +126,7 @@ S_(sparkle_sfx(), 47.0, .6); S_(thud(70, .35), 47.0, .7); S_(chime(1046, 1.0), 4
 S_(pop(700), 48.35, .5); S_(pop(420), 49.2, .5); S_(clang(240, .6), 50.0, .35)
 for k in range(5): S_(bp(rng.standard_normal(int(.12 * SR)), 300, 1100) * np.hanning(int(.12 * SR)), 50.1 + k * .2, .3)
 S_(whoosh(.4), 52.05, .5); S_(clang(330, .9), 52.25, .3); S_(thud(65, .4), 52.25, .8)
-S_(squish(), 54.75, .7); S_(slide(300, 1700, .7), 54.95, .8); S_(whoosh(.7), 54.95, .7); S_(cluck(720, 5), 55.1, .45)
+S_(squish(), 55.24, .5); S_(slide(300, 1700, .6), 55.38, .8); S_(whoosh(.6), 55.4, .7); S_(cluck(720, 4), 55.5, .45)
 S_(slide(1700, 500, .3), 56.05, .4); S_(thud(80, .4), 56.35, .9); S_(boing(200, .8), 56.36, .6); S_(sparkle_sfx(), 56.9, .5)
 
 # ---------------- music (procedural sea-shanty jig, D minor, 6/8) ----------------

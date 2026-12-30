@@ -171,8 +171,8 @@ const LAB = (ctx, cam) => plate(ctx, 'lab', cam, .9), labFg = ctx => ctx.drawIma
 });
 // 19 his feet do not
 /* SHOTS.push */ shot(53.5, 56.05, 'whip', (ctx, lt, t) => {
-  const slip = 54.95, k = t - slip, f = k > 0, s = hit(t, slip, 30), cam = camK(t, [[53.5, 540, 930, 1.12], [54.3, 540, 940, 1.14], [54.55, 470, 1390, 1.75, easeOut], [54.93, 470, 1390, 1.8], [55.1, 540, 940, 1.0, easeOut], [56.05, 540, 930, 1.0]]); cam.x += s[0]; cam.y += s[1]; plate(ctx, 'low', cam);
-  const X = 540, Y = 1690, S = 960, st = kf(t, [[54.5, 0], [54.9, 1]]);
+  const slip = 55.32, k = t - slip, f = k > 0, s = hit(t, slip, 30), cam = camK(t, [[53.5, 540, 930, 1.12], [54.3, 540, 940, 1.14], [54.55, 470, 1390, 1.75, easeOut], [55.3, 470, 1390, 1.82], [55.46, 540, 940, 1.0, easeOut], [56.05, 540, 930, 1.0]]); cam.x += s[0]; cam.y += s[1]; plate(ctx, 'low', cam);
+  const X = 540, Y = 1690, S = 960, st = kf(t, [[54.7, 0], [55.25, 1]]);
   toon(ctx, { x: 905, y: 1640, s: 760, who: GRAN, t, arms: f ? { L: [1.3, 1.2], R: [1.3, 1.2] } : { L: [.8, -2.1], R: [.8, -2.1] }, hands: f ? 'open' : 'fist', face: { eyes: f ? 'wide' : 'smug', look: [-1, f ? -1 : .2], mouth: f ? 'o' : 'smirk', browUp: f ? 1.4 : 0 } });
   if (!f) { soap(ctx, X - 95, Y - 8, .95, 0); toon(ctx, { x: X, y: Y, s: S, who: BOY, t, cape: '#e23b3b', arms: UP(-.04), hands: 'open', wr: 1, handS: .25, legs: { L: [.12 + st * .16, -.05 - Math.sin(st * Math.PI) * .9], R: [.12, -.04] }, face: { eyes: 'happy', mouth: 'grin' } }); }
   else { const yy = Y - 2350 * k + 380 * k * k; toon(ctx, { x: X - 130 * k, y: yy, s: S * (1 - k * .25), sy: Y, sk: Math.max(0, 1 - k * 1.4), who: BOY, t, cape: '#e23b3b', rot: -k * 9, fright: .4, arms: { L: [2.2 + Math.sin(t * 40) * .4, .2], R: [2.2 - Math.sin(t * 40) * .4, .2] }, hands: 'open', wr: 1, handS: .25, legs: { L: [1.1, -.5], R: [.8, -.9] }, face: { eyes: 'wide', mouth: 'o', browUp: 1.5 } }); soap(ctx, X - 95 - k * 1500, Y - 20 - k * 320, .95, -k * 12); for (let i = 0; i < 3; i++) puff(ctx, X - 120 + i * 110, Y - 10 - k * 60, 80 + k * 90, t, '#f4f8ef', 4 + i, 1 - at(t, slip + .1, .5)); if (k < .3) speed(ctx, 1 - k / .3); }
