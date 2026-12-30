@@ -158,7 +158,7 @@ const LAB = (ctx, cam) => plate(ctx, 'lab', cam, .9), labFg = ctx => ctx.drawIma
 // 17 still arguing
 /* SHOTS.push */ shot(48.2, 51.2, 'whip', (ctx, lt, t) => {
   const arg = t > 50.0, j = Math.sin(t * 10), cam = camK(t, [[48.2, 540, 980, 1.0], [49.9, 540, 980, 1.05], [50.1, 540, 950, 1.16, easeOut], [51.2, 540, 950, 1.2]], arg ? 12 : 5); LAB(ctx, cam);
-  for (const [x, who, sd, ph] of [[270, DOCT, 1, 0], [810, DOC2, -1, 1]]) { const up = arg && (ph ? j > 0 : j < 0); toon(ctx, { x: x + (arg ? sd * 34 : 0), y: 1560, s: 900, who, t, ph, flip: sd, shadow: false, lean: arg ? .06 + (up ? .04 : 0) : 0, talk: up, skin: arg ? mix(CREAM, '#ff8a75', .5) : undefined, arms: { L: [.5, -.3], R: { ik: [arg ? .27 : .12, arg ? -.62 + (up ? -.05 : 0) : -.5], bend: arg ? 1 : 1 } }, hands: { R: 'point' }, face: { eyes: 'normal', look: [1, 0], mouth: 'teeth', browAng: arg ? .5 : 0 } }, 'lab'); }
+  for (const [x, who, sd, ph] of [[270, DOCT, 1, 0], [810, DOC2, -1, 1]]) { const up = arg && (ph ? j > 0 : j < 0); toon(ctx, { x: x + (arg ? sd * 34 : 0), y: 1560, s: 900, who, t, ph, flip: sd, shadow: false, lean: arg ? .06 + (up ? .04 : 0) : 0, talk: up, skin: arg ? '#ffb39f' : undefined, arms: { L: [.5, -.3], R: { ik: [arg ? .27 : .12, arg ? -.62 + (up ? -.05 : 0) : -.5], bend: arg ? 1 : 1 } }, hands: { R: 'point' }, face: { eyes: 'normal', look: [1, 0], mouth: 'teeth', browAng: arg ? .5 : 0 } }, 'lab'); }
   labFg(ctx); hen(ctx, 545, 1245, .85, t, { look: j * .25, wide: arg, flip: j > 0 ? 1 : -1 });
   label(ctx, 'IT HELPS!', 290, 530, 62, '#fff', '#1d8a55', -.04 + (arg ? j * .02 : 0), popIn(t, 48.35)); label(ctx, 'NO DIFFERENCE!', 740, 400, 58, '#fff', '#d2322a', .04 - (arg ? j * .02 : 0), popIn(t, 49.2));
 });
