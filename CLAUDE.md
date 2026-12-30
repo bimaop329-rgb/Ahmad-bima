@@ -8,3 +8,6 @@ Videos are made with the skills in `animation-skills/` (third-party, MIT), linke
 - Put each video in `videos/<name>/`. Commit its source; rendered mp4s are gitignored, so send them to the user.
 - Never set `ctx.filter = 'blur(..)'` around a whole scene in stick-figure shots: there is no GPU, and it takes 12 s a frame. Use `blurLayer(ctx, px, c => {...})` from `web/lib.js` (our addition to the kit).
 - `make.sh` counts scenes by lines containing `SHOTS.push` in `web/shots.js`. Scenes added through a helper need that text in a comment on their line, or they are silently not rendered. Check that `seg/` holds every shot.
+- `videos/grandma-hands` is the quality bar for new videos: cartoon cast (`web/toon.js`) on real 3D sets rendered once in Blender (`sets3d/sets.py`, plates in `web/plates/`, no need to re-render unless a set changes).
+- Blender for sets: `python3 -m venv <scratch>/bl && <scratch>/bl/bin/pip install bpy==5.2.6` (about 400 MB, keep it out of the repo). CPU only: 0.5 to 5 min a plate, so preview at scale 0.3 first.
+- Never show a single bare 3D finger on its own: show neighbouring fingers or a whole hand.
