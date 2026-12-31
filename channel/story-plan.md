@@ -1,5 +1,5 @@
 # MIDNIGHT LAUNDRY (working title)
-An animated story series for teens and up, 8 to 12 minutes an episode.
+Animated stand-alone stories for teens and up, 8 to 12 minutes each.
 
 **In one line:** Tobi fails at everything. But every time he fails, his mum's laundry shop takes off into space.
 
@@ -18,30 +18,19 @@ This gives him a reason to be scared of failing AND a reason to need it. No port
 - **Kemi:** best friend. Good at everything Tobi is bad at. Becomes his rival.
 - **The Grey:** worlds where everyone stopped trying lose their colour. It is spreading, and it is heading for Earth.
 
-## The big secrets (one answer opens the next question)
-1. Why does the shop fly?
-2. Who used it before Tobi? There is an old jacket in machine 9.
-3. Mum did. She was the greatest traveller of all, and she gave it up to raise him.
-4. What did she run from? The Grey. She failed once and never tried again.
-5. Where is Right, the other sock? With the person who is spreading The Grey.
+## Format (user's decision, 31 Dec 2026): NOT a series
+Every video is its own full story. Same characters, new idea, clear ending. No "part 2", and nothing you must have seen before. Tobi's age can change from video to video.
 
-## Tobi's life
-| Season | Age | Real life | Space | How it ends |
-|---|---|---|---|---|
-| 1 | 10 | Worst in class, shop may close | Learns the rule, meets Lefty | Finds Mum's name inside machine 9 |
-| 2 | 13 | Fights with Mum, loses Kemi | Goes too far, comes home a year late | The Grey reaches his street |
-| 3 | 16 | Gets famous fast, stops being kind | Wins everything, so the shop will not fly | He must choose to fail |
-| 4 | 20 | Has nothing left but the shop | Goes to face The Grey | Greatness: not winning, but getting everyone else to try again |
+## First video ideas (each understood in one second)
+| Title | Real life | Space |
+|---|---|---|
+| What If Failing One Exam Sent You to Another Planet? | Maths exam | Planet of living numbers |
+| What If Every Lie You Told Came Alive? | Lying to Mum | Lies hunt you |
+| What If You Won a Race Nobody Comes Back From? | Always last on sports day | The race at the end of space |
+| What If You Could Sell Your Worst Memory? | One awful day at school | A market that buys memories |
+| What If You Were Lost in Space for 10 Years and Home Only Waited 1 Night? | Running away from home | Growing up alone out there |
 
-## Season 1 episodes (each one works alone)
-| # | Title | He fails at | World |
-|---|---|---|---|
-| 1 | He Failed One Exam and His House Left Earth | A maths exam | A planet where numbers are alive and one is missing |
-| 2 | He Got Lost on a Planet Where Nobody Can Lie | Telling Mum the truth | Every lie becomes a creature that follows you |
-| 3 | The Slowest Boy in the Fastest Race in Space | Sports day | A race where the winners never come back |
-| 4 | He Had One Friend. Then He Sold Him. | Standing up for Kemi | A market that buys memories |
-| 5 | The Planet That Gave Up | Quits for good | First sight of The Grey |
-| 6 | What Mum Hid in Machine 9 | Saving the shop | Mum's old route |
+Do not use "10 years of training" stories: that is Mikoif's signature.
 
 ## Shape of every episode
 1. First 15 seconds: the worst moment, then "ten hours earlier"
@@ -50,7 +39,7 @@ This gives him a reason to be scared of failing AND a reason to need it. No port
 4. He tries, and makes it worse
 5. He nearly gives up. The real lesson from home helps him
 6. Home again, but something is different
-7. Last 10 seconds: one new clue about the big secret
+7. A real ending, then one last joke or surprise
 
 ## Rules for ourselves
 - A new viewer must understand any episode on its own.
@@ -80,3 +69,6 @@ This gives him a reason to be scared of failing AND a reason to need it. No port
 > MUM: Fold the towels, Tobi.
 >
 > VOICE: She goes to bed. He sits there. Midnight. And machine 9, which has been broken since before he was born... switches on.
+
+## Animation style
+3D characters drawn to look 2D: two flat tones, one hard shadow, rim light, thick black outlines. Working test in `videos/style-test/` (three.js, `toon3d.js` holds the look). About 0.3 s a frame at 1920x1080 in the cloud container, with three render processes at once.
