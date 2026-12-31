@@ -4,7 +4,7 @@ def walkb(a, b, line, g=.06, st=.30): [pizz(line[i % len(line)], a + i * st, g) 
 def bird(at, f, g, pan):
     for k in range(r.integers(2, 5)): t = T(.09); x = np.sin(tau * np.cumsum(f * (1 + .16 * np.sin(t / .09 * 3.1 + k))) / SR) * np.hanning(len(t)); put(fx, x, at + k * .13, g, pan); put(wet, x, at + k * .13, g * .6, pan)
 air(-.2, 12.4, 300, 1400, .022); [bird(a, r.uniform(2600, 4300), r.uniform(.010, .022), r.uniform(-.8, .8)) for a in (.3, 1.1, 2.2, 3.3, 5.0, 6.6, 8.8, 10.2, 11.2)]
-chord(-.2, 3.0, (43, 50, 55, 59), .4, 1200, None, .2); chord(3.0, 5.6, (48, 52, 55, 60), .36, 1100); walkb(0, 4.4, (67, 62, 71, 62, 69, 62, 74, 66), .075); [step(.41 * i + .2, .8, -.2) for i in range(7)]
+chord(-.2, 3.0, (43, 50, 55, 59), .4, 1200, None, .2); chord(3.0, 5.6, (48, 52, 55, 60), .36, 1100); walkb(0, 4.4, (67, 62, 71, 62, 69, 62, 74, 66), .075); [step(.66 * i + .06, .8, -.2) for i in range(5)]
 [step(a, .5, .2) for a in (3.45,)]; steel(4.03, .05, 620); snap(4.03, 700, 3500, 90, .06); creak(4.75, .85, .032, 90, 150); creak(5.7, .6, .036, 110, 230); chord(4.7, 6.5, (38, 45, 50, 53), .42, 900, (.4, 1.4), .3, .02)
 at = 6.98
 for n in (6, 5, 4):  # the brother laughs

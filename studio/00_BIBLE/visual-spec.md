@@ -18,7 +18,7 @@ Empty surface = part of the picture without any detail, in windows of 9 x 9 pixe
 | All eight references | 5 to 48% | 15 to 46 |
 | Our classroom, street, kitchen (One Undo a Day) | 49, 56 and 72% | 8 to 14 |
 | Our sports hall | 38% (the crowd fills it) | 0 |
-| **The new yard** | see `tests/yard/` | |
+| **The new yard** (four cameras, full quality) | 1, 9, 10, 20% | 12 to 44 |
 
 1. **Surfaces**: one flat colour a wall. No grain, no worn paint, no separate boards or stones.
 2. **Shapes**: razor-sharp box edges. Real things have round edges that catch light.
@@ -81,4 +81,4 @@ How they become one picture (`engine/plate.js`): each place is rendered twice, w
 | 5 | Storyboard of Laughed At, frame by frame, with these assets | the owner's yes |
 | 6 | The film, scene by scene | |
 
-Time for one 11-minute film (estimate): 8 to 10 places, 100 to 150 cameras at about 5 minutes = 8 to 13 hours of rendering in the background, plus about 3 hours for the people, over several sessions.
+Time for one 11-minute film (estimate): 8 to 10 places, 100 to 150 cameras at about 5 minutes = 8 to 13 hours of rendering in the background, plus about 9 to 10 hours for the people and the film itself (measured: 1.75 s a frame, 19,800 frames). Together about 18 to 23 hours, over several sessions.
