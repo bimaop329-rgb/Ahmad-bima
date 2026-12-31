@@ -28,6 +28,8 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-023 | Voice and sound follow the reference channels; the earlier, nearly empty sound is dropped. Our voice is a stock voice in that style, never a copy of a real person | "i dont like the sound as before study the other channels sounds and voice thats the one we will use" | 31 Dec 2026 |
 | D-024 | The hero has three thin curled strands of hair, and clothes in the style of the reference stick man (short-sleeved shirt, torn short trousers, bare feet). The shirt can be black; the rest of the outfit is left to us | "my character shoild have three strands of hair similar to the stickman and my character should have a type of cloth like this the shirt can be black choose what best for his outfit" | 31 Dec 2026 |
 | D-025 | Hair: the first strand style, but shorter. The short tight curls are kept as his hair when he is a baby | "the hair is too long and not curly enough"; then, about the short curls: "nah the formal style is better is just that it is too long this is too short he looks like a baby this can be his baby hairr instead" | 31 Dec 2026 |
+| D-026 | Now: work on scripts, in the kind of the three videos and with the kind of thumbnails the owner sent (one impossible act, a huge number, a calm hero, a screaming bystander) | "good lets just work on scripts now. the pictures are the type of thumbnails we should go for and the videos are the type of videos we should go for based on the script" | 31 Dec 2026 |
+| D-027 | Movement must improve drastically, every movement; study Miko and Toi | "we still need to drastically improve movement every movement possible cause the long form will be similar to the videos i sent you" | 31 Dec 2026 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -52,6 +54,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-018 | Second version of One Undo a Day in the new clean look: cartoon bodies, soft-lit rooms, movement layer | `engine/people/toonbody.js`, `engine/life.js`, `tests/undo/` |
 | P-019 | New sound of One Undo a Day: mixed stock narrator, strings and piano under every scene, fuller effects, 64 s | `00_BIBLE/study-sound.md`, `tests/undo/voice.py`, `tests/undo/sound.py` |
 | P-020 | Hero CHAR_TOBI_v08: three curled strands, black T-shirt with a small gold star, torn blue trousers, red wristband, bare feet | `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v08.jpg`, `tests/undo/` |
+| P-021 | First full long-form script: Laughed At, about 11 minutes, stick men only | `04_STORY_IDEAS/IDEA_012_laughed-at.md`, `05_SCRIPTS/laughed-at/` |
 | P-010 | Supporting people: his mother, the keeper, the lamp people v02 | `01_CHARACTERS/supporting-people_v01.jpg` |
 
 ## Studio's own working choices (small, can be changed freely)
