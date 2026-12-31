@@ -97,3 +97,5 @@ Poppins Bold, off-white, small, only for a time or place the story needs.
 - **Smoke:** `engine/smoke.js`, drawn puffs with a light and a dark side. Keep it behind or below faces.
 - **Audience:** `engine/fans.js`, 24 people in 12 poses. They watch, tense up, gasp and go wild on cue.
 - **Quiet before the big hit:** take the sound and the colour away for about a second first.
+- **Less is more** (the owner on sumo version 1: "the sounds and effects are too much"): impact drawings only on the one or two biggest hits of a scene, no speed lines, small smoke, light shaking.
+- **Sound:** the voice is clearly on top, everything else about 12 dB lower. One sound for each moment that matters, a soft room, and real silence. No drums or music under every line.
