@@ -18,6 +18,9 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-013 | The animation look is exactly that of Mikoif's impostor video (video and ten screenshots): cel-shaded 3D people, ink lines, detailed rich-coloured sets. Replaces the "muted" part of D-004 where they differ | "this is the exact animation i want" | 31 Dec 2026 |
 | D-014 | The main character is a flat stick man among them, made different from Mikoif's | "you can diffrentiate the main character ... the main character should be a stick man like this" | 31 Dec 2026 |
 | D-015 | Human characters move with the first skill's people system (`zach-d-films`: joint names and poses) | "use my skill from the first file i send to get the animation for the human charracters" | 31 Dec 2026 |
+| D-016 | The movement must match the "Entire Life Under a CURSE" recording, at that quality | "i want my animation to be exactly like this" | 31 Dec 2026 |
+| D-017 | Thumbnails like the channel page they sent: huge hero with a strong face, glossy, bright, one shocking thing, a very short sign | "the picture is an example of the type of thumbnails i want for my videos" | 31 Dec 2026 |
+| D-018 | Videos are 10 to 15 minutes long. Replaces P-007 | "how long will it take to make 10 to 15 min long videos" | 31 Dec 2026 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -32,6 +35,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-007 | About 8 minutes a video at first | `storytelling-framework.md` |
 | P-008 | First story: The Light in the Field | `04_STORY_IDEAS/` |
 | P-009 | His design CHAR_TOBI_12_v03 in the D-011 look: spiky dark hair, navy T-shirt, gold star. Hair A (clean head) or hair B (full hair, `v03b`) | `01_CHARACTERS/CHAR_TOBI/` |
+| P-014 | First thumbnail for the night train | `03_THUMBNAILS/night-train_v01.jpg` |
 | P-011 | The stick man's own design CHAR_TOBI_WHATIF_v04: spiky dark hair, red sleeveless top | `01_CHARACTERS/whatif-cast_v01.jpg` |
 | P-012 | First what-if video: the night train | `04_STORY_IDEAS/IDEA_007_night-train.md` |
 | P-013 | The eight passengers and the train carriage | `01_CHARACTERS/whatif-cast_v01.jpg` |

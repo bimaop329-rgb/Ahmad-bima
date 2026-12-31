@@ -8,6 +8,25 @@
 - **Backgrounds** are sharp in wide shots and blurred in close-ups (blur 3 to 5).
 - **Cuts**: a new picture about every 2 seconds. Mix wide, over-the-table, close, insert (ticket, lamp, hand).
 - **Acting**: everyone blinks, breathes and looks somewhere on purpose. Brows and eyes before arms.
+
+### Movement (D-016), measured on the owner's 3 min 40 s recording
+| | Reference | Our first test | Rule |
+|---|---|---|---|
+| Average time between cuts | 1.6 s (140 cuts) | 1.8 s, longest over 3.8 s | 1.0 to 2.7 s, never two long ones in a row |
+| Frames where nothing moves | 3% | 3% | always a moving camera, body or light |
+| What moves | whole bodies: running, dragging, pointing, arms thrown up | faces and camera | at least one full-body action in every scene |
+
+- The camera runs with people, from the front, above and low behind. It jolts on every impact.
+- Gestures snap: small wind-up, fast move, overshoot, settle. Use `act()` in `engine/moves.js`; `run3`, `walk3`, `heroRun` for legs.
+- Every crash gets white impact lines, round inked smoke and flying bits (`fx`).
+- Hero's eyes change shape: ovals, half lids, ringed white eyes for shock (`ring: 1`).
+- Light tells the story: lamps die along the train with `darkZ`.
+
+### Thumbnails (D-017)
+- Hero fills almost half the picture, face readable at phone size. One glossy highlight, one warm and one cold edge.
+- One question in one look. Sign of three words at most. Nothing important bottom right (YouTube puts the length there).
+- Use our own idea and layout every time, never a remake of one of theirs.
+
 - Learn the craft of the reference; never copy its people, names, ship, script or hero (D-008).
 
 Status: colour mood and character style **APPROVED** (D-004, D-007, D-011). The exact recipe below is **PROPOSED** (P-004).

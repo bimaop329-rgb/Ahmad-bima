@@ -42,3 +42,5 @@ CHAR_VICTOR_v01,Victor (night train),character,v01,PROPOSED,studio/01_CHARACTERS
 CHAR_NOOR_v01,Noor (night train),character,v01,PROPOSED,studio/01_CHARACTERS/whatif-cast_v01.jpg,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,
 CHAR_JUDE_v01,Jude (night train),character,v01,PROPOSED,studio/01_CHARACTERS/whatif-cast_v01.jpg,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,
 CHAR_ADA_v01,Ada (night train),character,v01,PROPOSED,studio/01_CHARACTERS/whatif-cast_v01.jpg,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,
+MOVES_v01,Run and walk cycles and snappy gestures and impact effects,engine,v01,PROPOSED,studio/engine/moves.js,made in code,STAGE_INK_v01,
+THUMB_NIGHT_TRAIN_v01,Thumbnail for the night train,thumbnail,v01,PROPOSED,studio/03_THUMBNAILS/night-train_v01.jpg,made in code,CHAR_TOBI_WHATIF_v04;CHAR_VICTOR_v01,scene in studio/tests/thumb
