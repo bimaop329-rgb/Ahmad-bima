@@ -1,2 +1,4 @@
 __pycache__/
 tests/*/plates/*/lit.png
+# rendered places: made again with sets3d (4 to 5 min a camera). Finished ones worth keeping are added with git add -f
+tests/*/plates/
