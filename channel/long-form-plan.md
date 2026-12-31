@@ -1,5 +1,7 @@
 # Long-form channel plan
 
+> On hold since 31 Dec 2026: the user chose a story series instead, see story-plan.md.
+
 **Working name:** Behind The Ordinary (YouTube handle @BehindTheOrdinary showed no channel on 31 Dec 2026; check it when signing up)
 **Promise:** Boring things have wild stories.
 **About text:** Your suitcase, your week, your toilet, your lift. Everything you use has a strange story behind it. We dig it up, check it, and animate it.
