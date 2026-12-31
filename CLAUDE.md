@@ -12,5 +12,5 @@ Videos are made with the skills in `animation-skills/` (third-party, MIT), linke
 - Blender for sets: `python3 -m venv <scratch>/bl && <scratch>/bl/bin/pip install bpy==5.2.6` (about 400 MB, keep it out of the repo). CPU only: 0.5 to 5 min a plate, so preview at scale 0.3 first.
 - Never show a single bare 3D finger on its own: show neighbouring fingers or a whole hand.
 - Final sound: use `alimiter` at 192 kHz plus `lowpass=f=15000` (see `videos/crispy-fries/youtube.md`). A plain limiter leaves crunch sounds peaking above 0 dBFS after AAC, which distorts.
-- Long-form story videos (see `channel/story-plan.md`): the current direction is flat 2D characters (`rig2d.js`) on soft, muted, blurred 3D sets in `videos/portal-test/`; `videos/style-test/` was rejected as too colourful and childish.
-- For any long-form story video, use the skill `original-animated-universe-studio` (the owner's rulebook) and its `production-notes.md`. Characters and continuity are in `universe/`.
+- Long-form story videos live in `studio/`: read `studio/README.md` and `studio/00_BIBLE/decisions.md` first. Build on `studio/engine/`, never on the old tests `videos/portal-test/` and `videos/style-test/` (the second was rejected as too colourful and childish).
+- For any long-form story work use the skill `original-animated-universe-studio` (the owner's rulebook). Only the owner's own words make something APPROVED. Run `python3 studio/check.py` before committing changes in `studio/`.

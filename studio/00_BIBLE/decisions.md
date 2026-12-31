@@ -1,0 +1,46 @@
+# Decision log
+Newest facts win. Never delete a row: mark it REPLACED and add a new one.
+
+## APPROVED by the owner
+| ID | Decision | Owner's words | Date |
+|---|---|---|---|
+| D-001 | One recurring boy. Every video is its own story, not a series | "it should not be a series is should just be different videos but with him having that character" | 31 Dec 2026 |
+| D-002 | His life goes from its beginning to greatness, with failure and suspense | "a boy going through his life from beginning to where he will achieve greatness there will be plots of him failing there will be suspense" | 31 Dec 2026 |
+| D-003 | He starts on one planet, a portal opens, he reaches another planet with people | "he should be in a planet first then a portal opens then he goes to another planet" | 31 Dec 2026 |
+| D-004 | Colours like the astronaut recording: soft and muted | "I want the color to be like in this video"; about the first test: "it's too color full" | 31 Dec 2026 |
+| D-005 | Only the outer-space part of Rick and Morty, not its story | "the story should not be like Rick and Morty is just the going to outer space part" | 31 Dec 2026 |
+| D-006 | Nothing childish | "a number 7 should not follow him bro that's too childish" | 31 Dec 2026 |
+| D-007 | Characters in the style of the YouTube references | "i want to use characters like in the youtube videos" | 31 Dec 2026 |
+| D-008 | Learn from references, never copy a design, script or signature look | the owner's skill, Mission and section 6 | 31 Dec 2026 |
+| D-009 | Set up the studio first. No episode yet | "Do not start creating an episode yet" | 31 Dec 2026 |
+| D-011 | Main and supporting characters should look like the six Mikoif screenshots and the recording: round pale head, hard two-tone shadow, thick dark line, real neck and body, hands with fingers, more human supporting people. Drawn as our own people (D-008) | "this is how i want the main character and my characters to look like" | 31 Dec 2026 |
+| D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
+
+## PROPOSED, waiting for the owner
+| ID | Proposal | Where |
+|---|---|---|
+| P-001 | His name is Tobi and his main age is 12 | `protagonist.md` |
+| P-002 | REPLACED by P-009. Design CHAR_TOBI_12_v02 | `01_CHARACTERS/CHAR_TOBI/` |
+| P-003 | His personality, weakness and family | `protagonist.md` |
+| P-004 | The full look: flat people on soft blurred sets, exact palettes | `visual-style.md` |
+| P-005 | The five world rules | `world-rules.md` |
+| P-006 | Narrator: older Tobi looking back, voice `am_fenrir` (the owner chose this voice for the Shorts, not yet for this channel) | `production-pipeline.md` |
+| P-007 | About 8 minutes a video at first | `storytelling-framework.md` |
+| P-008 | First story: The Light in the Field | `04_STORY_IDEAS/` |
+| P-009 | His design CHAR_TOBI_12_v03 in the D-011 look: spiky dark hair, navy T-shirt, gold star. Hair A (clean head) or hair B (full hair, `v03b`) | `01_CHARACTERS/CHAR_TOBI/` |
+| P-010 | Supporting people: his mother, the keeper, the lamp people v02 | `01_CHARACTERS/supporting-people_v01.jpg` |
+
+## Studio's own working choices (small, can be changed freely)
+| ID | Choice | Why |
+|---|---|---|
+| S-001 | Shared library in `studio/`, everything about one video in `videos/`, folder VID_nnn_name | The skill suggests numbered folders for scripts, audio and so on. One folder per video is easier to find, move and finish |
+| S-002 | Everything is drawn by code (three.js and canvas) | Free, runs here, and every shot can be changed later |
+| S-003 | `SKILL.md` from the zip is the active rulebook; the longer pasted one is in the skill's `references/` | The zip is newer |
+| S-004 | Dates and IDs: `CHAR_NAME_AGE_v01`, `ENV_NAME_v01`, `PROP_NAME_v01`, `VID_001_SHOT_001` | From the skill |
+
+## OPEN questions
+| ID | Question | The studio's suggestion |
+|---|---|---|
+| Q-001 | Does every video need a portal and another planet, or can some stay at home? | A portal in most, not all. The skill allows time travel, home stories and more, and variety protects the channel from looking copy-pasted |
+| Q-002 | Serious every time, or sometimes funny? | Serious heart, small natural humour |
+| Q-003 | Channel name | Decide before the first upload |

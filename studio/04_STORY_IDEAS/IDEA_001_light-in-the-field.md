@@ -1,5 +1,5 @@
-# The Light in the Field: story direction
-Status: proposed, not approved. Target about 8 minutes, 1,000 to 1,150 words.
+# IDEA_001, The Light in the Field: story direction
+Status: PROPOSED (P-008). Not started. Target about 8 minutes, 1,000 to 1,100 words.
 
 **Premise:** Tobi's brother vanished into a light in the field. Three years later the light comes back, and Tobi walks in.
 

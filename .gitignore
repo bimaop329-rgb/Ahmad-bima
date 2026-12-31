@@ -4,3 +4,5 @@ videos/**/seg/
 videos/**/stills/
 .work/
 videos/**/voices/
+videos/**/export/
+studio/**/__pycache__/

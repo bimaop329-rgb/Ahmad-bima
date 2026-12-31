@@ -1,0 +1,32 @@
+id,name,type,version,status,file,source,depends,notes
+CHAR_TOBI_12_v01,Tobi age 12 first design,character,v01,REPLACED,studio/01_CHARACTERS/CHAR_TOBI/archive/TOBI_12_v1.jpg,made in code,,3D look; the owner wanted characters like the YouTube references
+CHAR_TOBI_12_v02,Tobi age 12,character,v02,REPLACED,studio/01_CHARACTERS/CHAR_TOBI/archive/CHAR_TOBI_12_v02_views.jpg,made in code,RIG_2D_v01;PROP_STAR_v01,flat design before the owner's Mikoif screenshots
+CHAR_TOBI_09_v01,Tobi age 9,character,v01,PLANNED,,,RIG_2D_v01,
+CHAR_TOBI_16_v01,Tobi age 16,character,v01,PROPOSED,studio/01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v03_ages.jpg,made in code,RIG_BODY_v02,
+CHAR_TOBI_25_v01,Tobi age 25,character,v01,PROPOSED,studio/01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v03_ages.jpg,made in code,RIG_BODY_v02,
+CHAR_TOBI_45_v01,Tobi age 45,character,v01,PLANNED,,,RIG_2D_v01,
+CHAR_LAMPFOLK_A_v01,Lamp city person A,character,v01,REPLACED,studio/02_ENVIRONMENTS/ENV_LAMP_CITY_v01.jpg,made in code,RIG_2D_v01;PROP_LAMP_v01,
+CHAR_LAMPFOLK_B_v01,Lamp city person B,character,v01,REPLACED,studio/02_ENVIRONMENTS/ENV_LAMP_CITY_v01.jpg,made in code,RIG_2D_v01,
+CHAR_LAMPFOLK_C_v01,Lamp city person C,character,v01,REPLACED,studio/02_ENVIRONMENTS/ENV_LAMP_CITY_v01.jpg,made in code,RIG_2D_v01;PROP_LAMP_v01,
+CHAR_LAMPFOLK_CHILD_v01,Lamp city child,character,v01,REPLACED,studio/02_ENVIRONMENTS/ENV_LAMP_CITY_v01.jpg,made in code,RIG_2D_v01,
+ENV_HOME_FIELD_v01,The field at home,environment,v01,PROPOSED,studio/02_ENVIRONMENTS/ENV_HOME_FIELD_v01.jpg,made in code,STAGE_FILM_v01,"moods: night, dusk, grey"
+ENV_LAMP_CITY_v01,The city of lamps,environment,v01,PROPOSED,studio/02_ENVIRONMENTS/ENV_LAMP_CITY_v01.jpg,made in code,STAGE_FILM_v01,"moods: dusk, night"
+PROP_DOOR_v01,The door of light,prop,v01,PROPOSED,studio/engine/sets.js,made in code,STAGE_FILM_v01,
+PROP_STAR_v01,Gold star badge,prop,v01,PROPOSED,studio/engine/rig2d.js,made in code,,part of the rig
+PROP_LAMP_v01,Hand lamp,prop,v01,PROPOSED,studio/engine/rig2d.js,made in code,,part of the rig
+RIG_2D_v01,2D character rig,engine,v01,PROPOSED,studio/engine/rig2d.js,made in code,,
+POSES_v01,"Faces, mouths, hands, walk, run",engine,v01,PROPOSED,studio/engine/poses.js,made in code,RIG_2D_v01,
+STAGE_FILM_v01,"Camera, light, blur, finish",engine,v01,PROPOSED,studio/engine/film.js,made in code with three.js (MIT),RIG_2D_v01;LOOK_SETS_v01,
+LOOK_SETS_v01,Drawn look for 3D sets,engine,v01,PROPOSED,studio/engine/toon3d.js,made in code with three.js (MIT),,
+SOUND_KIT_v01,Music and effects,sound,v01,PROPOSED,studio/engine/soundkit.py,made in code,,
+VOICE_NARRATOR_v01,Narrator voice am_fenrir,voice,v01,PROPOSED,studio/engine/voices.json,Kokoro stock voice,,the owner chose this voice for the Shorts
+FONT_POPPINS,Poppins Bold,font,1,PROPOSED,studio/engine/Poppins-Bold.ttf,from the animation kit,,
+CHAR_TOBI_12_v03,Tobi age 12,character,v03,PROPOSED,studio/01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_12_v03_sheet.jpg,made in code,RIG_BODY_v02;PROP_STAR_v01,main version with hair A
+CHAR_TOBI_12_v03b,Tobi age 12 with full hair,character,v03b,PROPOSED,studio/01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v03_ages.jpg,made in code,RIG_BODY_v02;PROP_STAR_v01,hair B
+CHAR_MOTHER_v01,Tobi's mother,character,v01,PROPOSED,studio/01_CHARACTERS/supporting-people_v01.jpg,made in code,RIG_BODY_v02,
+CHAR_KEEPER_v01,The keeper,character,v01,PROPOSED,studio/01_CHARACTERS/supporting-people_v01.jpg,made in code,RIG_BODY_v02,
+CHAR_LAMPFOLK_A_v02,Lamp city person A,character,v02,PROPOSED,studio/01_CHARACTERS/supporting-people_v01.jpg,made in code,RIG_BODY_v02,
+CHAR_LAMPFOLK_B_v02,Lamp city person B,character,v02,PROPOSED,studio/01_CHARACTERS/supporting-people_v01.jpg,made in code,RIG_BODY_v02,
+CHAR_LAMPFOLK_C_v02,Lamp city person C,character,v02,PROPOSED,studio/01_CHARACTERS/supporting-people_v01.jpg,made in code,RIG_BODY_v02,
+CHAR_LAMPFOLK_CHILD_v02,Lamp city child,character,v02,PROPOSED,studio/01_CHARACTERS/supporting-people_v01.jpg,made in code,RIG_BODY_v02,
+RIG_BODY_v02,Character body with fingers and hard shadow,engine,v02,PROPOSED,studio/engine/body.js,made in code,RIG_2D_v01,

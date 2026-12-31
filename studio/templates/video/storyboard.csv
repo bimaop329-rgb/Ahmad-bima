@@ -1,0 +1,2 @@
+shot,scene,line_ids,start,end,estimate_or_real,people,set_and_mood,props,size_and_angle,camera_move,action,face,light_and_effects,sound,technique,transition
+VID_000_SHOT_001,1,L001,0,2.3,real,CHAR_TOBI_12_v03,ENV_HOME_FIELD_v01 night,,wide eye level,slow push in,looks at the house,calm,one lit window,wind,rig on 3D set,cut
