@@ -213,12 +213,12 @@ N: Eleven beds. Eleven laughs. It beats right. Don't tell him.
 N: Day four. Mom came with soup. He ate it, and she clapped. And the line broke. I told her that clapping gives me a headache. She must never know.
 * Row four. The woman with the bent ring reads it, twelve meters high. It is Mom.
 N: But Mom has a secret, too. She just never wrote it down.
-* Soft colors. Mom at a window with a newborn. He pulls a face. She laughs out loud. His tiny hand closes around her hand. Tighter. Tighter.
-N: You were three weeks old. You pulled a face, and she laughed. And you held her hand so tight that her wedding ring bent.
-* The side of the crib comes off in your small fists. Mom stares. Then she claps, very softly. Your hands open.
+* Soft colors. You are a baby in your little bed. Mom leans over the side and plays with you. She hides her face behind her hands. Peekaboo! You pull a face. She laughs out loud. Your tiny hand closes around her hand. Tighter. Tighter.
+N: You were three months old. She was playing with you in your bed. You pulled a face, and she laughed. And you held her hand so tight that her wedding ring bent.
+* You kick with joy. The side of the bed comes off in your small fists. Mom stares. Then she claps, very softly. Your hands open.
 N: A baby who can bend gold isn't funny. What happens when he hugs somebody? So she found the one thing that made you soft again. She clapped.
 N: She clapped when you ate. She clapped you to sleep. No clowns. No guests. No funny uncle. For six years, she kept every laugh away from you. And she told nobody. Not even Max.
-* She claps at the crib, tired and happy. Behind her back, your lips are a little blue. She does not see it.
+* Night. She claps beside your bed, tired and happy. Behind her back, your lips are a little blue. She does not see it.
 N: She thought she was keeping you safe.
 = 1.2
 * Row four. Mom looks at her own hands.
@@ -258,7 +258,7 @@ Y: Do you want to see it?
 = 2.2
 C: Mommy? What is wrong with him?
 * Nothing. Nothing. Row four. Slowly, Mom takes her hands away from her mouth.
-N: Mom knows that face. She saw it once. You were three weeks old.
+N: Mom knows that face. She saw it once. You were three months old.
 * And Mom laughs. Out loud. With her whole body.
 N: You have never heard that laugh before. It sounds exactly like Max.
 * Then forty thousand people, all at once.

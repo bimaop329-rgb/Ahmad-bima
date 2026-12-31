@@ -29,10 +29,10 @@ Every laugh makes you one kilo stronger and every clap takes a kilo away. You wa
 | "Don't skip breakfast" | cold goodbye | that is his daily check |
 | Mom never laughs; hand over her mouth | she is the only one on your side | she is afraid of what a laugh does |
 | No guests, no clown in the birthday pictures | lonely | she kept laughter away |
-| Her bent wedding ring | nobody asks | your grip, three weeks old |
+| Her bent wedding ring | nobody asks | your grip, three months old, when she played with you in your bed |
 | "Do I have to?" and the soft clap at night | tired | she knows exactly what a clap does |
 | The woman in row four lifts her hands | she is about to clap | it is Mom, covering her mouth; the man behind her claps |
-| The secret winning face | silly habit | the face that made Mom laugh when you were three weeks old |
+| The secret winning face | silly habit | the face that made Mom laugh when you were three months old |
 | Bucket, goat, glue; a cough in the opera; red corners in the picture | bad luck | it was Max |
 
 ## 5. Length
