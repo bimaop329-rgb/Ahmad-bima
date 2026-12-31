@@ -1,5 +1,5 @@
 # Visual specification: drawn people in rendered places
-Status: **PROPOSED** (P-023). Asked for by the owner in the document "Visual quality upgrade" with eight reference pictures (D-029). It wins over the "clean look" in `00_BIBLE/visual-style.md` for places, light and shadows. Movement stays as in `00_BIBLE/study-movement.md`.
+Status: **APPROVED** (D-030). Asked for by the owner in the document "Visual quality upgrade" with eight reference pictures (D-029). It wins over the "clean look" in `00_BIBLE/visual-style.md` for places, light and shadows. Movement stays as in `00_BIBLE/study-movement.md`.
 
 ## 1. What the references do
 | Picture | What makes it good |
@@ -74,9 +74,9 @@ How they become one picture (`engine/plate.js`): each place is rendered twice, w
 ## 9. Plan
 | Step | What | Gate |
 |---|---|---|
-| 1 | This audit and specification | the owner's yes |
-| 2 | Hero v09 and his model sheet | the owner's yes |
-| 3 | The yard: four cameras, twelve seconds of real movement | the owner's yes |
+| 1 | This audit and specification | approved, D-030 |
+| 2 | Hero v09 and his model sheet | approved, D-031 |
+| 3 | The yard: four cameras, twelve seconds of real movement | style approved, D-030 |
 | 4 | Max and three more people in the same standard; one night place and one indoor place (the sports hall again, now rendered) | the owner's yes |
 | 5 | Storyboard of Laughed At, frame by frame, with these assets | the owner's yes |
 | 6 | The film, scene by scene | |

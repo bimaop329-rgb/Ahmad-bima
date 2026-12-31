@@ -15,3 +15,5 @@ Touching: `const s = person.spot([x, y, z])` finds a place on the skin of the re
 **Source and licence:** body, clothes, hair and textures come from MakeHuman and its community, released as CC0 (public domain), via the npm package `ara3d-data`. Makers of some hair and clothes: Margaret Toigo, Elvaerwyn, culturalibre, RehmanPolanski.
 
 A new look on the same body needs no downloads: add the person to `people.json` and run `python3 relook.py CHAR_NEW CHAR_OLD`. `look.toon.fine: 1` draws folds, stitches and pockets (`toonbody.js`, `cloth()`) and the finer face.
+
+More options in `look` (used by the family of Laughed At, `tests/family/`): `size` (.66 = a six-year-old; hands and feet of a pose are still written for a grown body), `marks` (`tired`, `freckles`, `plaster`, `lash`), and in `toon`: `jacket: [opening at hem, at chest, 1 lapels | 2 cardigan]` with `under` (shirt below), `book` (notebook in the side pocket), `dots` (stars on the cloth), `head` (bigger for children).
