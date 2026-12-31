@@ -284,5 +284,282 @@
    "shoe": "#ece7ee",
    "line": 0.0085
   }
+ },
+ "CHAR_GORO_v01": {
+  "muscle": 0.7,
+  "weight": 1.0,
+  "height": 0.7,
+  "ideal": 0.2,
+  "gender": 1,
+  "age": 0.5,
+  "race": {
+   "asian": 1
+  },
+  "head": [
+   1.02,
+   1.02,
+   1.02
+  ],
+  "shape": {
+   "stomach/stomach-pregnant-incr": 1.9,
+   "stomach/stomach-tone-decr": 1,
+   "torso/torso-scale-depth-incr": 1.5,
+   "torso/torso-scale-horiz-incr": 1.5,
+   "torso/torso-muscle-pectoral-incr": 1.2,
+   "torso/torso-muscle-dorsi-incr": 0.6,
+   "neck/neck-scale-horiz-incr": 1.6,
+   "neck/neck-double-incr": 1.2,
+   "neck/neck-scale-vert-decr": 0.5,
+   "cheek/cheek-volume-incr": 1.3,
+   "head/head-fat-incr": 1.2,
+   "chin/chin-width-incr": 0.6,
+   "armslegs/upperarm-fat-incr": 1.9,
+   "armslegs/lowerarm-fat-incr": 1.5,
+   "armslegs/upperleg-fat-incr": 2.2,
+   "armslegs/lowerleg-fat-incr": 1.6,
+   "buttocks/buttocks-volume-incr": 1.2,
+   "torso/torso-vshape-decr": 0.9,
+   "hip/hip-scale-horiz-incr": 1.3,
+   "hip/hip-scale-depth-incr": 1.2
+  },
+  "wear": {
+   "belt": {
+    "h": 1.5,
+    "dip": 1.1,
+    "panel": 2.4
+   }
+  },
+  "look": {
+   "skin": "#e8a878",
+   "hair": "#1f1a28",
+   "eye": "#4a2c1c",
+   "browW": 1.7,
+   "cheek": "#d0604c",
+   "cloth": "#7a2f8f",
+   "eyeW": 0.92,
+   "mouthW": 1.05,
+   "noseW": 1.25,
+   "shoe": "#e8b04a",
+   "ink": 1.7,
+   "fs": 1.22,
+   "lines": [
+    [
+     0.155,
+     1.33,
+     0.155,
+     1.33
+    ],
+    [
+     0.15,
+     1.33,
+     0.16,
+     1.33
+    ],
+    [
+     0,
+     1.0,
+     0,
+     1.02
+    ],
+    [
+     0.015,
+     1.262,
+     0.08,
+     1.24
+    ],
+    [
+     0.08,
+     1.24,
+     0.16,
+     1.248
+    ],
+    [
+     0.16,
+     1.248,
+     0.22,
+     1.29
+    ],
+    [
+     0.03,
+     1.52,
+     0.11,
+     1.545
+    ]
+   ]
+  }
+ },
+ "CHAR_FAN1_v01": {
+  "muscle": 0.5,
+  "weight": 0.45,
+  "height": 0.44,
+  "ideal": 0.75,
+  "gender": 1,
+  "age": 0.55,
+  "race": {
+   "asian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "male_casualsuit02",
+   "shoes": "shoes03",
+   "hair": "short03"
+  },
+  "look": {
+   "skin": "#e8ad80",
+   "hair": "#241a22",
+   "tint": "#ffffff"
+  }
+ },
+ "CHAR_FAN2_v01": {
+  "muscle": 0.45,
+  "weight": 0.5,
+  "height": 0.44,
+  "ideal": 0.75,
+  "gender": 0,
+  "age": 0.5,
+  "race": {
+   "asian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "mindfront_kimono",
+   "shoes": "shoes03",
+   "hair": "rehmanpolanski_hair_bun_brown"
+  },
+  "look": {
+   "skin": "#eeb68e",
+   "hair": "#2a1b28",
+   "tint": "#ffffff",
+   "lash": 1.1,
+   "lips": "#b85a52",
+   "browW": 0.8
+  }
+ },
+ "CHAR_FAN3_v01": {
+  "muscle": 0.7,
+  "weight": 0.75,
+  "height": 0.44,
+  "ideal": 0.75,
+  "gender": 1,
+  "age": 0.62,
+  "race": {
+   "african": 0.5,
+   "caucasian": 0.5
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "male_casualsuit04",
+   "shoes": "shoes03",
+   "hair": "short04"
+  },
+  "look": {
+   "skin": "#a5683f",
+   "hair": "#2a1c20",
+   "tint": "#ffffff"
+  }
+ },
+ "CHAR_FAN4_v01": {
+  "muscle": 0.42,
+  "weight": 0.38,
+  "height": 0.44,
+  "ideal": 0.75,
+  "gender": 0,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "female_sportsuit01",
+   "shoes": "shoes03",
+   "hair": "ponytail01"
+  },
+  "look": {
+   "skin": "#efb48e",
+   "hair": "#b3542a",
+   "tint": "#ffffff",
+   "lash": 1.1,
+   "lips": "#b85a52",
+   "browW": 0.8
+  }
+ },
+ "CHAR_FAN5_v01": {
+  "muscle": 0.45,
+  "weight": 0.55,
+  "height": 0.44,
+  "ideal": 0.75,
+  "gender": 0,
+  "age": 0.6,
+  "race": {
+   "african": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "female_casualsuit01",
+   "shoes": "shoes03",
+   "hair": "braid01"
+  },
+  "look": {
+   "skin": "#74412a",
+   "hair": "#1d1520",
+   "tint": "#ffffff",
+   "lash": 1.1,
+   "lips": "#b85a52",
+   "browW": 0.8
+  }
+ },
+ "CHAR_OKI_v01": {
+  "muscle": 0.45,
+  "weight": 0.6,
+  "height": 0.2,
+  "ideal": 0.75,
+  "gender": 0,
+  "age": 1.0,
+  "race": {
+   "asian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "mindfront_kimono",
+   "shoes": "shoes03",
+   "hair": "elvs_reverse_french_braid_bun"
+  },
+  "look": {
+   "skin": "#eab890",
+   "hair": "#efebf2",
+   "eye": "#4a3a4a",
+   "lash": 0.6,
+   "browW": 1.1,
+   "lips": "#b8605a",
+   "age": 1,
+   "ink": 1.5,
+   "tint": "#f0dcec",
+   "gain": 1.7,
+   "shirt": "#a79fb0"
+  }
  }
 }

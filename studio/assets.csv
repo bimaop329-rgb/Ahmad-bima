@@ -44,7 +44,17 @@ CHAR_JUDE_v01,Jude (night train),character,v01,PROPOSED,studio/01_CHARACTERS/wha
 CHAR_ADA_v01,Ada (night train),character,v01,PROPOSED,studio/01_CHARACTERS/whatif-cast_v01.jpg,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,
 MOVES_v01,Run and walk cycles and snappy gestures and impact effects,engine,v01,PROPOSED,studio/engine/moves.js,made in code,STAGE_INK_v01,
 THUMB_NIGHT_TRAIN_v01,Thumbnail for the night train,thumbnail,v01,PROPOSED,studio/03_THUMBNAILS/night-train_v01.jpg,made in code,CHAR_TOBI_WHATIF_v04;CHAR_VICTOR_v01,scene in studio/tests/thumb
-MOCAP_v01,26 recorded human movements,engine,v01,PROPOSED,studio/engine/mocap/clips.bin,Carnegie Mellon motion capture database (free to use and change) as fitted in dm_control,RIG_PEOPLE3D_v01,rebuild with build.py; credit mocap.cs.cmu.edu
+MOCAP_v01,37 recorded human movements,engine,v01,PROPOSED,studio/engine/mocap/clips.bin,Carnegie Mellon motion capture database (free to use and change) as fitted in dm_control,RIG_PEOPLE3D_v01,rebuild with build.py; credit mocap.cs.cmu.edu
 CHAR_TOBI_WHATIF_v05,Tobi stick-man with a real body,character,v05,PROPOSED,studio/engine/people/cast/CHAR_TOBI_WHATIF_v05.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01;MOCAP_v01,round drawn head in people/hero.js
 ENV_STATION_v01,The old station at sunset,environment,v01,PROPOSED,studio/engine/station.js,made in code,STAGE_INK_v01,
 CROWD_v01,Background crowd picture cards,engine,v01,PROPOSED,studio/engine/crowd.png,made in code,MOCAP_v01,remake with crowd_bake/
+CHAR_GORO_v01,Goro the sumo wrestler,character,v01,PROPOSED,studio/engine/people/cast/CHAR_GORO_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01;MOCAP_v01,belt and topknot made in build.py
+CHAR_OKI_v01,Oki the champion,character,v01,PROPOSED,studio/engine/people/cast/CHAR_OKI_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01;MOCAP_v01,
+CHAR_FAN1_v01,Audience member 1,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FAN1_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,used to make FANS_v01
+CHAR_FAN2_v01,Audience member 2,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FAN2_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,used to make FANS_v01
+CHAR_FAN3_v01,Audience member 3,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FAN3_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,used to make FANS_v01
+CHAR_FAN4_v01,Audience member 4,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FAN4_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,used to make FANS_v01
+CHAR_FAN5_v01,Audience member 5,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FAN5_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,used to make FANS_v01
+ENV_ARENA_v01,The sumo hall,environment,v01,PROPOSED,studio/engine/arena.js,made in code,STAGE_INK_v01;FANS_v01,
+FANS_v01,Detailed audience in 24 looks and 12 poses,engine,v01,PROPOSED,studio/engine/fans.png,made in code,MOCAP_v01,remake with fans_bake/
+SMOKE_v01,Drawn smoke and dust,engine,v01,PROPOSED,studio/engine/smoke.js,made in code,STAGE_INK_v01,

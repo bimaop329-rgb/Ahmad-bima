@@ -10,4 +10,6 @@ Clothes, hair and shape names are in `<package/assets>/catalog.json` and in the 
 
 Poses use the joint names of the `zach-d-films` skill: `{ lSh: [x, y, z], ... }`, plus targets that are easier to direct: `lHand`/`rHand`, `lFoot`/`rFoot` (metres, x = the person's own left), `drop`, `look`, `face`, `lFingers: 'point' | 'fist' | 'open' | 'hold'`.
 
+Touching: `const s = person.spot([x, y, z])` finds a place on the skin of the resting body. Pose that person first, then give the other one `lTouch: person.touch(s)`. `person.dent(centre, push, radius)` presses soft skin in.
+
 **Source and licence:** body, clothes, hair and textures come from MakeHuman and its community, released as CC0 (public domain), via the npm package `ara3d-data`. Makers of some hair and clothes: Margaret Toigo, Elvaerwyn, culturalibre, RehmanPolanski.

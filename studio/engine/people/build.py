@@ -80,6 +80,35 @@ def relax(P, F, n):
     A = np.concatenate([F[:, [0, 1]], F[:, [1, 2]], F[:, [2, 0]]]); A = np.concatenate([A, A[:, ::-1]]); c = np.bincount(A[:, 0], minlength=len(P))[:, None] + 1e-9
     for _ in range(n): S = np.zeros_like(P); np.add.at(S, A[:, 0], P[A[:, 1]]); P = P * .4 + S / c * .6
     return P
+# a wrestler's belt, made for his own body: a tight band round the hips, the strap between the legs, a front panel with a fringe. Heights in decimetres above the hip joint
+def grid(P, nu, nv, loop=0): i = np.arange((nv - 1) * (nu if loop else nu - 1)); r, c = i // (nu if loop else nu - 1), i % (nu if loop else nu - 1); a = r * nu + c; b_ = r * nu + (c + 1) % nu; return np.concatenate([np.stack([a, b_, b_ + nu], 1), np.stack([a, b_ + nu, a + nu], 1)])
+def solid(kind, P, F, W, **k): return dict(kind=kind, P=P, F=F, U=np.zeros_like(F), uv=np.zeros((1, 2)), W=W, M={}, N=normals(P, F), belt=1, **k)
+def join(kind, L):
+    n = 0; Fs = []
+    for P, F, W in L: Fs.append(F + n); n += len(P)
+    return solid(kind, np.concatenate([q[0] for q in L]), np.concatenate(Fs), np.concatenate([q[2] for q in L]))
+def belt(V, F, WM, J, bi, o):
+    y0 = J['upperleg01.L____head'][1]; c = V[F].mean(1); FN = normals(V, F); arms = WM[:, [i for n, i in bi.items() if any(s in n for s in ('arm', 'wrist', 'finger', 'metacarpal', 'shoulder'))]].sum(1) > .2; B = np.where(~arms & (np.abs(V[:, 1] - y0) < 4))[0]; cz = J['spine05____head'][2] - .1
+    h = o.get('h', 1.5); nu, nv = 72, 7; th = np.arange(nu) / nu * 2 * np.pi; base = -.15 - (np.cos(th) * .5 + .5) ** 1.5 * o.get('dip', 1.1); ax, az, ay = V[B, 0], V[B, 2] - cz, V[B, 1] - y0; vt, vr = np.arctan2(ax, az), np.hypot(ax, az); P = []; W = []
+    for v in range(nv):
+        y = base + h * v / (nv - 1); R = np.array([vr[(np.abs(np.angle(np.exp(1j * (vt - a)))) < .14) & (np.abs(ay - yy) < .3)].max() for a, yy in zip(th, y)])
+        for _ in range(4): R = np.maximum(R, (np.roll(R, 3) + np.roll(R, -3)) / 2); R = (np.roll(R, 1) + R * 2 + np.roll(R, -1)) / 4
+        P.append(np.stack([np.sin(th) * R, y0 + y, cz + np.cos(th) * R], 1))
+    P = np.stack(P); mid = P[2:5].mean(0)
+    for v in range(nv): P[v, :, [0, 2]] = P[v, :, [0, 2]] * .55 + mid[:, [0, 2]].T * .45
+    n = np.stack([np.sin(th), 0 * th, np.cos(th)], 1); P = P + n * .16; ins = P - n * .3; full = np.concatenate([ins[:1], P, ins[-1:]]).reshape(-1, 3); near = np.array([B[np.argmin(((V[B] - p) ** 2).sum(1))] for p in full]); Wr = WM[near] * .45; Wr[:, bi['root']] += .55; band = (full, grid(full, nu, nv + 2, 1), Wr)
+    f = F[(np.abs(c[:, 0]) < .42) & (c[:, 1] - y0 < .5) & (c[:, 1] - y0 > -1.25) & (c[:, 2] < cz + .8)]; u, inv = np.unique(f, return_inverse=True); f = inv.reshape(-1, 3); strap = (relax(V[u], f, 5) + FN[u] * .17, f, WM[u])
+    root = np.zeros(len(bi), 'f4'); root[bi['root']] = 1; zf = P[3, 0, 2]; yt = y0 + base[0] + h * .75; L = o.get('panel', 2.5); X, Y = np.meshgrid(np.linspace(-1, 1, 9), np.linspace(0, 1, 9)); pan = np.stack([X * (1.0 + .12 * Y), yt - Y * L, zf + .2 - Y ** 1.5 * .75 + np.cos(X * 9) * .05 * Y - .16 * X ** 2], 2).reshape(-1, 3); bk = pan - [0, 0, .12]; g = grid(pan, 9, 9); panel = (np.concatenate([pan, bk]), np.concatenate([g[:, ::-1], g + 81]), np.repeat(root[None], 162, 0))
+    knot = []; 
+    def bar(p, q, r0, k=8): d = q - p; d = d / np.linalg.norm(d); s = np.cross(d, [0, .3, 1]); s /= np.linalg.norm(s); e = np.cross(d, s); a = np.arange(k) / k * 2 * np.pi; ring = np.cos(a)[:, None] * s + np.sin(a)[:, None] * e; T_ = np.array([0, .12, .5, .88, 1]); rr = np.array([.05, .8, 1, .8, .05]) * r0; pts = np.concatenate([p + (q - p) * t0 + ring * r1 for t0, r1 in zip(T_, rr)]); return pts, grid(pts, k, 5, 1), np.repeat(root[None], len(pts), 0)
+    end = pan[-9:]; gold = [bar(p - [0, -.1, 0], p + [0, -.62, -.06], .085) for p in np.concatenate([end, (end[1:] + end[:-1]) / 2])]; gold += [bar(np.array([-1.12, yt - L, pan[-9, 2] + .06]), np.array([1.12, yt - L, pan[-1, 2] + .06]), .13), bar(np.array([-1.05, yt + .1, zf + .12]), np.array([1.05, yt + .1, zf + .12]), .3)]
+    return [join('outfit', [band, strap, panel]), join('shoes', gold)]
+# slicked-back hair with a topknot, lifted off the skull
+def topknot(V, F, WM, J, bi, reg, m):
+    c = V[F].mean(1); ey, ez = m['eye'][1], m['eye'][2]; back = ez - c[:, 2]; line = ey + np.interp(back, [-.3, .25, .55, .95, 1.25, 1.6, 2.2], [1.05, .92, .55, .3, .05, -.7, -1.0]); f = F[(reg[F[:, 0]] == 0) & (c[:, 1] > line) & (c[:, 1] > m['chin'][1])]; u, inv = np.unique(f, return_inverse=True); f = inv.reshape(-1, 3); P = relax(V[u], f, 2); FN = normals(V, F); P = P + FN[u] * .11; head = np.zeros(len(bi), 'f4'); head[bi['head']] = 1; top = P[:, 1].max(); zc = P[:, 2].mean()
+    path = np.array([[0, top - .25, zc - .55], [0, top + .1, zc - .75], [0, top + .38, zc - .6], [0, top + .4, zc - .2], [0, top + .3, zc + .25], [0, top + .22, zc + .55]]); w = np.array([.16, .13, .2, .27, .36, .3]); th_ = np.array([.16, .13, .13, .12, .1, .04]); k = 10; a = np.arange(k) / k * 2 * np.pi; pts = []
+    for i, p in enumerate(path): d = path[min(i + 1, 5)] - path[max(i - 1, 0)]; d /= np.linalg.norm(d); e = np.cross(d, [1, 0, 0]); pts.append(p + np.cos(a)[:, None] * [w[i], 0, 0] + np.sin(a)[:, None] * e * th_[i])
+    pts = np.concatenate(pts + [path[-1:] + np.zeros((k, 3))]); W = np.repeat(head[None], len(pts), 0); return join('hair', [(P, f, WM[u]), (pts, grid(pts, k, 7, 1), W)])
 def make(D, name, p):
     V = D.base.copy(); mix = macro(D, p)
     for k, w in p.get('shape', {}).items():
@@ -116,9 +145,11 @@ def make(D, name, p):
         q, f = patch(V, F, c, rx, ry, lift); r = np.sqrt(((V[:, 0] - c[0]) / rx) ** 2 + ((V[:, 1] - c[1]) / ry) ** 2); cut = (r[F] < .97).all(1) & head; ok &= ~cut; n = normals(q, f); aN.append(headN(q, n, mark, np.zeros(len(q)))); aP.append(q); aF.append(f + n0); W.append(np.repeat(W1, len(q), 0)); n0 += len(q)
     F0 = np.concatenate([F[ok]] + aF[1:]); P = np.concatenate(aP); parts.insert(0, dict(kind='skin', P=P, F=F0, U=np.zeros_like(F0), uv=np.zeros((1, 2)), W=np.concatenate(W), M={}, N=np.concatenate(aN)))
     for q in parts:
+        if q.get('belt'): continue
         if q['kind'] in ('outfit', 'shoes'):
             if q['kind'] == 'shoes': q['N'] = soft(normals(q['P'], q['F']), q['F'], 3); continue
             P0 = q['P']; q['P'] = relax(P0, q['F'], p.get('iron', 1)); q['N'] = soft(normals(q['P'], q['F']), q['F'], 2, .9); q['P'] = q['P'] + q['N'] * .06; Rr = relax(P0, q['F'], 16); W2 = q['W']; q['W'] = np.hstack([W2, Rr]); len(q['P']) < 9000 and finer(q); q['R'] = q['W'][:, -3:].astype('f8'); q['W'] = q['W'][:, :-3]
+    if sel.get('belt'): parts += belt(V, F, WM, J, bi, sel['belt']) + [topknot(V, F, WM, J, bi, reg, mark)]
     low = min(q['P'][:, 1].min() for q in parts); k = k0 = .1; head = dict(name=name, normal=os.path.exists(f"{HERE}/cast/{sel.get('outfit')}_n.jpg"), spec=p, bones=[dict(n=b['name'], p=bi.get(b['parent'], -1), h=[round(float(x), 5) for x in (J[b['head']] - [0, low, 0]) * k], t=[round(float(x), 5) for x in (J[b['tail']] - [0, low, 0]) * k]) for b in bones], parts=[], mark={k: [round(float(x), 5) for x in (v - [0, low, 0]) * k0] for k, v in mark.items()}); blob = bytearray()
     def add(a): o = len(blob); blob.extend(a.tobytes()); blob.extend(b'\0' * (-len(blob) % 4)); return o
     for q in parts:

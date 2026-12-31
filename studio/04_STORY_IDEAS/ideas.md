@@ -16,3 +16,4 @@ All PROPOSED. The channel now makes "What if" videos (D-012): the titles in the 
 | IDEA_007 | What If One Person VANISHED Every Time the Lights Went Out? Full script: `IDEA_007_night-train.md` | the train lets you off when you tell the truth | 9 tunnels | saying sorry too late |
 | IDEA_008 | What If Everyone FORGOT You, One Person at a Time? | each hour the person who knows you least forgets you first | 24 hours, your mother is last | being seen |
 | IDEA_009 | What If You Had to Keep ONE Light On for 7 Nights? | something outside counts the lights with you | 7 nights, 7 bulbs | asking for help |
+| IDEA_010 | What If You Had to FIGHT a Sumo Wrestler? 19-second test, full script: `IDEA_010_sumo-fight.md` | step out of the ring and you lose | 1 step left | using your head, not your strength |

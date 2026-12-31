@@ -3,7 +3,7 @@ import * as T from 'three';
 export const SUN = { dir: { value: new T.Vector3(-.5, .75, .6).normalize() }, shade: { value: new T.Color('#6a5f9c') }, tint: { value: new T.Color('#ffffff') }, rim: { value: new T.Color('#9db4ff') }, rimAmt: { value: 1 }, lampP: { value: [0, 0, 0, 0, 0, 0].map(() => new T.Vector3()) }, lampC: { value: [0, 0, 0, 0, 0, 0].map(() => new T.Color(0)) }, lampR: { value: [1, 1, 1, 1, 1, 1] }, dk: { value: new T.Vector3(-999, .25, .13) } };
 let nid = 40; const white = new T.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); white.colorSpace = T.SRGBColorSpace; white.needsUpdate = true;
 // options: color, map, tones (posterise the map), normalMap, bump, shade 0..1 (how dark the shadow gets), cut (alpha test), flat (unlit), line (0 = no inner lines), id
-export function cel3(o = {}) { const m = new T.ShaderMaterial({ glslVersion: T.GLSL3, defines: o.rp ? { HAS_RP: 1 } : {}, lights: true, side: o.side ?? T.FrontSide, transparent: false, uniforms: T.UniformsUtils.merge([T.UniformsLib.lights, { col: { value: new T.Color(o.color || '#ffffff').multiplyScalar(o.gain || 1) }, useMap: { value: o.map ? 1 : 0 }, tones: { value: o.tones || 0 }, useN: { value: o.normalMap ? (o.bump ?? 1) : 0 }, dark: { value: o.shade ?? 1 }, cut: { value: o.cut || 0 }, flat_: { value: o.flat ? 1 : 0 }, idv: { value: ((o.id ?? nid++) % 250) / 255 }, inner: { value: o.line ?? 1 }, thr: { value: o.thr ?? .12 }, solid: { value: o.solid ? 1 : 0 }, rep: { value: new T.Vector2(...(o.repeat || [1, 1])) }, lumLine: { value: o.lumLine || 0 }, shiny: { value: o.shiny || 0 }, face: { value: o.face ? 1 : 0 }, stencil: { value: 0 }, box: { value: new T.Vector3(...(o.box || [0, 0, 1])) }, eyeZ: { value: o.mark ? o.mark.eye[2] : 0 }, eyeP: { value: new T.Vector3(...(o.mark ? o.mark.eye : [0, 0, 0])) }, lineN: { value: o.lineN ?? .8 }, uni: { value: o.uniform ? 1 : 0 }, uniB: { value: new T.Color(o.uniform?.yoke || '#aaaaaa') }, uniC: { value: new T.Color(o.uniform?.belt || '#2a2230') }, uniY: { value: new T.Vector4(...(o.mark ? [o.mark.chest[1] + (o.uniform?.dy || 0), o.mark.waist[1], .036, .03] : [1.4, 1, .03, .03])) }, under: { value: o.under ? 1 : 0 }, hasTag: { value: o.tag ? 1 : 0 }, neckY: { value: o.mark ? o.mark.neck[1] : 0 } }]), vertexShader: `
+export function cel3(o = {}) { const m = new T.ShaderMaterial({ glslVersion: T.GLSL3, defines: o.rp ? { HAS_RP: 1 } : {}, lights: true, side: o.side ?? T.FrontSide, transparent: false, uniforms: T.UniformsUtils.merge([T.UniformsLib.lights, { col: { value: new T.Color(o.color || '#ffffff').multiplyScalar(o.gain || 1) }, useMap: { value: o.map ? 1 : 0 }, tones: { value: o.tones || 0 }, useN: { value: o.normalMap ? (o.bump ?? 1) : 0 }, dark: { value: o.shade ?? 1 }, cut: { value: o.cut || 0 }, flat_: { value: o.flat ? 1 : 0 }, idv: { value: ((o.id ?? nid++) % 250) / 255 }, inner: { value: o.line ?? 1 }, thr: { value: o.thr ?? .12 }, solid: { value: o.solid ? 1 : 0 }, rep: { value: new T.Vector2(...(o.repeat || [1, 1])) }, lumLine: { value: o.lumLine || 0 }, shiny: { value: o.shiny || 0 }, face: { value: o.face ? 1 : 0 }, stencil: { value: 0 }, box: { value: new T.Vector3(...(o.box || [0, 0, 1])) }, eyeZ: { value: o.mark ? o.mark.eye[2] : 0 }, eyeP: { value: new T.Vector3(...(o.mark ? o.mark.eye : [0, 0, 0])) }, lineN: { value: o.lineN ?? .8 }, uni: { value: o.uniform ? 1 : 0 }, uniB: { value: new T.Color(o.uniform?.yoke || '#aaaaaa') }, uniC: { value: new T.Color(o.uniform?.belt || '#2a2230') }, uniY: { value: new T.Vector4(...(o.mark ? [o.mark.chest[1] + (o.uniform?.dy || 0), o.mark.waist[1], .036, .03] : [1.4, 1, .03, .03])) }, under: { value: o.under ? 1 : 0 }, pull: { value: o.pull || 0 }, uPC: { value: new T.Vector3() }, uPD: { value: new T.Vector3() }, uPR: { value: .2 }, mkN: { value: o.lines?.length || 0 }, mk: { value: [...Array(14)].map((_, i) => new T.Vector4(...(o.lines?.[i] || [0, 0, 0, 0]))) }, hasTag: { value: o.tag ? 1 : 0 }, neckY: { value: o.mark ? o.mark.neck[1] : 0 } }]), vertexShader: `
 #define USE_UV
 ${''}#include <common>
 #include <skinning_pars_vertex>
@@ -11,7 +11,7 @@ ${''}#include <common>
 #ifdef HAS_RP
 attribute vec3 rp;
 #endif
-out vec3 vO; out vec3 vN; out vec3 vP; out vec2 vU; out vec3 vW;
+out vec3 vO; out vec3 vN; out vec3 vP; out vec2 vU; out vec3 vW; uniform vec3 uPC, uPD; uniform float uPR, pull;
 void main(){ vU = uv; 
 #ifdef HAS_RP
  vO = rp;
@@ -24,6 +24,7 @@ void main(){ vU = uv;
 #include <skinnormal_vertex>
 #include <defaultnormal_vertex>
 #include <begin_vertex>
+ { vec3 q = position - uPC; transformed += uPD * exp(-dot(q, q) / (uPR * uPR)); }
 #include <skinning_vertex>
 #include <project_vertex>
 #include <worldpos_vertex>
@@ -33,16 +34,17 @@ void main(){ vU = uv;
 #else
  vW = (modelMatrix * vec4(transformed, 1.)).xyz;
 #endif
- vN = transformedNormal; vP = -mvPosition.xyz; }`, fragmentShader: `
+ vN = transformedNormal; vP = -mvPosition.xyz; if (pull > 0.) { vec4 c2 = projectionMatrix * vec4(mvPosition.xyz * (1. - pull / max(length(mvPosition.xyz), .2)), 1.); gl_Position.z = c2.z / c2.w * gl_Position.w; } }`, fragmentShader: `
 precision highp float; layout(location = 0) out highp vec4 outC; layout(location = 1) out highp vec4 outG;
 #include <common>
 #include <packing>
 #include <lights_pars_begin>
 #include <shadowmap_pars_fragment>
-in vec3 vO; in vec3 vN; in vec3 vP; in vec2 vU; in vec3 vW; uniform vec3 col, uShade, uTint, uRim, uDir; uniform float useMap, tones, useN, dark, cut, flat_, idv, inner, thr, solid, uRimAmt, lumLine, shiny, face, stencil, eyeZ, lineN, uni, under, hasTag, neckY; uniform sampler2D uTag; uniform vec3 box, eyeP, uniB, uniC; uniform vec4 uniY; uniform vec2 rep; uniform sampler2D uMap, uNor; uniform vec3 uLampP[6], uLampC[6]; uniform float uLampR[6]; uniform vec3 uDk;
+in vec3 vO; in vec3 vN; in vec3 vP; in vec2 vU; in vec3 vW; uniform vec3 col, uShade, uTint, uRim, uDir; uniform float useMap, tones, useN, dark, cut, flat_, idv, inner, thr, solid, uRimAmt, lumLine, shiny, face, stencil, eyeZ, lineN, uni, under, hasTag, neckY; uniform sampler2D uTag; uniform vec3 box, eyeP, uniB, uniC; uniform vec4 uniY; uniform vec2 rep; uniform sampler2D uMap, uNor; uniform vec3 uLampP[6], uLampC[6]; uniform float uLampR[6]; uniform vec3 uDk; uniform vec4 mk[14]; uniform int mkN;
 void main(){ float onFace = 0.; vec4 tx = vec4(1.); vec2 fq = (vO.xy - box.xy) / box.z; if (face > .5) { onFace = step(eyeZ - .055, vO.z) * step(0., fq.x) * step(fq.x, 1.) * step(0., fq.y) * step(fq.y, 1.); if (onFace > .5) tx = texture(uMap, fq); } else if (useMap > .5) tx = texture(uMap, vU * rep); float al = tx.a; if (al < cut) discard; vec3 base = col; if (face > .5) { if (onFace > .5) base = tx.rgb; } else if (useMap > .5 && stencil < .5) { vec3 c = tx.rgb; if (tones > .5) { float l = dot(c, vec3(.3, .59, .11)); float q = floor(l * tones + .5) / tones; c *= q / max(l, .001); } base *= c; }
 
  if (uni > .5 && under > .5) { float ax = abs(vO.x); if (ax < .16 && vO.y < neckY - .012 && vO.y > uniY.y) { base = uniC * 1.6; if (vO.y > neckY - .016) base = uniC * .4; } } else if (uni > .5) { float fr = step(.0, vO.z), ax = abs(vO.x); vec3 ink = vec3(.012, .008, .03); float px = fwidth(vO.y) * 1.3 + .0012; if (ax < uniY.w * 9. ) { if (vO.y > uniY.x - ax * .12) base = uniB; if (abs(vO.y - uniY.x + ax * .12) < px) base = ink; if (vO.y > uniY.y && fr > .5 && vO.y < uniY.x + .2) { if (abs(ax - .006) < px * .6) base = ink; } if (abs(vO.y - uniY.y) < uniY.z * .5) { base = uniC; if (fr > .5 && ax < .03) base = vec3(.42, .4, .45); } if (abs(abs(vO.y - uniY.y) - uniY.z * .5) < px) base = ink; vec2 pk = vec2(vO.x - .078, vO.y - uniY.x + .055); if (fr > .5) { if (abs(pk.x) < .046 && abs(pk.y) < .017) { base = hasTag > .5 ? texture(uTag, pk / vec2(.092, .034) + .5).rgb : uniC * .6; } } } }
+ for (int i = 0; i < mkN; i++) { if (vO.z < .02) break; vec2 a = mk[i].xy, b = mk[i].zw, q = vec2(abs(vO.x), vO.y), d = b - a; float dd = max(dot(d, d), 1e-6), h = clamp(dot(q - a, d) / dd, 0., 1.), w = dd < 1e-5 ? .009 : .0045 * (1. - .75 * abs(h * 2. - 1.)); float px = fwidth(vO.y) * .8; base = mix(base, base * vec3(.42, .25, .34), smoothstep(w + px, w, length(q - a - d * h)) * (dd < 1e-5 ? .55 : .9)); }
  vec3 N = normalize(vN); if (!gl_FrontFacing) N = -N; vec3 Ng = N; if (useN > 0.) { vec3 t = texture(uNor, vU).xyz * 2. - 1.; t.xy *= useN; vec3 q0 = dFdx(-vP), q1 = dFdy(-vP); vec2 s0 = dFdx(vU), s1 = dFdy(vU); vec3 q1p = cross(q1, N), q0p = cross(N, q0); vec3 Tn = q1p * s0.x + q0p * s1.x, Bn = q1p * s0.y + q0p * s1.y; float d = max(dot(Tn, Tn), dot(Bn, Bn)); float sc = d == 0. ? 0. : inversesqrt(d); N = normalize(Tn * t.x * sc + Bn * t.y * sc + N * t.z); }
  vec3 Ld = normalize((viewMatrix * vec4(uDir, 0.)).xyz); float nl = dot(N, Ld), sh = 1.;
 #if defined(USE_SHADOWMAP) && NUM_DIR_LIGHT_SHADOWS > 0

@@ -77,10 +77,10 @@ The owner's recording (a boy whose father is an astronaut), and still images fro
 Poppins Bold, off-white, small, only for a time or place the story needs.
 
 ## Known limits today
-- Hands have four poses: relaxed, open, fist, point. Held objects are still placed at the hand.
-- In full side view the mouth is small, so avoid it for long talking.
-- People cannot sit, kneel or lie down yet.
-- The sets are softer and plainer than the Mikoif ones: no ink lines, wood grain or clutter yet. This is the next thing to improve.
+- The look and movement now come from `engine/stage3.js`, `engine/people/` and `engine/mocap/`. The older tables above were written for the softer `film.js` look.
+- Hands touch and push, but fingers do not close around another person yet.
+- Two people fighting are two separate recordings placed together. Keep holds short and cut on contact.
+- In a full side view the hero's face is hard to read: turn him a little to the camera with `gaze`.
 
 ## Measured from the owner's reference (2026-12-31, 262 s of "Pure STRENGTH") and now the rule
 - 149 cuts, one every 1.8 s on average, half of them under 1.3 s. Almost no still frame.
@@ -89,3 +89,11 @@ Poppins Bold, off-white, small, only for a time or place the story needs.
 - Head turns first, shoulders 0.1 s later. People in the background react.
 - Slow motion at the top of a jump (`warp`), a two-frame impact drawing on the biggest hits, directional blur from the camera's own speed (`shutter`, `smear`).
 - Places are big, bright and busy: long shadows, a crowd, signs, one clear path for the hero.
+
+## Contact, faces, camera, smoke, audience (from the sumo test)
+- **Contact:** `person.spot` and `person.touch` find a place on the skin, `lTouch`/`rTouch` lay a flat hand on it, `person.dent` lets a soft body give way.
+- **Faces:** change at least once in every close-up. Hero: `squeeze`, `grit`, `puff`, `smirk`, single brows.
+- **Whip pan:** `whip()` joins two shots on the same movement. Do not use it on every cut.
+- **Smoke:** `engine/smoke.js`, drawn puffs with a light and a dark side. Keep it behind or below faces.
+- **Audience:** `engine/fans.js`, 24 people in 12 poses. They watch, tense up, gasp and go wild on cue.
+- **Quiet before the big hit:** take the sound and the colour away for about a second first.
