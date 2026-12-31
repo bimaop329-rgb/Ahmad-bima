@@ -9,7 +9,7 @@ N, R, O = 'am_fenrir', 'bm_george', 'am_michael'   # narrator, the rival boss, O
 # each line: [(voice, text, speed), ...], pause after
 L = [
  ([(N, "He stood on an elevator, high above a crowd, and told a man to cut the rope.", 1.1)], .3),
- ([(N, "Eighteen fifty-four, New York. Elevators mostly carry boxes. Because ropes snap.", 1.12)], .25),
+ ([(N, "Eighteen fifty-four, New York. Elevators mostly carry boxes. Because ropes snap.", 1.12)], 1.5),
  ([(N, "The rival boss has a fix. A thicker rope.", 1.1), (R, "My rope never breaks!", 1.05)], .25),
  ([(N, "But Elisha Otis asks a weird question. What if it does?", 1.06)], .3),
  ([(N, "So he takes a wagon spring, bolts it on top of his elevator, and ties the rope to that.", 1.14)], .2),
