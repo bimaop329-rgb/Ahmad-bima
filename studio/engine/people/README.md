@@ -13,3 +13,5 @@ Poses use the joint names of the `zach-d-films` skill: `{ lSh: [x, y, z], ... }`
 Touching: `const s = person.spot([x, y, z])` finds a place on the skin of the resting body. Pose that person first, then give the other one `lTouch: person.touch(s)`. `person.dent(centre, push, radius)` presses soft skin in.
 
 **Source and licence:** body, clothes, hair and textures come from MakeHuman and its community, released as CC0 (public domain), via the npm package `ara3d-data`. Makers of some hair and clothes: Margaret Toigo, Elvaerwyn, culturalibre, RehmanPolanski.
+
+A new look on the same body needs no downloads: add the person to `people.json` and run `python3 relook.py CHAR_NEW CHAR_OLD`. `look.toon.fine: 1` draws folds, stitches and pockets (`toonbody.js`, `cloth()`) and the finer face.
