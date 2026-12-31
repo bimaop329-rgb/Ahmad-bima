@@ -23,6 +23,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-018 | Videos are 10 to 15 minutes long. Replaces P-007 | "how long will it take to make 10 to 15 min long videos" | 31 Dec 2026 |
 | D-019 | Two kinds of long video: some with animated humans, some with only stick men. Study: `00_BIBLE/study-stickman.md` | "some videos will have animated humans and some will have just animated stick man like in this one" | 31 Dec 2026 |
 | D-020 | The style of the sumo test is very good but still needs improvement; sound and effects stay calm | "the style you did is very good but it needs improvement"; "the sounds and effects are too much" | 31 Dec 2026 |
+| D-021 | The story must be as well built as in the videos whose comments the owner sent | "i want quality story to be very well put togehter ... mine has to be that quality" | 31 Dec 2026 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -43,7 +44,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-012 | First what-if video: the night train | `04_STORY_IDEAS/IDEA_007_night-train.md` |
 | P-013 | The eight passengers and the train carriage | `01_CHARACTERS/whatif-cast_v01.jpg` |
 | P-016 | The sumo fight test: hands that touch people, stronger faces, whip pans, drawn smoke, a detailed audience, and Goro, Oki and the sumo hall | `04_STORY_IDEAS/IDEA_010_sumo-fight.md`, `tests/sumo/` |
-| P-017 | First stick-man-only video: One Undo a Day (IDEA_011) | `04_STORY_IDEAS/ideas.md` |
+| P-017 | First stick-man-only film: One Undo a Day, 70 s, with Grandpa and three children | `04_STORY_IDEAS/IDEA_011_one-undo-a-day.md`, `tests/undo/` |
 | P-010 | Supporting people: his mother, the keeper, the lamp people v02 | `01_CHARACTERS/supporting-people_v01.jpg` |
 
 ## Studio's own working choices (small, can be changed freely)

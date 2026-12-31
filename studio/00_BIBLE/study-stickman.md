@@ -40,12 +40,13 @@ Watched: the first 4.5 minutes of each. We learn the craft. We never copy their 
 
 ## Our two kinds of long video
 - **Kind H, humans:** cel-shaded 3D people and the stick-man hero. For big, dangerous, serious stories. Best example: `tests/sumo/`.
-- **Kind S, stick men only:** every person is a stick man. For everyday stories with one strange rule, and for funny ones. First test still to be made.
+- **Kind S, stick men only:** every person is a stick man. For everyday stories with one strange rule, and for funny ones. Best example: `tests/undo/`.
 - Same hero, same narrator, same calm sound rules in both. Choose the kind when the idea is chosen.
 
-## To build for kind S
-1. A stick-man family from one shared body: child, adult, old person, thin, big; hair, beards, glasses, hats.
-2. A new set of faces with half-closed eyes, side looks and single eyebrows.
-3. Hands that hold a cup, phone, door handle or bike.
-4. A clean close-up card for objects, and one corner counter.
-5. Home, street and school or work, in soft daylight.
+## What kind S is built from
+- People: `people.json` entries with `style` (hair: old, bob, flat, curl, bun, tail), `glasses`, `hood`, `sleeve`, `hands` (1.25 to 1.3 = bigger hands). All share one body and one clothes sheet, coloured with `dye`.
+- Normal face: `lid .4, brow -.7`. Round white eyes (`ring`) only for real shocks.
+- Places and props: `engine/places.js` (kitchen, classroom, street; kettle, mug, glass, button, truck). `keep` holds furniture people stand behind, or they are drawn on top of it in blurred shots.
+- `person.grip('R')` gives the palm, so a thing lies in an open hand.
+- Time running back: play the same moments in reverse (`REW` in `tests/undo/scene.js`).
+- Still missing: hands that close around a cup, child and old-age body shapes, more places.

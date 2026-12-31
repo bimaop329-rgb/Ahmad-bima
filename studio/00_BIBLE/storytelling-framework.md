@@ -43,3 +43,15 @@ Compare with the last three videos. At least **four of these seven** must differ
 
 ## Score before animation
 Give 1 to 5 for: hook, clear wish, rising trouble, fair twist, choice, ending, freshness. Anything under 4 goes back.
+
+## What viewers write under the videos the owner likes (two screenshots, 31 Dec 2026)
+A small sample, and some of the praise may itself be written by a machine. Still useful:
+| Comment, in short | What we do with it |
+|---|---|
+| laughed at for ten years, but he was only waiting; goosebumps | Hide a truth about a person everyone misjudges. Show it late, and let earlier scenes change their meaning |
+| mystery, betrayal, survival and secret training in one story (271 likes) | Mix two or three strong things. One idea alone is thin |
+| "my attention span is pretty bad but your stories are actually fun" (40 likes) | A small laugh or a new question every few seconds, then a real feeling |
+| "There is no tree. 8:00" | Viewers check. Before rendering, read the story once only for logic: days, hands, objects, who stands where |
+| "Most ai comment ever" (84 likes) | People smell machine writing. Plain spoken lines, concrete details, no grand sentences. Never post fake praise |
+
+**Double scene:** play one scene twice, the second time with the missing piece. It is the cheapest strong twist we have (see `tests/undo/`).

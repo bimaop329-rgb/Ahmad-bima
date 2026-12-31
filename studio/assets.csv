@@ -58,3 +58,12 @@ CHAR_FAN5_v01,Audience member 5,character,v01,PROPOSED,studio/engine/people/cast
 ENV_ARENA_v01,The sumo hall,environment,v01,PROPOSED,studio/engine/arena.js,made in code,STAGE_INK_v01;FANS_v01,
 FANS_v01,Detailed audience in 24 looks and 12 poses,engine,v01,PROPOSED,studio/engine/fans.png,made in code,MOCAP_v01,remake with fans_bake/
 SMOKE_v01,Drawn smoke and dust,engine,v01,PROPOSED,studio/engine/smoke.js,made in code,STAGE_INK_v01,
+CHAR_TOBI_HOODIE_v06,Tobi in the red hoodie,character,v06,PROPOSED,studio/engine/people/cast/CHAR_TOBI_HOODIE_v06.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,stick-man family
+CHAR_GRANDPA_v01,Grandpa,character,v01,PROPOSED,studio/engine/people/cast/CHAR_GRANDPA_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,stick-man family
+CHAR_KID_MIA_v01,Mia,character,v01,PROPOSED,studio/engine/people/cast/CHAR_KID_MIA_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,stick-man family
+CHAR_KID_DEX_v01,Dex,character,v01,PROPOSED,studio/engine/people/cast/CHAR_KID_DEX_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,stick-man family
+CHAR_KID_REMY_v01,Remy,character,v01,PROPOSED,studio/engine/people/cast/CHAR_KID_REMY_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,stick-man family
+CHAR_TEACHER_v01,The teacher,character,v01,PROPOSED,studio/engine/people/cast/CHAR_TEACHER_v01.bin.gz,CC0 MakeHuman data + own code,RIG_PEOPLE3D_v01,stick-man family
+ENV_KITCHEN_v01,The kitchen,environment,v01,PROPOSED,studio/engine/places.js,made in code,STAGE_INK_v01,
+ENV_CLASS_v01,The classroom,environment,v01,PROPOSED,studio/engine/places.js,made in code,STAGE_INK_v01,
+ENV_STREET_v01,The street with the bus stop,environment,v01,PROPOSED,studio/engine/places.js,made in code,STAGE_INK_v01,
