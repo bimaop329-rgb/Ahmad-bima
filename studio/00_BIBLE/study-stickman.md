@@ -41,7 +41,7 @@ Watched: the first 4.5 minutes of each. We learn the craft. We never copy their 
 ## Our two kinds of long video
 - **Kind H, humans:** cel-shaded 3D people and the stick-man hero. For big, dangerous, serious stories. Best example: `tests/sumo/`.
 - **Kind S, stick men only:** every person is a stick man. For everyday stories with one strange rule, and for funny ones. Best example: `tests/undo/`.
-- Same hero, same narrator, same calm sound rules in both. Choose the kind when the idea is chosen.
+- Same hero, same narrator, same sound rules in both (`study-sound.md`). Choose the kind when the idea is chosen.
 
 ## What kind S is built from
 - People: `people.json` entries with `toon` (top, trousers, shoe, hood, open, stripe, hem), `style` (hair: old, bob, flat, curl, bun, tail), `glasses`, `hands`. The cartoon body is built in code around the skeleton; a new person needs only `python3 studio/engine/people/toon_cast.py OLD NEW` (4 KB, no mesh).

@@ -46,4 +46,4 @@ Hypothetical: a grandfather is not part of Tobi's fixed life story yet.
 
 ## 7. Film
 `tests/undo/`: about 45 pictures in 70 seconds, one time list (`cues.json`) for picture and sound.
-Version 2 (31 Dec 2026) has the same story, voices and sound in the clean look (D-022).
+Version 2 (31 Dec 2026) has the same story in the clean look (D-022) with new voices, music and effects (D-023). It plays 1.1 times faster than the time list: 64 seconds.

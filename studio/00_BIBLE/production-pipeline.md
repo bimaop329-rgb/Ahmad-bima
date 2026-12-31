@@ -6,7 +6,7 @@
 | People | `engine/rig2d.js`, `cast.js`, `poses.js` | our own 2D rig, drawn at any angle |
 | Sets, camera, light, blur, grain | three.js 0.169 through `engine/film.js`, `sets.js` | MIT licence |
 | Turning code into frames | Chromium with Playwright, `engine/render.js` | 1920x1080, 30 frames a second, 4 at once |
-| Voice | Kokoro, `engine/voice.py`, `voices.json` | stock voices only |
+| Voice | Kokoro, `engine/voice.py`, `voices.json`, `engine/voice_chain.py` | stock voices only, see `study-sound.md` |
 | Music and effects | `engine/soundkit.py` | made in code, so no music licence is needed |
 | Final sound and export | ffmpeg 6.1, `engine/master.py` | about -14 LUFS, H.264 and AAC |
 | Checks | `engine/qc.py`, with Parakeet speech recognition | |
