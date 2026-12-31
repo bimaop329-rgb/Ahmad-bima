@@ -17,3 +17,4 @@ All PROPOSED. The channel now makes "What if" videos (D-012): the titles in the 
 | IDEA_008 | What If Everyone FORGOT You, One Person at a Time? | each hour the person who knows you least forgets you first | 24 hours, your mother is last | being seen |
 | IDEA_009 | What If You Had to Keep ONE Light On for 7 Nights? | something outside counts the lights with you | 7 nights, 7 bulbs | asking for help |
 | IDEA_010 | What If You Had to FIGHT a Sumo Wrestler? 19-second test, full script: `IDEA_010_sumo-fight.md` | step out of the ring and you lose | 1 step left | using your head, not your strength |
+| IDEA_011 | What If You Got ONE Undo Button Every Day? (stick men only) | it takes back the last minute, once a day, and only you remember | one press a day, seven days | being afraid of every mistake |
