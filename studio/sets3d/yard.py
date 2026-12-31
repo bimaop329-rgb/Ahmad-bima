@@ -52,7 +52,9 @@ def window(cx, cz, w, h, wall, front=True, shutters=True, flowerbox=True):
         B(0, .2, -h / 2 - .17, w * .95, .24, .2, terra, .02); n = 420; q = np.stack([G.uniform(-w * .47, w * .47, n), G.uniform(.08, .36, n), G.uniform(-.06, .2, n) - h / 2 - .02], 1); PP = np.array([P(*r) for r in q]); N = np.tile([0, -1, .6] if front else [1, 0, .6], (n, 1)).astype(float); leaves(PP, N, .085, ['#3f8d34', '#59ab3c', '#2f7030'], L); flowers(PP[:90] + N[:90] * .06, N[:90] + G.normal(size=(90, 3)) * .3, .042, ['#ff6fae', '#ffd1e6', '#ff4f8f'], LF)
 window(-6.45, 2.05, 1.4, 1.3, FY); window(4.4, 2.05, 1.3, 1.3, HX1, False); window(4.6, 4.18, .8, .75, HX1, False, False, False)
 # door, half open, warm room behind it
-dx0, dx1 = -3.65, -2.75; box((dx0 + dx1) / 2, FY + 1.7, 1.6, 3, .05, 2.6, warm, 0); box((dx0 + dx1) / 2, FY + .9, PF, 1.2, 1.8, .04, floor)
+dx0, dx1 = -3.65, -2.75; inw = painted('inw', '#e9b878', '#a8764a', 2, .2); box((HX0 + HX1) / 2, FY + 2.6, 1.8, HX1 - HX0 - .3, .06, 3, inw, 0); box((HX0 + HX1) / 2, (FY + BY) / 2, 3.2, HX1 - HX0 - .2, BY - FY - .1, .06, trim, 0)
+for k in range(3): box(-3.0 + (k % 2) * .5, FY + 2.54, 1.5 + k * .42, .34, .04, .3, [shut, floor, doorm][k], .01)
+box(-3.5, FY + 2.35, .95, .9, .4, 1.0, floor, .02); box((dx0 + dx1) / 2, FY + .9, PF, 1.2, 1.8, .04, floor)
 for x in (dx0 - .05, dx1 + .05): box(x, FY - .02, 1.58, .12, .14, 2.26, trimV)
 box((dx0 + dx1) / 2, FY - .03, 2.74, 1.2, .18, .14, trim); lt = bpy.data.lights.new('in', 'POINT'); lt.energy = 55; lt.color = srgb('#ffc070'); lt.shadow_soft_size = .3; o = bpy.data.objects.new('in', lt); s.collection.objects.link(o); o.location = (-3.2, FY + .9, 2.1)
 hinge = Matrix.Translation((dx0, FY, 0)) @ Matrix.Rotation(1.15, 4, 'Z')

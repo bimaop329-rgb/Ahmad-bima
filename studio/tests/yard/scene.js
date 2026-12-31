@@ -4,9 +4,9 @@ LOOK.clean = 1; const P = Object.fromEntries(await Promise.all(['wide', 'porch',
 const [B, X] = await Promise.all(['CHAR_TOBI_v09', 'CHAR_MAX_v02'].map(n => loadPerson(n))), sin = Math.sin, PI = Math.PI;
 const BAR = [1.75, .475, -.35], gx = z => { const a = [[8, 1.4], [4, .35], [2, -1.0], [.6, -2.6]]; for (let i = 0; i < 3; i++) if (z >= a[i + 1][0]) { const [p, q] = [a[i + 1], a[i]]; return p[1] + (q[1] - p[1]) * (z - p[0]) / (q[0] - p[0]); } return -2.6; };
 const film = (t, p, cam, folk, o = {}) => { folk.forEach(([w, f]) => { w.pose(f); cling(w, f); }); shot(t, { set: P[p], cam: P[p].cam(cam), people: folk, focus: o.focus || [0, .8, 0], shadowSize: o.shadow || 5, contact: touch(...folk.map(f => f[0])), ...o }); };
-const HAPPY = { happy: 1, open: .7, smile: 1, brow: .5, lid: 0 }, GRIT = { grit: .9, lid: .15, brow: -.6, angry: .6, red: .5 }, onBar = s => () => [BAR[0] + s * .24, BAR[1] + .05, BAR[2] - .02];
+const HAPPY = { happy: 1, open: .7, smile: 1, brow: .5, lid: 0 }, GRIT = { grit: .9, lid: .15, brow: -.6, angry: .6, red: .5 }, onBar = s => () => [BAR[0] + s * .24, BAR[1] + .046, BAR[2] + .022];
 // 1 · wide, the place: he marches down the path, proud of himself
-const walk = t => { const g = gait(t, { from: [-1.75, .04, 1.25], to: [-.35, .05, 3.05], t0: 0, t1: 2.9, L: .52, style: 'march' }); return flow(t => ({ ...gait(t, { from: [-1.75, .04, 1.25], to: [-.35, .05, 3.05], t0: 0, t1: 2.9, L: .52, style: 'march' }), face: { smile: 1, brow: .6, lid: .25 }, gaze: [1.6, 1.4, 6], gazeK: .7, chest: g.chest }), t); };
+const walk = t => { const g = gait(t, { from: [-1.75, .04, 1.25], to: [-.35, .05, 3.05], t0: 0, t1: 2.9, L: .52, style: 'walk' }); return flow(t => ({ ...gait(t, { from: [-1.75, .04, 1.25], to: [-.35, .05, 3.05], t0: 0, t1: 2.9, L: .52, style: 'walk' }), face: { smile: 1, brow: .6, lid: .25 }, gaze: [1.6, 1.4, 6], gazeK: .7, chest: g.chest }), t); };
 // 2 · low: the home-made barbell. He grabs it, pulls, nothing moves
 const lift = actor({ at: [1.75, .02, -.95], ry: 0, L: [.3, 1.0, .12], R: [-.3, 1.0, .12], face: { smile: .7, lid: .3, brow: .4 }, gaze: BAR, LF: [.2, 0, .1], RF: [-.2, 0, .1] }, [
   [3.45, { L: [.22, 1.12, .34], R: [-.22, 1.12, .34], lf: 'open', rf: 'open', ch: [-.08, 0, 0], sq: 1.02, face: { smile: .8, lid: .4, brow: .2 } }, { d: .14, a: .1 }],
