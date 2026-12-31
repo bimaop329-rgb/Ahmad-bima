@@ -12,10 +12,8 @@ Stand-alone animated stories about one boy, Tobi. Each video is a full story wit
 ## Look
 Working test in `videos/portal-test/` (three.js). `toon3d.js` holds the drawn look, `scene.js` the people, sets, light, blur and film finish. Render time ranges in parallel: `node render.js clip out.mp4 start end`, about 0.6 s a frame with four at once.
 
-## First story: "The Light in the Field"
-Hook: Every night he waits in the field where his brother disappeared. The light comes back. On the other side there are people, and one of them is wearing his brother's jacket.
-
-Open questions that carry the video: Is the brother alive? Why does the stranger have the jacket? Can Tobi get home? How long has he been gone?
+## First story
+"The Light in the Field": see `videos/light-in-the-field/direction.md`.
 
 ## Shape of every story
 1. The worst or strangest moment first
