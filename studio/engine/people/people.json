@@ -1114,5 +1114,90 @@
     "button": "#17857f"
    }
   }
+ },
+ "CHAR_TOBI_v09": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.46,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#1f1250",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "hands": 1.36,
+   "toon": {
+    "top": "#3a3650",
+    "trousers": "#3f6cc0",
+    "shoe": "#ffffff",
+    "tee": 1,
+    "torn": 1,
+    "band": "#ff4a3d",
+    "star": "#ffc83d",
+    "fine": 1
+   },
+   "style": "strands"
+  }
+ },
+ "CHAR_MAX_v02": {
+  "muscle": 0.42,
+  "weight": 0.52,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.72,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#1f1250",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "swept",
+   "hands": 1.36,
+   "toon": {
+    "top": "#17857f",
+    "trousers": "#33305c",
+    "shoe": "#f2ede4",
+    "open": 1,
+    "hem": 1,
+    "button": "#17857f",
+    "fine": 1
+   }
+  }
  }
 }

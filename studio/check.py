@@ -9,7 +9,7 @@ for a in A:
     if a['status'] not in ('APPROVED', 'PROPOSED', 'PLANNED', 'REPLACED'): E.append(f"{a['id']}: unknown status {a['status']}")
     if a['status'] != 'PLANNED' and not os.path.isfile(a['file']): E.append(f"{a['id']}: file missing: {a['file'] or '(none)'}")
     E += [f"{a['id']}: needs {d}, which is not listed" for d in a['depends'].split(';') if d and d not in ids]
-code = read('studio/engine/cast.js') + read('studio/engine/sets.js') + read('studio/engine/sets3.js') + read('studio/engine/station.js') + read('studio/engine/arena.js') + read('studio/engine/places.js') + read('studio/engine/hall.js') + read('studio/engine/people/people.json'); made = set(re.findall(r'\b(?:CHAR|ENV|PROP)_[A-Z0-9_]+_v\d\d[a-z]?\b', code))
+code = read('studio/engine/cast.js') + read('studio/engine/sets.js') + read('studio/engine/sets3.js') + read('studio/engine/station.js') + read('studio/engine/arena.js') + read('studio/engine/places.js') + read('studio/engine/hall.js') + ''.join(read(f) for f in glob.glob('studio/sets3d/*.py')) + read('studio/engine/people/people.json'); made = set(re.findall(r'\b(?:CHAR|ENV|PROP)_[A-Z0-9_]+_v\d\d[a-z]?\b', code))
 E += [f'{i}: used in the engine but not in assets.csv' for i in made - set(ids)]
 E += [f"{a['id']}: listed as made, but the engine does not have it" for a in A if a['type'] in ('character', 'environment') and a['status'] in ('APPROVED', 'PROPOSED') and a['id'] not in made]
 docs = glob.glob('studio/**/*.md', recursive=True)

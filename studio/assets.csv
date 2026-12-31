@@ -79,3 +79,7 @@ MUSIC_UNDO_v01,Music and effects for One Undo a Day,sound,v01,PROPOSED,studio/te
 CHAR_TOBI_v08,Tobi with three hair strands and a black T-shirt,character,v08,PROPOSED,studio/engine/people/cast/CHAR_TOBI_v08.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,cartoon body (toonbody.js); D-024
 CHAR_MAX_v01,Max age 19 the older brother,character,v01,PROPOSED,studio/engine/people/cast/CHAR_MAX_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,cartoon body; swept hair and teal jacket
 ENV_HALL_v01,The school sports hall,environment,v01,PROPOSED,studio/engine/hall.js,made in code,STAGE_INK_v01,crowd seats and a roof tile that breaks
+CHAR_TOBI_v09,Tobi with drawn clothes and shaped brows,character,v09,PROPOSED,studio/engine/people/cast/CHAR_TOBI_v09.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,same body as v08; look.toon.fine; P-024
+CHAR_MAX_v02,Max with drawn clothes,character,v02,PROPOSED,studio/engine/people/cast/CHAR_MAX_v02.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,same body as v01; P-024
+ENV_YARD_v01,The brothers' home with porch and garden,environment,v01,PROPOSED,studio/sets3d/yard.py,made in Blender by own code,STAGE_PLATE_v01,four cameras in tests/yard/plates; P-023
+STAGE_PLATE_v01,Drawn people inside rendered places,rig,v01,PROPOSED,studio/engine/plate.js,own code,STAGE_INK_v01,depth and shadow from the place; 00_BIBLE/visual-spec.md

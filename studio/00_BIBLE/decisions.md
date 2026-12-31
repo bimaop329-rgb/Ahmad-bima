@@ -31,6 +31,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-026 | Now: work on scripts, in the kind of the three videos and with the kind of thumbnails the owner sent (one impossible act, a huge number, a calm hero, a screaming bystander) | "good lets just work on scripts now. the pictures are the type of thumbnails we should go for and the videos are the type of videos we should go for based on the script" | 31 Dec 2026 |
 | D-027 | Movement must improve drastically, every movement; study Miko and Toi | "we still need to drastically improve movement every movement possible cause the long form will be similar to the videos i sent you" | 31 Dec 2026 |
 | D-028 | The owner wants to use ElevenLabs for the voices. Until the key is saved, stock voices are stand-ins | "i think i will use eleven labs for the voice just show me what i need to do" | 31 Dec 2026 |
+| D-029 | New visual standard: clean 2D characters with outlines inside rich, really rendered 3D places. First audit, specification, hero, model sheet, place and light, each approved, before any storyboard or episode. Single frames, never one collage as the finished work. Say so when a method is not good enough | the pasted document "VISUAL QUALITY UPGRADE", then eight reference pictures with "HERE" | 31 Dec 2026 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -57,6 +58,8 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-020 | Hero CHAR_TOBI_v08: three curled strands, black T-shirt with a small gold star, torn blue trousers, red wristband, bare feet | `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v08.jpg`, `tests/undo/` |
 | P-021 | First full long-form script: Laughed At, about 11 minutes, stick men only | `04_STORY_IDEAS/IDEA_012_laughed-at.md`, `05_SCRIPTS/laughed-at/` |
 | P-022 | New way of moving: hold a pose, snap on the word, still camera. Tested on the barbell scene of Laughed At, 41 s, with Max and a hall of 312 | `00_BIBLE/study-movement.md`, `engine/acting.js`, `tests/barbell/` |
+| P-023 | The visual specification: places rendered in Blender, people drawn live inside them. Proof: the yard, 12 s | `00_BIBLE/visual-spec.md`, `engine/plate.js`, `sets3d/`, `tests/yard/` |
+| P-024 | Hero CHAR_TOBI_v09: v08 with drawn clothes, shaped brows, light in the eyes, an orange patch on the knee; Max v02 the same way | `01_CHARACTERS/CHAR_TOBI/`, `tests/sheet/` |
 | P-010 | Supporting people: his mother, the keeper, the lamp people v02 | `01_CHARACTERS/supporting-people_v01.jpg` |
 
 ## Studio's own working choices (small, can be changed freely)

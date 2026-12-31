@@ -1,6 +1,8 @@
 # Visual identity and animation style
 **For "What if" videos (D-012 to D-015) this first part is the rule. The rest describes the earlier soft look, kept for reference.**
 
+**Newest (D-029, proposed): places are rendered in Blender and people drawn inside them. Read `00_BIBLE/visual-spec.md` first; it wins for places, light and shadow.**
+
 ## The clean look (D-022), used for stick-men films. It wins over anything below
 - Switch: `LOOK.clean = 1` (`engine/stage3.js`). No grain, no dark corners, no blur, no ink on rooms. Everything sharp.
 - People (`engine/people/toonbody.js`, `look.toon` in `people.json`): pure white head, a quarter of the height or more, one soft lavender shadow at the far edge, indigo line around every single part (arm, cuff, finger), fat round limbs, three fingers and a thumb. Their light is turned toward the camera, so no shadow of the room falls on a face.
