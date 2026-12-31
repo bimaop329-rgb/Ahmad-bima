@@ -26,7 +26,7 @@ put(soft(1.0, 110, 520), 10.75, .16); clap(Q['tap'], .09)                    # t
 hit(Q['crash'], .55, 47)                                                     # he lands
 for a in np.arange(12.95, 14.6, .05): put(band(.03, 700, 2600) * ex(.03, 110), a + r.uniform(0, .05), .022 * r.uniform(.4, 1) * np.sin((a - 12.8) / 1.95 * np.pi), r.uniform(-1, 1))  # soft clapping
 put(sum(np.sin(2 * np.pi * f * T(.2)) * ex(.2, 26 + i * 12) / (i + 1) for i, f in enumerate((880, 1460))), Q['tilt'] + .2, .06)  # one wooden knock: there she is
-hit(Q['boom'], .9, 44)
+hit(Q['boom'], .55, 44)
 n0 = int(Q['cut'] * SR); out[n0:] *= np.exp(-np.arange(N - n0) / SR * 9)[:, None]
 env = np.convolve(np.abs(voice), np.ones(4800) / 4800, 'same'); duck = 1 - .4 * np.clip(env * 12, 0, 1)
 x = np.tanh(out * duck[:, None]) + voice[:, None] * 1.25; sf.write(D + 'mix.wav', x / np.abs(x).max() * .9, SR)
