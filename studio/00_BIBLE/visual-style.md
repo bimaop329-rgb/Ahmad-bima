@@ -5,7 +5,7 @@
 - Switch: `LOOK.clean = 1` (`engine/stage3.js`). No grain, no dark corners, no blur, no ink on rooms. Everything sharp.
 - People (`engine/people/toonbody.js`, `look.toon` in `people.json`): pure white head, a quarter of the height or more, one soft lavender shadow at the far edge, indigo line around every single part (arm, cuff, finger), fat round limbs, three fingers and a thumb. Their light is turned toward the camera, so no shadow of the room falls on a face.
 - Rooms: smooth light, soft dark corners where things meet, rounded edges (`box` in `places.js`), warm lamps, rich but not neon colours, small things that tell who lives there.
-- Movement (`engine/life.js`): hands, head and eyes start early, swing a little past and settle; chest, shoulders, hair and strings follow; everybody breathes; the camera never stands still.
+- Movement (D-027): follow `00_BIBLE/study-movement.md`. Hold a clear pose, snap the whole body to the next one on the word (`engine/acting.js`), and keep the camera still. The older rule that the camera never stands still is dropped.
 - Before sending anything, put our frames next to frames of the reference videos.
 
 ## The What-if look (engine: `engine/stage3.js`, `engine/people/`, `engine/ink.js`)

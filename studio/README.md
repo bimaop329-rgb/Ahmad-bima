@@ -8,6 +8,7 @@ Home of the long-form animated story channel: one recurring boy, a new complete 
 | The boy | `00_BIBLE/protagonist.md`, sheets in `01_CHARACTERS/CHAR_TOBI/` |
 | The look | `00_BIBLE/visual-style.md` |
 | Videos with only stick men | `00_BIBLE/study-stickman.md` |
+| Movement: how the references do it and our rules | `00_BIBLE/study-movement.md` |
 | Rules of the universe | `00_BIBLE/world-rules.md` |
 | How we tell stories | `00_BIBLE/storytelling-framework.md` |
 | Established facts | `00_BIBLE/continuity-ledger.md` |
