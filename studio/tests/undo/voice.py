@@ -19,7 +19,7 @@ L = [('hook', 'N', "You have one undo button. And today, you already used it.", 
  ('sorry', 'N', "Soon, you stop being careful. You stop saying sorry. Why would you?", 1.01, 3.3),
  ('nine2', 'N', "Day nine. Juice on your shirt. Undo.", 1.03, 1.75), ('silly', 'N', "Your one undo, gone before eight o'clock.", 1.0, 1.72),
  ('truck', 'N', "Then you step into the road, and you don't look.", .98, 1.95), ('press', 'N', "You press it.", 1.05, .75), ('nothing', 'N', "Nothing.", .94, .6),
- ('hand', 'N', "But this time, there's a hand on your hood.", .99, 1.78), ('how', 'B', "How did you know?", 1.0, 0.76),
+ ('hand', 'N', "But this time, a hand pulls you back.", .99, 1.78), ('how', 'B', "How did you know?", 1.0, 0.76),
  ('mine', 'G', "I never used mine on a shirt.", .98, 1.95),
  ('truth', 'N', "The kettle. The bus stop. Every single morning.", .97, 2.32), ('wait', 'N', "He was never strange. He'd already seen what happens.", .96, 2.55),
  ('next', 'N', "The next day, Grandpa reaches for his tea.", 1.02, 2.1), ('already', 'G', "You used it already?", 1.05, 1.2), ('worth', 'B', "Worth it.", .97, .65)]

@@ -9,7 +9,17 @@ Status: **PROPOSED** (P-001, P-003, P-009), except that he is a boy who grows, f
 - **Strength:** he does not stop. He is not clever or special at the start.
 - **Under pressure:** goes quiet, looks at his hands, then does something brave and badly planned.
 
-## How to recognise him at any age
+## The stick-man hero now: `CHAR_TOBI_v08` (D-024, P-020)
+Use this version in every new long video. It replaces the spiky hair and the navy clothes described further down.
+1. **Hair:** three thin dark strands from one spot on top of a bald round head. The middle one is the tallest, each ends in a loose curl, and they bounce when he moves.
+2. **Shirt:** black T-shirt `#35313f` with a small gold star on his left chest.
+3. **Trousers:** blue `#4a6fb5`, torn off halfway down the shin. Bare feet.
+4. **Red wristband** `#ff4a3d` on his left wrist.
+
+He must not become a copy of the reference: always three strands, never one curl, never a yellow shirt, no star bracelet, no gold lines on the arms.
+Picture: `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v08.jpg`. Leave space above his head in close-ups, or the hair is cut off.
+
+## Older versions: how to recognise him at any age
 1. Dark spiky hair that sweeps to one side
 2. Perfectly round, pale head
 3. Navy as his colour

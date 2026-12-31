@@ -44,7 +44,7 @@ Watched: the first 4.5 minutes of each. We learn the craft. We never copy their 
 - Same hero, same narrator, same sound rules in both (`study-sound.md`). Choose the kind when the idea is chosen.
 
 ## What kind S is built from
-- People: `people.json` entries with `toon` (top, trousers, shoe, hood, open, stripe, hem), `style` (hair: old, bob, flat, curl, bun, tail), `glasses`, `hands`. The cartoon body is built in code around the skeleton; a new person needs only `python3 studio/engine/people/toon_cast.py OLD NEW` (4 KB, no mesh).
+- People: `people.json` entries with `toon` (top, trousers, shoe, hood, open, stripe, hem, tee, torn, band, star), `style` (hair: strands, old, bob, flat, curl, bun, tail), `glasses`, `hands`. The cartoon body is built in code around the skeleton; a new person needs only `python3 studio/engine/people/toon_cast.py OLD NEW` (4 KB, no mesh).
 - Movement: scenes give plain poses, `livePeople()` in `engine/life.js` adds overshoot and follow-through. A hand with the pose `hold` is left alone, so it stays on its object. Hands near the big head are pushed to its side.
 - Normal face: `lid .4, brow -.7`. Round white eyes (`ring`) only for real shocks.
 - Places and props: `engine/places.js` (kitchen, classroom, street; kettle, mug, glass, button, truck). `keep` holds furniture people stand behind, or they are drawn on top of it in blurred shots.

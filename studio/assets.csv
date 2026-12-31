@@ -67,7 +67,7 @@ CHAR_TEACHER_v01,The teacher,character,v01,REPLACED,studio/engine/people/cast/CH
 ENV_KITCHEN_v01,The kitchen,environment,v01,PROPOSED,studio/engine/places.js,made in code,STAGE_INK_v01,
 ENV_CLASS_v01,The classroom,environment,v01,PROPOSED,studio/engine/places.js,made in code,STAGE_INK_v01,
 ENV_STREET_v01,The street with the bus stop,environment,v01,PROPOSED,studio/engine/places.js,made in code,STAGE_INK_v01,
-CHAR_TOBI_HOODIE_v07,Tobi in the red hoodie,character,v07,PROPOSED,studio/engine/people/cast/CHAR_TOBI_HOODIE_v07.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,cartoon body (toonbody.js)
+CHAR_TOBI_HOODIE_v07,Tobi in the red hoodie,character,v07,REPLACED,studio/engine/people/cast/CHAR_TOBI_HOODIE_v07.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,cartoon body (toonbody.js)
 CHAR_GRANDPA_v02,Grandpa,character,v02,PROPOSED,studio/engine/people/cast/CHAR_GRANDPA_v02.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,cartoon body (toonbody.js)
 CHAR_KID_MIA_v02,Mia,character,v02,PROPOSED,studio/engine/people/cast/CHAR_KID_MIA_v02.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,cartoon body (toonbody.js)
 CHAR_KID_DEX_v02,Dex,character,v02,PROPOSED,studio/engine/people/cast/CHAR_KID_DEX_v02.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,cartoon body (toonbody.js)
@@ -76,3 +76,4 @@ CHAR_TEACHER_v02,The teacher,character,v02,PROPOSED,studio/engine/people/cast/CH
 VOICE_NARRATOR_v02,Narrator voice am_fenrir + am_liam,voice,v02,PROPOSED,studio/tests/undo/voice.py,Kokoro stock voices,,style of the reference channels; not a copy of a person
 VOICE_CHAIN_v01,Voice finishing,sound,v01,PROPOSED,studio/engine/voice_chain.py,own code,,
 MUSIC_UNDO_v01,Music and effects for One Undo a Day,sound,v01,PROPOSED,studio/tests/undo/sound.py,made in code,,
+CHAR_TOBI_v08,Tobi with three hair strands and a black T-shirt,character,v08,PROPOSED,studio/engine/people/cast/CHAR_TOBI_v08.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,cartoon body (toonbody.js); D-024

@@ -33,7 +33,7 @@ The last scene is the kettle scene again, the other way round: now you save Gran
 **NARRATOR:** Soon, you stop being careful. You stop saying sorry. Why would you?
 **NARRATOR:** Day nine. Juice on your shirt. Undo. Your one undo, gone before eight o'clock.
 **NARRATOR:** Then you step into the road, and you don't look. You press it. Nothing. *(Black. Silence.)*
-**NARRATOR:** But this time, there's a hand on your hood.
+**NARRATOR:** But this time, a hand pulls you back.
 **YOU:** How did you know? *(He opens his hand. The same button, grey.)*
 **GRANDPA:** I never used mine on a shirt.
 **NARRATOR:** The kettle. The bus stop. Every single morning. He was never strange. He'd already seen what happens.
@@ -41,7 +41,7 @@ The last scene is the kettle scene again, the other way round: now you save Gran
 **GRANDPA:** You used it already? **YOU:** Worth it.
 
 ## 6. People and places
-`CHAR_TOBI_HOODIE_v07`, `CHAR_GRANDPA_v02`, `CHAR_KID_MIA_v02`, `CHAR_KID_DEX_v02`, `CHAR_KID_REMY_v02`, `CHAR_TEACHER_v02`. `ENV_KITCHEN_v01`, `ENV_CLASS_v01`, `ENV_STREET_v01`.
+`CHAR_TOBI_v08`, `CHAR_GRANDPA_v02`, `CHAR_KID_MIA_v02`, `CHAR_KID_DEX_v02`, `CHAR_KID_REMY_v02`, `CHAR_TEACHER_v02`. `ENV_KITCHEN_v01`, `ENV_CLASS_v01`, `ENV_STREET_v01`.
 Hypothetical: a grandfather is not part of Tobi's fixed life story yet.
 
 ## 7. Film
