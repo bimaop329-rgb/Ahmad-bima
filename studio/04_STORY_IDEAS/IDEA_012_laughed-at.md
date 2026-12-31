@@ -36,7 +36,7 @@ Every laugh makes you one kilo stronger and every clap takes a kilo away. You wa
 | Bucket, goat, glue; a cough in the opera; red corners in the picture | bad luck | it was Max |
 
 ## 5. Length
-130 lines, 1,889 words. The table read with our voices runs 8 min 52 s with no room for the pictures. Finished film: about 11 minutes (estimate).
+148 lines, 2,161 words. The table read with our voices runs 9 min 57 s with no room for the pictures. Finished film: about 12 to 13 minutes (estimate).
 
 ## 6. People and places
 - You (CHAR_TOBI_v08), Max (19, new), Mom, Magnus Kroll (big, new), doctor, one farmer, one pianist, crowds. Little Max and you at six with the baby hair.
