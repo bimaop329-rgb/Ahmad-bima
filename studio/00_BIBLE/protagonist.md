@@ -11,7 +11,7 @@ Status: **PROPOSED** (P-001, P-003, P-009), except that he is a boy who grows, f
 
 ## The stick-man hero now: `CHAR_TOBI_v08` (D-024, P-020)
 Use this version in every new long video. It replaces the spiky hair and the navy clothes described further down.
-1. **Hair:** three thin dark strands from one spot on top of a bald round head. The middle one is the tallest, each ends in a loose curl, and they bounce when he moves.
+1. **Hair:** three short dark strands on top of a bald round head. Each is a short stem and then a tight round loop, the same thickness all the way, with a round end (measured on the curl in the owner's reference). The middle one is the tallest, about half the head's radius. They bounce, and like a drawing they always show their curl to the camera. Long, hardly curled strands were rejected ("the hair is too long and not curly enough").
 2. **Shirt:** black T-shirt `#35313f` with a small gold star on his left chest.
 3. **Trousers:** blue `#4a6fb5`, torn off halfway down the shin. Bare feet.
 4. **Red wristband** `#ff4a3d` on his left wrist.
