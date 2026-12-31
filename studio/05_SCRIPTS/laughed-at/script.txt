@@ -1,7 +1,7 @@
 # 1. Don't clap
 * You, tiny, under a giant steel ring as big as a house. Your knees shake. Counter in the corner: 26,000 KG.
 N: There are thirty-eight tons of steel above your head. You are the only thing holding it up. And forty thousand people are about to do the worst thing they could possibly do.
-* Row four. A woman with tears on her face lifts her hands.
+* Row four. A woman with tears on her face lifts her hands. Her wedding ring is bent.
 N: Clap.
 Y: No, no, no! Don't clap!
 * One clap. The counter drops by one. Black.
@@ -14,6 +14,9 @@ N: Every day of your life starts the same way. You walk into the kitchen. Your b
 M: Ha! Look at that face!
 * He writes in a red notebook. Counter: 1 KG (nobody explains it yet).
 N: Then he writes something down. He has a red notebook, and he's had it for ten years. Every stupid thing you ever did is in there. With the date.
+* Mom at the stove. Her shoulders shake. She puts a hand over her mouth and leaves the kitchen. Her wedding ring is bent. Nobody asks.
+N: Mom is different. Mom never laughs at you. Not once, in sixteen years. When something is funny, she puts a hand over her mouth and leaves the room. You think she is the only one on your side.
+* Birthday pictures on the wall. You and a cake. Never a guest, never a clown.
 * In the bin behind Max: an opened letter with a university stamp. Two seconds, nobody mentions it.
 N: Max is nineteen. He could be anywhere. Instead he took a job driving your school bus. You think he just didn't want to miss anything.
 M: Good morning, everybody! Guess who called his teacher Mom again!
@@ -47,8 +50,13 @@ N: Wow, you think. He can't even give me this.
 
 # 4. The rules
 * Kitchen at night. You, a sack of potatoes, the fridge, Mom in a dressing gown.
-N: So you test it. Rule one. When somebody laughs at you, you get one kilo stronger. Rule two. When somebody claps, you lose one.
-* Mom laughs: you lift a kilo of sugar. She claps politely: it falls on your foot.
+N: So you test it. Rule one. When somebody laughs at you, you get one kilo stronger.
+* Max laughs in the doorway. You lift a kilo of sugar with one hand.
+N: Rule two. When somebody claps, you lose one.
+Y: Mom, clap for me.
+* Mom goes pale. She does not look at your face. She looks at your hands.
+A: Do I have to?
+* She claps. Once, very softly, the way you clap for a baby. The sugar falls on your foot.
 N: Rule three. Every person counts once. Only the last thing they did. So Max can laugh all morning. He is still one kilo.
 N: Rule four. You have to hear it. A video of you gets ninety million views, and you still can't open the pickles.
 N: And rule five. At sunrise, it all goes back to zero.
@@ -100,11 +108,13 @@ M: No.
 N: He could explain it. You can see him almost do it. Then he puts the red notebook in his bag, and he walks to the door.
 M: Don't skip breakfast.
 N: That's it. Ten years, and that's all he says.
+* Mom stands in the hall. She opens her mouth, too. And closes it.
+N: Mom almost says something, too. In this family, everybody almost says something.
 * The door closes. Four chairs. One cow.
 = 1.2
 
 # 8. Very bad luck
-* Kitchen. Silence. You eat alone. Counter: 0 KG.
+* Kitchen. Silence. Mom has the early shift. You eat alone. Counter: 0 KG.
 N: The first morning without Max is perfect. Nobody laughs at you. You walk to school like a king. Then you stop on the stairs. You know. For the view.
 N: But strange things start to happen. On Monday, a bucket of paint falls on you, in front of ten builders.
 * Ten builders laugh. Color comes back into your lips. Counter: 10 KG.
@@ -199,8 +209,22 @@ N: You remember that day. Your stupid brother put a bedpan on your head, and the
 N: Because a heart is a muscle, too.
 = 1.0
 N: Eleven beds. Eleven laughs. It beats right. Don't tell him.
+* Next page. Mom sits on the bed with a bowl of soup. You eat a spoon. She claps for you. Behind her, the line breaks. Only little Max sees it.
+N: Day four. Mom came with soup. He ate it, and she clapped. And the line broke. I told her that clapping gives me a headache. She must never know.
+* Row four. The woman with the bent ring reads it, twelve meters high. It is Mom.
+N: But Mom has a secret, too. She just never wrote it down.
+* Soft colors. Mom at a window with a newborn. He pulls a face. She laughs out loud. His tiny hand closes around her hand. Tighter. Tighter.
+N: You were three weeks old. You pulled a face, and she laughed. And you held her hand so tight that her wedding ring bent.
+* The side of the crib comes off in your small fists. Mom stares. Then she claps, very softly. Your hands open.
+N: A baby who can bend gold isn't funny. What happens when he hugs somebody? So she found the one thing that made you soft again. She clapped.
+N: She clapped when you ate. She clapped you to sleep. No clowns. No guests. No funny uncle. For six years, she kept every laugh away from you. And she told nobody. Not even Max.
+* She claps at the crib, tired and happy. Behind her back, your lips are a little blue. She does not see it.
+N: She thought she was keeping you safe.
+= 1.2
+* Row four. Mom looks at her own hands.
+N: Two people loved you. One made you strong. One made you weak. And they never told each other.
 * The pages turn. Every scene again, from Max's side.
-N: Day two. The bus, nine. The classroom, twenty-eight. Safe. Sunday. No school today. Chicken suit. Two hundred. Safe.
+N: Day thirty. The bus, nine. The classroom, twenty-eight. Safe. Sunday. No school today. Chicken suit. Two hundred. Safe.
 * Max behind the wall with a rope and a bucket. Behind the hedge with a goat. Running, out of breath, looking at his watch.
 N: The doctor. Four laughs. He listened twice. Safe. Ten builders, one bucket. Safe. One goat. Safe.
 * The dark balcony in the opera. Max coughs into his sleeve. His eyes are wet.
@@ -211,11 +235,13 @@ N: And a letter from a university, nine hundred kilometers away. Under it, he wr
 N: Ten years. Three thousand six hundred mornings. He never wrote down your mistakes. He wrote down that you were still here.
 
 # 14. The face
-* The whole stadium is silent. Nobody laughs. Row four. A woman with tears on her face lifts her hands.
-N: The stadium goes quiet. And in row four, a woman starts to cry. And she lifts her hands. And here we are.
+* The whole stadium is silent. Nobody laughs. Row four. Mom, with tears on her face, lifts her hands.
+N: The stadium goes quiet. And in row four, Mom starts to cry. And she lifts her hands. And here we are.
 Y: No, no, no! Don't clap!
+* Mom does not clap. She puts both hands over her mouth. But the man behind her has seen her cry. He wipes his eyes. And he claps.
+N: She would never do that again. But the man behind her does.
 * One clap. Ten. A thousand. 26,000. 21,000. 15,000. Your knee hits the floor. Kroll groans beside you.
-N: They can't help it. They love him. They love you. And it is crushing you. There are still six hundred people under that ring.
+N: They can't help it. They love him. They love you. And it is crushing you. There are still six hundred people under that ring. And Mom is one of them.
 Y: Max! Say something funny!
 * Max opens his mouth. Nothing comes. He is crying.
 N: For the first time in ten years, he has nothing.
@@ -231,7 +257,11 @@ Y: Do you want to see it?
 * Your face on the big screen, twelve meters high. You close your eyes. You take a breath. And you do the face. We finally see it. It is terrible.
 = 2.2
 C: Mommy? What is wrong with him?
-* Nothing. Nothing. Then forty thousand people, all at once.
+* Nothing. Nothing. Row four. Slowly, Mom takes her hands away from her mouth.
+N: Mom knows that face. She saw it once. You were three weeks old.
+* And Mom laughs. Out loud. With her whole body.
+N: You have never heard that laugh before. It sounds exactly like Max.
+* Then forty thousand people, all at once.
 = 1.5
 * 20,000. 31,000. 38,000. The ring goes up. People run out under it, holding their stomachs. Kroll is crying with laughter and still pushing.
 N: You stand up. You carry thirty-eight tons across the stage, like a waiter with a tray. And you put it down so softly, it doesn't even ring.
@@ -243,6 +273,9 @@ M: Don't!
 M: If you want to thank him, laugh.
 * And they do. It sounds different now. You start laughing too. Counter: 40,001.
 N: Forty thousand. And one.
+* Behind the stage. Mom holds both of you at the same time.
+A: I clapped for you every night.
+Y: I know. I liked it.
 * Kroll gives you the trophy. He wants to clap. He stops himself.
 K: I lost. To that face.
 K: Ha. Ha.
@@ -269,5 +302,7 @@ N: In September, Max takes the train. Nine hundred kilometers. And every morning
 = 0.6
 * They roar. Color comes into your face. Counter: 301 KG.
 N: Three hundred and one.
+* Across the table, Mom looks at the bowl on your head. Her shoulders shake. She does not cover her mouth. Milk comes out of her nose.
+N: And two.
 * You write it down. One word. The last picture: SAFE.
 = 2.0

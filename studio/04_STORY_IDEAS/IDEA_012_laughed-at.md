@@ -7,7 +7,7 @@ Status: **PROPOSED** (P-021). First full long-form script, stick men only. Scrip
 - What If Clapping Could KILL You?
 
 ## 2. Premise
-Every laugh makes you one kilo stronger and every clap takes a kilo away. You want applause more than anything, and the brother who has laughed at you all your life has been keeping you alive.
+Every laugh makes you one kilo stronger and every clap takes a kilo away. You want applause more than anything, and the brother who has laughed at you all your life has been keeping you alive. Your mother has a secret of her own (the owner's idea, D-033): she found out when you were a baby, told nobody, and clapped every night to make you soft again.
 
 ## 3. The rules
 1. Somebody laughs at you: one kilo more. 2. Somebody claps: one kilo less. 3. Every person counts once, and only the last thing they did. 4. You must hear it. 5. At sunrise it goes back to zero.
@@ -16,6 +16,7 @@ Every laugh makes you one kilo stronger and every clap takes a kilo away. You wa
 - **What he wants is what hurts him.** Applause is the wish and the weapon. The villain wins by being kind.
 - **Big numbers and big lifts** for the thumbnail and the middle: bar, cow, elephant, anchor, opera stage, 38 tons.
 - **A person everyone misjudges** (what viewers praised in the comments the owner sent), shown twice: once as we saw it, once from his side.
+- **Two secrets, one each:** Max knows that laughter keeps the heart going. Mom knows that laughter makes you dangerously strong. Neither tells the other, so one makes you strong and the other makes you weak, both out of love.
 - **The hero's own choice ends it:** he gives up looking great.
 
 | Clue | We think | The truth |
@@ -26,6 +27,12 @@ Every laugh makes you one kilo stronger and every clap takes a kilo away. You wa
 | He screams "Stop clapping!" | jealous | he sees your lips turn blue |
 | Stopping on the stairs, blue lips | weak and lazy | the heart was never well |
 | "Don't skip breakfast" | cold goodbye | that is his daily check |
+| Mom never laughs; hand over her mouth | she is the only one on your side | she is afraid of what a laugh does |
+| No guests, no clown in the birthday pictures | lonely | she kept laughter away |
+| Her bent wedding ring | nobody asks | your grip, three weeks old |
+| "Do I have to?" and the soft clap at night | tired | she knows exactly what a clap does |
+| The woman in row four lifts her hands | she is about to clap | it is Mom, covering her mouth; the man behind her claps |
+| The secret winning face | silly habit | the face that made Mom laugh when you were three weeks old |
 | Bucket, goat, glue; a cough in the opera; red corners in the picture | bad luck | it was Max |
 
 ## 5. Length

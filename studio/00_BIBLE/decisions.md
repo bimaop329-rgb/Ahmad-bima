@@ -35,6 +35,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-030 | The new visual style (rendered 3D places with drawn people inside, shown in the yard clip) is APPROVED | asked "are you happy with the new picture style and the new Tobi from the 12-second video": "yes i like the new style and the new tobi" | 31 Dec 2026 |
 | D-031 | Hero CHAR_TOBI_v09 is APPROVED | the same answer | 31 Dec 2026 |
 | D-032 | The owner reads the script and sends reference pictures for each scene; scenes are built from them | "i will look at your script ans send you reference images for each scene i think that will be better" | 31 Dec 2026 |
+| D-033 | In Laughed At, Mom knew: she laughed at the baby, he gripped her hand too tight, she told nobody, kept laughter away from him and always clapped so he would not be strong | "the mother laughed at the child, and the child like tightened his grip while holding the mother's hand, so the mother knew, but she did not tell the siblings" and "she would always clap so that he won't be strong as a baby" | 31 Dec 2026 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
