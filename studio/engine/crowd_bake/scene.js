@@ -1,0 +1,4 @@
+// node ../render.js . bake ../crowd      photographs the crowd in station light, about 1.5 min
+import { loadPerson, SUN } from '/engine/stage3.js'; import { bakeCrowd } from '/engine/crowd.js';
+const L = [['ADA'], ['BRAM'], ['COLE'], ['HANA'], ['IRIS'], ['JUDE'], ['NOOR'], ['VICTOR'], ['COLE', { skin: '#8a5233', hair: '#241a22', tint: '#f0b04a', freckles: 0 }], ['HANA', { tint: '#ff9a80', hair: '#7a3f2a' }], ['IRIS', { skin: '#eab08a', hair: '#8b4a2a', tint: '#8fb4ff' }], ['JUDE', { skin: '#d9a27a', hair: '#5a3626', tint: '#c8d2ff', beard: 0 }], ['NOOR', { tint: '#9fd0ff', hair: '#c9a05a', skin: '#efbb94' }], ['BRAM', { tint: '#ffb070', hair: '#d8d3da', beard: 0 }]];
+window.renderAt = () => { }; window.bake = async () => { SUN.dir.value.set(-.55, .6, -.5).normalize(); SUN.tint.value.set('#ffffff'); SUN.shade.value.set('#8b7ac4'); const f = []; for (const [n, o] of L) f.push({ p: await loadPerson(`CHAR_${n}_v01`, o) }); return bakeCrowd(f); };

@@ -249,5 +249,40 @@
    "tint": "#c9a4ff",
    "gain": 2.4
   }
+ },
+ "CHAR_TOBI_WHATIF_v05": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.46,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#d6d4ee",
+   "hair": "#241c30",
+   "dye": [
+    "#c4453f",
+    "#3b4675"
+   ],
+   "shoe": "#ece7ee",
+   "line": 0.0085
+  }
  }
 }

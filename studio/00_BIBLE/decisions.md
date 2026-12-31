@@ -37,6 +37,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-009 | His design CHAR_TOBI_12_v03 in the D-011 look: spiky dark hair, navy T-shirt, gold star. Hair A (clean head) or hair B (full hair, `v03b`) | `01_CHARACTERS/CHAR_TOBI/` |
 | P-014 | First thumbnail for the night train | `03_THUMBNAILS/night-train_v01.jpg` |
 | P-011 | The stick man's own design CHAR_TOBI_WHATIF_v04: spiky dark hair, red sleeveless top | `01_CHARACTERS/whatif-cast_v01.jpg` |
+| P-015 | Movement from real recordings (`engine/mocap/`), hero CHAR_TOBI_WHATIF_v05: a real 3D body with a round drawn head | `tests/station/` |
 | P-012 | First what-if video: the night train | `04_STORY_IDEAS/IDEA_007_night-train.md` |
 | P-013 | The eight passengers and the train carriage | `01_CHARACTERS/whatif-cast_v01.jpg` |
 | P-010 | Supporting people: his mother, the keeper, the lamp people v02 | `01_CHARACTERS/supporting-people_v01.jpg` |
@@ -54,4 +55,5 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 |---|---|---|
 | Q-001 | Does every video need a portal and another planet, or can some stay at home? | A portal in most, not all. The skill allows time travel, home stories and more, and variety protects the channel from looking copy-pasted |
 | Q-002 | Serious every time, or sometimes funny? | Serious heart, small natural humour |
+| Q-004 | Is the station test close enough to start the first full video? On 2026-12-31 the owner said of the chase test: "not up to this level at all", "his movement is in sync and put very well ours is not", "lets keep improving it" | Judge `tests/station/` first |
 | Q-003 | Channel name | Decide before the first upload |

@@ -81,3 +81,11 @@ Poppins Bold, off-white, small, only for a time or place the story needs.
 - In full side view the mouth is small, so avoid it for long talking.
 - People cannot sit, kneel or lie down yet.
 - The sets are softer and plainer than the Mikoif ones: no ink lines, wood grain or clutter yet. This is the next thing to improve.
+
+## Measured from the owner's reference (2026-12-31, 262 s of "Pure STRENGTH") and now the rule
+- 149 cuts, one every 1.8 s on average, half of them under 1.3 s. Almost no still frame.
+- Every body moves like a real one: weight, wind-up, follow-through, planted feet. Use `engine/mocap/` for everybody, never a hopping puppet.
+- Action, word and sound share one time. Put it in `cues.json`; the picture and `sound.py` both read it, and footsteps come from the recording (`bake marks`).
+- Head turns first, shoulders 0.1 s later. People in the background react.
+- Slow motion at the top of a jump (`warp`), a two-frame impact drawing on the biggest hits, directional blur from the camera's own speed (`shutter`, `smear`).
+- Places are big, bright and busy: long shadows, a crowd, signs, one clear path for the hero.
