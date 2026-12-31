@@ -1,0 +1,253 @@
+{
+ "CHAR_BRAM_v01": {
+  "muscle": 0.6,
+  "weight": 0.92,
+  "height": 0.5,
+  "ideal": 0.75,
+  "gender": 1,
+  "age": 0.68,
+  "race": {
+   "caucasian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.6
+  },
+  "wear": {
+   "outfit": "male_worksuit01",
+   "shoes": "shoes03",
+   "hair": "short01"
+  },
+  "look": {
+   "skin": "#dd9468",
+   "hair": "#a8522a",
+   "eye": "#5a7a5a",
+   "beard": "full",
+   "browW": 1.4,
+   "age": 0.3,
+   "cheek": "#d0503c"
+  }
+ },
+ "CHAR_HANA_v01": {
+  "muscle": 0.45,
+  "weight": 0.42,
+  "height": 0.5,
+  "ideal": 0.75,
+  "gender": 0,
+  "age": 0.45,
+  "race": {
+   "asian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "male_casualsuit05",
+   "shoes": "shoes03",
+   "hair": "toigo_blunt_bob_with_bangs"
+  },
+  "look": {
+   "skin": "#efb48a",
+   "hair": "#2c1d34",
+   "eye": "#6a4020",
+   "lash": 1,
+   "browW": 0.7,
+   "lips": "#c05c56",
+   "tint": "#c7e0a8",
+   "gain": 1.9
+  }
+ },
+ "CHAR_COLE_v01": {
+  "muscle": 0.45,
+  "weight": 0.35,
+  "height": 0.48,
+  "ideal": 0.75,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.6,
+   "torso/torso-vshape-decr": 0.3,
+   "nose/nose-point-up": 0.4
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03",
+   "hair": "culturalibre_hair_05"
+  },
+  "look": {
+   "skin": "#eaa878",
+   "hair": "#b5702f",
+   "eye": "#4a86b8",
+   "freckles": 1,
+   "tint": "#a9c0e8"
+  }
+ },
+ "CHAR_IRIS_v01": {
+  "muscle": 0.45,
+  "weight": 0.42,
+  "height": 0.36,
+  "ideal": 0.75,
+  "gender": 0,
+  "age": 0.55,
+  "race": {
+   "african": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45,
+   "chin/chin-width-decr": 0.3
+  },
+  "wear": {
+   "outfit": "toigo_female_double-breasted_suit",
+   "shoes": "shoes03",
+   "hair": "afro01"
+  },
+  "look": {
+   "skin": "#7f452c",
+   "hair": "#2a1c26",
+   "eye": "#5a3018",
+   "lash": 1.2,
+   "browW": 0.75,
+   "lips": "#a03c40",
+   "tint": "#ff8fa8",
+   "gain": 1.7
+  }
+ },
+ "CHAR_VICTOR_v01": {
+  "muscle": 0.45,
+  "weight": 0.36,
+  "height": 0.4,
+  "ideal": 0.75,
+  "gender": 1,
+  "age": 0.86,
+  "race": {
+   "caucasian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.6,
+   "torso/torso-vshape-decr": 0.3,
+   "nose/nose-hump-incr": 0.5,
+   "cheek/cheek-volume-decr": 0.6
+  },
+  "wear": {
+   "outfit": "toigo_male_double-breasted_suit",
+   "shoes": "shoes03",
+   "hair": "culturalibre_hair_02"
+  },
+  "look": {
+   "skin": "#dba27c",
+   "hair": "#a9a6b2",
+   "eye": "#6d7f92",
+   "beard": "moustache",
+   "age": 0.9,
+   "browW": 1.2,
+   "tint": "#dfe6ff",
+   "gain": 1.9
+  }
+ },
+ "CHAR_NOOR_v01": {
+  "muscle": 0.45,
+  "weight": 0.42,
+  "height": 0.45,
+  "ideal": 0.75,
+  "gender": 0,
+  "age": 0.48,
+  "race": {
+   "caucasian": 0.6,
+   "african": 0.4
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "male_casualsuit03",
+   "shoes": "shoes03",
+   "hair": "long01"
+  },
+  "look": {
+   "skin": "#bf7c4e",
+   "hair": "#3a2230",
+   "eye": "#7a5220",
+   "lash": 1.2,
+   "browW": 0.95,
+   "lips": "#a84a48",
+   "tint": "#ffc890",
+   "gain": 2.6
+  }
+ },
+ "CHAR_JUDE_v01": {
+  "muscle": 0.6,
+  "weight": 0.42,
+  "height": 0.36,
+  "ideal": 0.75,
+  "gender": 1,
+  "age": 0.5,
+  "race": {
+   "african": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.6,
+   "torso/torso-vshape-decr": 0.3
+  },
+  "wear": {
+   "outfit": "male_casualsuit01",
+   "shoes": "shoes03",
+   "hair": "short02"
+  },
+  "look": {
+   "skin": "#75402a",
+   "hair": "#1f1622",
+   "eye": "#4a2a1a",
+   "beard": "stubble",
+   "browW": 1.3,
+   "tint": "#ffca70",
+   "gain": 2.0
+  }
+ },
+ "CHAR_ADA_v01": {
+  "muscle": 0.45,
+  "weight": 0.6,
+  "height": 0.35,
+  "ideal": 0.75,
+  "gender": 0,
+  "age": 0.95,
+  "race": {
+   "caucasian": 1
+  },
+  "shape": {
+   "head/head-scale-vert-incr": 0.35,
+   "neck/neck-scale-vert-incr": 0.35,
+   "torso/torso-scale-horiz-decr": 0.45
+  },
+  "wear": {
+   "outfit": "toigo_female_suit",
+   "shoes": "shoes05",
+   "hair": "elvs_reverse_french_braid_bun"
+  },
+  "look": {
+   "skin": "#e8b492",
+   "hair": "#d6d2dc",
+   "eye": "#5f7fa0",
+   "age": 1,
+   "browW": 0.8,
+   "lips": "#b86a62",
+   "tint": "#c9a4ff",
+   "gain": 2.4
+  }
+ }
+}

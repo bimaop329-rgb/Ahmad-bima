@@ -13,4 +13,5 @@ Videos are made with the skills in `animation-skills/` (third-party, MIT), linke
 - Never show a single bare 3D finger on its own: show neighbouring fingers or a whole hand.
 - Final sound: use `alimiter` at 192 kHz plus `lowpass=f=15000` (see `videos/crispy-fries/youtube.md`). A plain limiter leaves crunch sounds peaking above 0 dBFS after AAC, which distorts.
 - Long-form story videos live in `studio/`: read `studio/README.md` and `studio/00_BIBLE/decisions.md` first. Build on `studio/engine/`, never on the old tests `videos/portal-test/` and `videos/style-test/` (the second was rejected as too colourful and childish).
+- Long-form videos are "What if" videos in the look of `studio/tests/night-train/` (the owner: "this is the exact animation i want"): `studio/engine/stage3.js` + `people/` for cel-shaded 3D humans, a flat stick-man hero, ink lines. `film.js` is the older, softer look. New people: see `studio/engine/people/README.md`.
 - For any long-form story work use the skill `original-animated-universe-studio` (the owner's rulebook). Only the owner's own words make something APPROVED. Run `python3 studio/check.py` before committing changes in `studio/`.

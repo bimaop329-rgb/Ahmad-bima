@@ -1,5 +1,5 @@
 # Story ideas
-All PROPOSED. None is being made yet (D-009).
+All PROPOSED. The channel now makes "What if" videos (D-012): the titles in the second table fit it best.
 
 | ID | What if | Strange rule | Real feeling | His age |
 |---|---|---|---|---|
@@ -9,3 +9,10 @@ All PROPOSED. None is being made yet (D-009).
 | IDEA_004 | he lied to save a village, and the lie started to come true? | what is believed becomes real | honesty | 12 |
 | IDEA_005 | he was the only one awake on a ship for one year? | the others cannot be woken | loneliness | 16 |
 | IDEA_006 | the boy who always beat him needed his help? | none: a home story, no portal (see Q-001) | envy | 12 |
+
+## What-if videos (31 Dec 2026)
+| ID | Title | Strange rule | Countdown | Real feeling |
+|---|---|---|---|---|
+| IDEA_007 | What If One Person VANISHED Every Time the Lights Went Out? Full script: `IDEA_007_night-train.md` | the train lets you off when you tell the truth | 9 tunnels | saying sorry too late |
+| IDEA_008 | What If Everyone FORGOT You, One Person at a Time? | each hour the person who knows you least forgets you first | 24 hours, your mother is last | being seen |
+| IDEA_009 | What If You Had to Keep ONE Light On for 7 Nights? | something outside counts the lights with you | 7 nights, 7 bulbs | asking for help |

@@ -6,3 +6,5 @@ videos/**/stills/
 videos/**/voices/
 videos/**/export/
 studio/**/__pycache__/
+studio/tests/**/audio/*.wav
+studio/tests/**/*.mp4

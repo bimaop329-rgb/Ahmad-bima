@@ -1,4 +1,15 @@
 # Visual identity and animation style
+**For "What if" videos (D-012 to D-015) this first part is the rule. The rest describes the earlier soft look, kept for reference.**
+
+## The What-if look (engine: `engine/stage3.js`, `engine/people/`, `engine/ink.js`)
+- **People** are 3D bodies with two flat tones, one hard violet shadow, a thin pale edge light and a thin ink line. Faces are drawn in ink on the head (`engine/people/face.js`), never left as realistic 3D.
+- **The hero** is flat, with a thicker line, a round pale head and simple oval eyes. He always reads first. Red is his colour: no other person or big object wears it.
+- **Sets** are drawn with wood grain, seams, rivets and clutter, warm lamps against blue night.
+- **Backgrounds** are sharp in wide shots and blurred in close-ups (blur 3 to 5).
+- **Cuts**: a new picture about every 2 seconds. Mix wide, over-the-table, close, insert (ticket, lamp, hand).
+- **Acting**: everyone blinks, breathes and looks somewhere on purpose. Brows and eyes before arms.
+- Learn the craft of the reference; never copy its people, names, ship, script or hero (D-008).
+
 Status: colour mood and character style **APPROVED** (D-004, D-007, D-011). The exact recipe below is **PROPOSED** (P-004).
 
 ## The idea

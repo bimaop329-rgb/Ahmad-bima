@@ -14,6 +14,10 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-008 | Learn from references, never copy a design, script or signature look | the owner's skill, Mission and section 6 | 31 Dec 2026 |
 | D-009 | Set up the studio first. No episode yet | "Do not start creating an episode yet" | 31 Dec 2026 |
 | D-011 | Main and supporting characters should look like the six Mikoif screenshots and the recording: round pale head, hard two-tone shadow, thick dark line, real neck and body, hands with fingers, more human supporting people. Drawn as our own people (D-008) | "this is how i want the main character and my characters to look like" | 31 Dec 2026 |
+| D-012 | The long-form channel makes "What if" videos, scripts written with the second skill (`original-animated-universe-studio`) | "use the second skill i sent for scripts we will do what ifs videos" | 31 Dec 2026 |
+| D-013 | The animation look is exactly that of Mikoif's impostor video (video and ten screenshots): cel-shaded 3D people, ink lines, detailed rich-coloured sets. Replaces the "muted" part of D-004 where they differ | "this is the exact animation i want" | 31 Dec 2026 |
+| D-014 | The main character is a flat stick man among them, made different from Mikoif's | "you can diffrentiate the main character ... the main character should be a stick man like this" | 31 Dec 2026 |
+| D-015 | Human characters move with the first skill's people system (`zach-d-films`: joint names and poses) | "use my skill from the first file i send to get the animation for the human charracters" | 31 Dec 2026 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -28,6 +32,9 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-007 | About 8 minutes a video at first | `storytelling-framework.md` |
 | P-008 | First story: The Light in the Field | `04_STORY_IDEAS/` |
 | P-009 | His design CHAR_TOBI_12_v03 in the D-011 look: spiky dark hair, navy T-shirt, gold star. Hair A (clean head) or hair B (full hair, `v03b`) | `01_CHARACTERS/CHAR_TOBI/` |
+| P-011 | The stick man's own design CHAR_TOBI_WHATIF_v04: spiky dark hair, red sleeveless top | `01_CHARACTERS/whatif-cast_v01.jpg` |
+| P-012 | First what-if video: the night train | `04_STORY_IDEAS/IDEA_007_night-train.md` |
+| P-013 | The eight passengers and the train carriage | `01_CHARACTERS/whatif-cast_v01.jpg` |
 | P-010 | Supporting people: his mother, the keeper, the lamp people v02 | `01_CHARACTERS/supporting-people_v01.jpg` |
 
 ## Studio's own working choices (small, can be changed freely)
