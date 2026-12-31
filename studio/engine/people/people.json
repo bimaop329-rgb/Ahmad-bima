@@ -791,5 +791,245 @@
    "hands": 1.25,
    "sleeve": "#3f8f92"
   }
+ },
+ "CHAR_TOBI_HOODIE_v07": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.46,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#231338",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "hands": 1.36,
+   "toon": {
+    "top": "#e23b34",
+    "trousers": "#2f4a9a",
+    "shoe": "#ffffff",
+    "hood": 1
+   }
+  }
+ },
+ "CHAR_GRANDPA_v02": {
+  "muscle": 0.42,
+  "weight": 0.52,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.72,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#f4f0fb",
+   "shoe": "#5a4238",
+   "line": 0.0085,
+   "style": "old",
+   "glasses": "#5a2c1c",
+   "hands": 1.36,
+   "toon": {
+    "top": "#157a55",
+    "trousers": "#8a5a34",
+    "shoe": "#6b3f26",
+    "open": 1,
+    "wide": 1.06
+   }
+  }
+ },
+ "CHAR_KID_MIA_v02": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#b04a1e",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "bob",
+   "hands": 1.36,
+   "toon": {
+    "top": "#ffc02e",
+    "trousers": "#3f63c4",
+    "shoe": "#ffffff",
+    "hem": 1
+   }
+  }
+ },
+ "CHAR_KID_DEX_v02": {
+  "muscle": 0.42,
+  "weight": 0.4,
+  "height": 0.47,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#231338",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "flat",
+   "hands": 1.36,
+   "toon": {
+    "top": "#2f7be0",
+    "trousers": "#33305c",
+    "shoe": "#ffffff",
+    "stripe": [
+     1.08,
+     1.2
+    ],
+    "stripeC": "#ffffff"
+   }
+  }
+ },
+ "CHAR_KID_REMY_v02": {
+  "muscle": 0.42,
+  "weight": 0.45,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#6b3516",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "curl",
+   "hands": 1.36,
+   "toon": {
+    "top": "#8a4fd0",
+    "trousers": "#5b6478",
+    "shoe": "#ffffff",
+    "hem": 1
+   }
+  }
+ },
+ "CHAR_TEACHER_v02": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.45,
+  "ideal": 0.8,
+  "gender": 0.0,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#5a3348",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "bun",
+   "glasses": "#c22f4e",
+   "hands": 1.36,
+   "toon": {
+    "top": "#0f9aa0",
+    "trousers": "#4a3f6e",
+    "shoe": "#6b3f26",
+    "open": 1
+   }
+  }
  }
 }

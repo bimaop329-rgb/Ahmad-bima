@@ -41,8 +41,9 @@ The last scene is the kettle scene again, the other way round: now you save Gran
 **GRANDPA:** You used it already? **YOU:** Worth it.
 
 ## 6. People and places
-`CHAR_TOBI_HOODIE_v06`, `CHAR_GRANDPA_v01`, `CHAR_KID_MIA_v01`, `CHAR_KID_DEX_v01`, `CHAR_KID_REMY_v01`, `CHAR_TEACHER_v01`. `ENV_KITCHEN_v01`, `ENV_CLASS_v01`, `ENV_STREET_v01`.
+`CHAR_TOBI_HOODIE_v07`, `CHAR_GRANDPA_v02`, `CHAR_KID_MIA_v02`, `CHAR_KID_DEX_v02`, `CHAR_KID_REMY_v02`, `CHAR_TEACHER_v02`. `ENV_KITCHEN_v01`, `ENV_CLASS_v01`, `ENV_STREET_v01`.
 Hypothetical: a grandfather is not part of Tobi's fixed life story yet.
 
 ## 7. Film
 `tests/undo/`: about 45 pictures in 70 seconds, one time list (`cues.json`) for picture and sound.
+Version 2 (31 Dec 2026) has the same story, voices and sound in the clean look (D-022).

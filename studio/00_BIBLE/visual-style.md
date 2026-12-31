@@ -1,6 +1,13 @@
 # Visual identity and animation style
 **For "What if" videos (D-012 to D-015) this first part is the rule. The rest describes the earlier soft look, kept for reference.**
 
+## The clean look (D-022), used for stick-men films. It wins over anything below
+- Switch: `LOOK.clean = 1` (`engine/stage3.js`). No grain, no dark corners, no blur, no ink on rooms. Everything sharp.
+- People (`engine/people/toonbody.js`, `look.toon` in `people.json`): pure white head, a quarter of the height or more, one soft lavender shadow at the far edge, indigo line around every single part (arm, cuff, finger), fat round limbs, three fingers and a thumb. Their light is turned toward the camera, so no shadow of the room falls on a face.
+- Rooms: smooth light, soft dark corners where things meet, rounded edges (`box` in `places.js`), warm lamps, rich but not neon colours, small things that tell who lives there.
+- Movement (`engine/life.js`): hands, head and eyes start early, swing a little past and settle; chest, shoulders, hair and strings follow; everybody breathes; the camera never stands still.
+- Before sending anything, put our frames next to frames of the reference videos.
+
 ## The What-if look (engine: `engine/stage3.js`, `engine/people/`, `engine/ink.js`)
 - **People** are 3D bodies with two flat tones, one hard violet shadow, a thin pale edge light and a thin ink line. Faces are drawn in ink on the head (`engine/people/face.js`), never left as realistic 3D.
 - **The hero** is flat, with a thicker line, a round pale head and simple oval eyes. He always reads first. Red is his colour: no other person or big object wears it.
