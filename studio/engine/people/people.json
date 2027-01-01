@@ -2145,5 +2145,6 @@
    },
    "size": 1.5
   }
- }
+ },
+  "CHAR_TOBI_v11": {"muscle": 0.42, "weight": 0.3, "height": 0.46, "ideal": 0.8, "gender": 1, "age": 0.42, "race": {"caucasian": 1}, "head": [1, 1, 1], "shape": {"neck/neck-scale-vert-incr": 0.8, "torso/torso-scale-horiz-decr": 0.7}, "wear": {"outfit": "male_casualsuit06", "shoes": "shoes03"}, "look": {"ball": 0.182, "skin": "#ffffff", "hair": "#1f1250", "shoe": "#ece7ee", "line": 0.0085, "hands": 1.36, "toon": {"top": "#33303f", "trousers": "#2d4578", "shoe": "#e8403a", "fine": 1, "v2": 1, "jeans": 1, "sneaker": 1, "hood": 1, "string": "#ffffff", "short": 0.835, "boxy": 1.08}, "style": "strands"}}
 }
