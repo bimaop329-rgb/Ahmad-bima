@@ -1,4 +1,4 @@
-# They Built a Footbridge That Couldn't Handle Feet (Short, 50 s) - SCRIPT, waiting for the owner's OK
+# They Built a Footbridge That Couldn't Handle Feet (Short, 50 s) - script approved 1 Jan 2027, first 15 s made
 `voice.py audio/vo.wav` makes the voice and prints the start time of every line; `script.json` is the text.
 
 ## Look and movement (measured on the owner's reference, a paper-armour Short)
@@ -14,3 +14,8 @@
 - Crowds walked on it in tests in 2000 (100, later up to 275 people). 37 viscous dampers against the sideways sway. About 2,000 people tested it in January 2002.
 - Cause: people placing their feet to keep their balance, no marching in step needed (University of Bristol, 2008 and 2021). The first explanation was people falling into step.
 - Invented: the one engineer (he stands for the whole team), his soup, what he thinks. Say so in the description.
+
+## Files
+- `film/core.js`: renderer with drawn ink lines (found in the depth picture), paint, flat people (`Fig`), crowd, captions. `film/world.js`: the bridge that really bends (`setBridge`, `F(x, y, z)` = a point on the swinging deck), Thames, London, sky. `film/scene.js`: how the bridge swings, acting, camera; list `SHOTS` at the end.
+- Render: `cd film && NODE_PATH=../../../animation-skills/kit/node_modules node ../../../studio/engine/render.js . clip out.mp4 0 15.1` (about 0.45 s a frame). `film/words.json` is a copy of the word times from `words.py`.
+- Sound: `sound.py [seconds]` from this folder; final chain as in `videos/elevator-rope/README.md`.
