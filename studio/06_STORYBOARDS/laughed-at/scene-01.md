@@ -1,6 +1,6 @@
 # Laughed At, scene 1: "Don't clap" (shot plan, PROPOSED, nothing rendered)
 
-> Replaced by the owner's new opening (D-045): `05_SCRIPTS/laughed-at/opening-v2.txt` and `tests/laughed-01/`.
+> Replaced by the owner's new opening (D-045): `05_SCRIPTS/laughed-at/script.txt` and `tests/opening/`.
 Written with `00_BIBLE/movement-guide.md`. Pictures: 1A (stadium: dark blue-violet, one pool of light, pale heads that fade out), 1B (ring: bright gold edge that lights everything near it). Lengths are estimates until the narrator is chosen. About 22 s, 12 shots, camera still in 8 of them.
 
 | Shot | Length | Size and camera | Words | Action (what changes) | Face | World: far / middle / near | Sound |

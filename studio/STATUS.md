@@ -1,19 +1,19 @@
 # Where we are (long videos). Read this first in a new chat, keep it current
 Updated 1 Jan 2027.
 
-**Now:** "What If You Got STRONGER Every Time Someone LAUGHED at You?" (`05_SCRIPTS/laughed-at/script.txt`, 148 lines, read aloud 10 min, film about 12 to 13 min).
+**Now:** "What If You Got STRONGER Every Time Someone LAUGHED at You?" The ONE script is `05_SCRIPTS/laughed-at/script.txt` (20 scenes, about 12 min). **Before any scene read `05_SCRIPTS/laughed-at/checklist.md`**: every wish of the owner with its scene, the rules of his power, the open questions, the clues, the state of each place.
 
 | Done | State |
 |---|---|
 | Style of the yard test, Tobi v09 | approved (D-030, D-031) |
 | Script with Mom's secret, baby scene only in scene 13 | written, the owner: "keep it like that" |
-| Reference pictures | all 31 codes sent, 57 pictures (not in the repository, other people's work: for mood, light and camera only) |
+| Reference pictures | all 31 codes of the old script sent, 57 pictures, new codes in `05_SCRIPTS/laughed-at/pictures.txt` (not in the repository, other people's work: for mood, light and camera only) |
 | New characters (D-034 to D-036): Tobi v10 in a black hoodie, Max, Mom, Dad with a mustache; real black barbell in the yard | made and sent, see `tests/cast2/`, `tests/maxpick/`, `tests/yard/` |
 | ElevenLabs | key saved in the environment `ahmad-bima`, speech works |
 
-**Newest (D-050 to D-054):** we make the film scene by scene: a scene is rendered, the owner likes it, then the next, at the end all are joined. **Scene 1, the opening (47 s), is `tests/opening/`**, text `05_SCRIPTS/laughed-at/opening-v3.txt`: school laughs, floor breaks, black space (no portal), arena with a living crowd, board with six fighters, "I choose Grave", grand entrance, one strike, black. Waits for the owner's word (P-030). Each fighter has an own look (`engine/people/gear.js`). The voices of narrator and host are stand-ins (Liam, Brian), no power counter in it yet (P-026).
+**Newest (D-050 to D-054):** we make the film scene by scene: a scene is rendered, the owner likes it, then the next, at the end all are joined. **Scene 1, the opening (47 s), is `tests/opening/`**, text `05_SCRIPTS/laughed-at/script.txt`: school laughs, floor breaks, black space (no portal), arena with a living crowd, board with six fighters, "I choose Grave", grand entrance, one strike, black. Waits for the owner's word (P-030). Each fighter has an own look (`engine/people/gear.js`). The voices of narrator and host are stand-ins (Liam, Brian), no power counter in it yet (P-026).
 
-**Next after a yes:** scene 2. The fight comes later in the film (D-055, beats in `05_SCRIPTS/laughed-at/fight-plan.txt`, P-031): they laugh because he looks weak, he learns from Grave, wins, they clap, Mom brings him home. The end of the old script (the ring of 38 tons, scenes 10 to 13) still has to be changed to fit that. `06_STORYBOARDS/laughed-at/scene-01.md` belongs to the old scene 1.
+**Next after a yes:** scene 2, he trains in the garden and Max laughs at him (place `sets3d/yard.py`, movement from `tests/yard/`). Then scene by scene to the end (D-057). `06_STORYBOARDS/laughed-at/scene-01.md` belongs to the old script.
 
 **Waiting for the owner:** how the power is shown (P-026: six ideas in `06_STORYBOARDS/laughed-at/counter/`; refused so far: weight plates, notebook page, growing arm), the calmer movement (P-028: `tests/moves/` and the newer `tests/moves2/`, rules in `00_BIBLE/study-toi.md`), the narrator, the finished looks (P-025). Dad stays out of the script (D-039).
 

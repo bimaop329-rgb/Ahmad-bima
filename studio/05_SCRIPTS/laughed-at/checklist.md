@@ -1,0 +1,69 @@
+# Laughed At: everything the owner asked for, and where it stands in script.txt
+Read this before any scene is made. Only the owner's own words make something approved; the lines are ours (PROPOSED, P-032).
+
+## The owner's wishes
+| Wish | Scene |
+|---|---|
+| Teaser first: school laughs, black space, arena, list of fighters, "I choose", wrong one, grand entrance, one strike (D-045, D-049 to D-053) | 1 |
+| Then he trains outside and his brother laughs at him; then the script as it was, up to the fight; then the film ends (D-057) | 2, then 3 to 10, 11 to 17, end 18 to 20 |
+| Real black barbell (D-036) | 2, 4 |
+| Dad not at breakfast, not in the script (D-039) | 3 |
+| Max 19, no hair, shirt (D-037); hero black hoodie, jeans, red trainers, no stars (D-034) | all |
+| He jumped at school, that is how he got there | 1, 10 |
+| Every fighter has a style of his own (D-054) | 1, 14, 17 |
+| Nobody claps in the fight, they laugh: "he's too weak", they do not know that he gets strong (D-055) | 11, 12 |
+| He learns moves from Grave, fights back, wins (D-055) | 13 to 16 |
+| People clap only when he has won, then all his power goes, other fighters come (D-045) | 17 |
+| Mom saves him and brings him HOME, not to the school (D-056) | 18, 19 |
+| Mom knew: she laughed at the baby in his bed, he gripped her hand too tight, she told nobody and always clapped (D-033) | 5, 18 |
+| Baby with the short tight curls (D-025) | 18 |
+| Mom has fought there once; some things stay open so that viewers ask (D-056) | see below |
+| The viewer must see the power grow (D-038); how is not chosen (P-026) | 2, 5, 11 to 15, when chosen |
+| Fight movement like the recording: long stillness, strike in 3 to 4 frames, long hold with dust | 11, 13, 16 |
+| Sound minimal and natural (D-046) | all |
+
+## The rules of his power (no scene may break them)
+1. One person who laughs at him = one kilo more. 2. One person who claps = one kilo less, and his heart gets weaker with it. 3. Every person counts once, only the last thing he did counts. 4. He has to hear it. 5. At sunrise back to zero.
+So in the arena: 40,000 people = 40 tons at most. In scene 14 only half have laughed. Grave's laugh is one kilo like everybody's, it wins because he closes his eyes.
+
+## Open questions: we show the clue and never explain it
+| | The viewer sees | Scene | Our answer (never in the film) |
+|---|---|---|---|
+| Q1 | 1000 wins, 0 losses, 1 draw | 1, 16 | the draw was Mom, before he was born |
+| Q2 | Newer boards in the red circle: "Somebody has closed this hole before" | 4, 10 | Mom closed it |
+| Q3 | Mom stares at the words SCHOOL HALL | 8 | she knows what is under it |
+| Q4 | The host knows her, Grave bows | 18 | she left as the best and never came back |
+| Q5 | Bruised knuckles | 19 | she had to fight her way in |
+| Q6 | The empty card, and Grave smiles | 20 | kept for another video |
+
+## What the film does answer
+| Clue | Scene | Answer |
+|---|---|---|
+| The bent ring | 3 | 18 |
+| Mom leaves the room instead of laughing | 3 | 18, 19 |
+| No clowns, no guests in the birthday pictures | 3 | 18 |
+| Blue lips, the doctor who listens twice, Max who shouts "stop clapping" | 4 | 20 |
+| The letter in the bin | 3 | 20 |
+| The red notebook, the red corner behind the hedge | 2, 9 | 20 |
+| The face nobody has seen | 3 | 15, 19 |
+| The open shoelace | 10 | 14 |
+| "The only man in here who never laughs" | 1 | 15 |
+| His strike | 1 | 13, 16 |
+
+## Taken out of the old script (archive/script-v1.txt), because the fight now ends the film
+Magnus Kroll, the harbor, the opera, the stadium with the ring of 38 tons, the breakfast and the train in September. The circus, the baby, the hospital and the notebook are kept.
+
+## Scene by scene
+| Scene | Place | State |
+|---|---|---|
+| 1 | school hall, black, arena | being made, `tests/opening/` |
+| 2 | garden (`sets3d/yard.py`, approved style) | next; movement from `tests/yard/` can be used again, without the weight bar |
+| 3 | kitchen, bus, market, bathroom | places to build |
+| 4 | stairs, doctor's room, school hall (ready) | |
+| 5 | kitchen at night | |
+| 6, 7 | fair, circus, bakery, bus | |
+| 8, 9 | kitchen, street | |
+| 10 | school hall (ready) | |
+| 11 to 17 | arena (ready) | |
+| 18 | arena, baby's room | |
+| 19, 20 | his room, hospital ward, arena | |

@@ -59,6 +59,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-054 | Every fighter has a style and a character of his own, not only the strongest one; no normal people in T-shirts | "these other characters, they look just normal [...] them too, they should have like a style, like a character" | 1 Jan 2027 |
 | D-055 | The fight: nobody claps, they laugh at him because he looks too weak and do not know that it makes him strong; he learns moves from Grave, fights back and WINS; then Mom saves him and brings him back. Replaces the part of D-049 that says the fighter is not beaten | "maybe laughing at him, oh, he's too weak, but they don't know that he's getting strong [...] he starts learning some moves, then he starts fighting back, and from there he wins the fight [...] then the mother goes and save him and bring him back" | 1 Jan 2027 |
 | D-056 | Mom has fought in the arena herself once. She brings him back to his home, not to the school. Some things stay open so that viewers ask questions | "the mom is understandable for the mom to have fought there herself once, but I want there to be, questions in some things so that the viewers will ask questions, and also how she brings him back to the new world is like him at home, not at the school" | 1 Jan 2027 |
+| D-057 | The order of the film: teaser, then he trains outside and his brother laughs at him, then the script as it was up to the fight, then the film ends. Everything added so far stands in ONE script and nothing may be forgotten | "just include that in the script, and then we follow the script well. The teaser. Next is his bro him training outside, his brother laughing at him. We follow the script till we reach to the fight, then we end it [...] you should not forget anything or miss any" | 1 Jan 2027 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -90,9 +91,10 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-026 | How the power is shown, six new ideas after D-040 and D-043: line of his heart (our pick), what you can lift right now, his three hairs, jar of laughs, faces of everybody who laughed, battery | `06_STORYBOARDS/laughed-at/counter/counter-ideas.jpg`, drawn over a still |
 | P-027 | Shot plan for scene 1 of Laughed At | `06_STORYBOARDS/laughed-at/scene-01.md` |
 | P-028 | Calmer movement after TOI: one pose, one change | `00_BIBLE/study-toi.md`, movement tests `tests/moves/` and `tests/moves2/` |
-| P-029 | The opening in our words and as a test film; the host, the fighter and the school hall | `05_SCRIPTS/laughed-at/opening-v2.txt`, `tests/laughed-01/`; how the fight ends (Mom steps in, he bows to her) |
-| P-030 | The opening as a film scene of 47 s: text, the names and looks of the six fighters (Boulder, Viper, Mammoth, Spark, Hammer, Grave), the board, the entrance, the sound. Replaces the 14 s of P-029 | `05_SCRIPTS/laughed-at/opening-v3.txt`, `tests/opening/` |
-| P-031 | The fight in nine beats: he must look weak to stay strong, Grave laughs for the first time, his own strike beats him | `05_SCRIPTS/laughed-at/fight-plan.txt` |
+| P-029 | The opening in our words and as a test film; the host, the fighter and the school hall | `05_SCRIPTS/laughed-at/archive/opening-v2.txt`, `tests/laughed-01/`; how the fight ends (Mom steps in, he bows to her) |
+| P-030 | The opening as a film scene of 47 s: text, the names and looks of the six fighters (Boulder, Viper, Mammoth, Spark, Hammer, Grave), the board, the entrance, the sound. Replaces the 14 s of P-029 | `05_SCRIPTS/laughed-at/archive/opening-v3.txt`, `tests/opening/` |
+| P-031 | The fight in nine beats: he must look weak to stay strong, Grave laughs for the first time, his own strike beats him | `05_SCRIPTS/laughed-at/archive/fight-plan.txt` |
+| P-032 | The whole script in 20 scenes, about 12 minutes: Kroll, harbor, opera and stadium are out; the face from the bathroom mirror wins the fight; Mom laughs at home for the first time; Max's notebook is the last scene | `05_SCRIPTS/laughed-at/script.txt`, `checklist.md` |
 
 ## Studio's own working choices (small, can be changed freely)
 | ID | Choice | Why |

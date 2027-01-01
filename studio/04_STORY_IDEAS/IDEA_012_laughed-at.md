@@ -1,5 +1,5 @@
 # IDEA_012: Laughed At
-Status: **PROPOSED** (P-021). First full long-form script, stick men only. Script: `05_SCRIPTS/laughed-at/script.txt`.
+Status: **PROPOSED** (P-021). First full long-form script, stick men only. Script: `05_SCRIPTS/laughed-at/script.txt`. **Changed on 1 Jan 2027 (D-057):** the film now ends after the arena fight, see `05_SCRIPTS/laughed-at/checklist.md`; what stands below about Kroll, the ring and the stadium belongs to the first version (`archive/script-v1.txt`).
 
 ## 1. Titles
 - **What If You Got STRONGER Every Time Someone LAUGHED at You?** (working title)

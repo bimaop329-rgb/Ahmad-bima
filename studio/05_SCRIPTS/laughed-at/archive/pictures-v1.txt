@@ -1,0 +1,32 @@
+# Reference pictures the owner sends, by scene. Format: code|star if important|what the picture should show
+1A|*|The stadium at night: how big, what light, how full
+1B|*|The giant steel ring full of lights, with a tiny you under it
+2A|*|The family kitchen in the morning
+2B||Inside the school bus, full of kids
+2C||A busy market
+2D||The bathroom mirror at night
+3A||The school stairs
+3B||The doctor's room
+3C|*|The school hall on sports day, full of people
+4A||The kitchen at night, only the fridge light (same kitchen as 2A)
+5A||The town fair with the cow
+5B|*|The circus: the tent, and you with the elephant
+6A||The bakery
+7A|*|Magnus Kroll: how the big champion should look
+7B||The fight between the brothers at the table: their faces, how close the camera is
+8A||The street with the bucket of paint or the goat
+9A|*|The harbor with the dock workers and the anchor
+9B|*|The opera: red velvet, gold, the piano on its little stage
+9C||Kroll's dark gym, he watches a small screen
+10A|*|The whole stadium stands up and claps
+10B||The bolt high under the roof
+11A|*|The ring falls and stops just above the people
+12A|*|Max comes down the steps with the microphone and the red notebook
+12B|*|You hold the ring up with two hands
+13A|*|The children's hospital, soft like a memory
+13B||The red notebook: how the pages look
+13C|*|Mom plays with her baby in his little bed. She laughs, and he holds her hand tight
+14A|*|The face you practiced. The silliest face you can find
+15A||Everybody laughs together, the happy ending in the stadium
+16A||Breakfast at sunrise (same kitchen as 2A)
+16B||The lecture hall full of students, seen past a phone
