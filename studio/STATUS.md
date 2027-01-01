@@ -2,7 +2,7 @@
 
 **Shared system for both chats since 1 Jan 2027: start at `system/README.md`** (rules, pipeline, nine specialists, quality sheet, board). This file stays the newest state of the long videos.
 
-**NEWEST (1 Jan 2027, midnight): new ending with Mom in the arena (`tests/film/s20b.js`, D-073, wishes 71 to 76), sent to the owner as pictures. Still WAITING for the go-ahead for the video.**
+**NEWEST (1 Jan 2027, midnight): new ending with Mom in the arena, calm, with her aura, Spark training behind her (`tests/film/s20b.js`, D-074, wishes 71 to 77), sent to the owner as pictures. Still WAITING for the go-ahead for the video.**
 
 **BEFORE (1 Jan 2027, night): all points of the owner's big picture feedback are built (wishes 43 to 70 in `05_SCRIPTS/laughed-at/wishes.md`):** longer fight (`tests/film/s13.js` 1318 to 1328), the five fighters enter with their powers and he blocks Mammoth (`s17.js` 1712 to 1720), realistic elephant, things really held (`grip()`, `palm()`), legs on both crowds, water instead of paint. script.txt and `film.txt` are up to date (929.6 s). Next: new picture book to the owner, then WAIT for the go-ahead.
 
