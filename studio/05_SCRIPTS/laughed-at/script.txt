@@ -52,7 +52,7 @@ M: Careful, doctor. Last time, he cried because of the lollipop.
 * The doctor laughs. Two nurses laugh. Mom tries not to. The doctor listens again, and taps his stethoscope.
 N: Then the doctor listens a second time. And everything is fine. You just think, great. Now the doctor knows, too.
 * Sports day. The school hall, full. You stand in the red circle. Inside it, the boards are newer than the others. Max has the microphone.
-M: Ladies and gentlemen! My little brother will now lift the teacher's barbell!
+F: Ladies and gentlemen! My best friend will now lift the teacher's barbell!
 N: A hundred and fifty kilos. Three hundred and twelve people. You pull. Nothing moves. You pull harder. And your trousers rip. From the front to the back.
 * One second of silence. Then the whole hall explodes.
 = 0.8
@@ -86,7 +86,7 @@ N: It turns out getting laughed at is a skill. And you have trained for it your 
 N: You win a cow.
 * Breakfast. The cow stands outside the house and looks in through the kitchen window. Max looks at it, then at his phone.
 N: Then a circus calls. They put your name on a tent. The Human Disaster. Six thousand people a night. And an elephant. Five tons.
-* The elephant sits on you. The tent howls. Pause. Slowly, the elephant goes up. Close-up: its face.
+* The elephant sits on you. The tent howls. Pause. Slowly, the elephant goes up. Close-up: its face. Then you set it down again, carefully. Only now somebody starts to clap, and your knees give way.
 = 1.2
 N: The trick is to leave in time. You fall. They laugh. You lift. And then you run, before they clap.
 * You sprint out of the back door with your fingers in your ears. Behind you, the sound of a whole tent on its feet.
@@ -101,9 +101,9 @@ N: You go to buy bread. They clap. You can't carry the bread.
 * The school bus. The kids cheer. You crawl up the steps.
 N: You get on the bus. They cheer. You can't get up the steps.
 N: And on stage, the old jokes are dead. The first time you fell off a stage, six thousand people laughed. The tenth time, four thousand. The twentieth time, somebody shouts, we love you.
-* The elephant is half a meter off the ground. It stops. It looks down at you. It knows.
+* The elephant is half a meter off the ground. Nobody claps yet, people only smile. It stops. It looks down at you. It knows.
 N: Which is a terrible thing to hear from under an elephant.
-* Crash. Dust. Your hand comes out and waves.
+* You set it down just in time and step out. Now they clap, and your legs are gone.
 N: So you have to be worse. Louder. Dumber. Every night. And the only person who still laughs at you like on the first day, is Max.
 
 # 8. What if they like you
@@ -130,10 +130,10 @@ N: Mom almost says something, too. In this family, everybody almost says somethi
 # 9. Very bad luck
 * Kitchen. Silence. Mom has the early shift. You eat alone.
 N: The first morning without Max is perfect. Nobody laughs at you. You walk to school like a king. Then you stop on the stairs. You know. For the view.
-N: But strange things start to happen. On Monday, a bucket of paint falls on you, in front of ten builders.
+N: But strange things start to happen. On Monday, a bucket of water falls on you, in front of ten builders.
 * Ten builders laugh. Color comes back into your lips.
 N: On Tuesday, somebody has tied your bike to a goat. On Wednesday, you are glued to the bus stop.
-* In each shot, very small: a red corner behind the wall, the hedge, the bus shelter.
+* In each shot, very small, far behind you: Max. Behind the builders, the hedge, the bus shelter.
 N: Every morning, before nine o'clock, about ten strangers get a really good laugh. You call it bad luck.
 
 # 10. The jump
@@ -195,6 +195,10 @@ Y: Oh.
 * You look at his feet and put yours the same way. His hands. Yours. You stand exactly like him, only very small.
 N: The best fighter in the world is giving you lessons. He just doesn't know it.
 * You strike back. Left, right, his own moves. He blocks. He blocks. He does not block. The crowd is quiet with open mouths.
+* The long fight. He grabs you by the hoodie, lifts you up and throws you across the ring. You turn over in the air and land on your feet. You wipe your mouth. You smile.
+* You both run. You slide between his legs, under his fist, and kick the back of his knee. The giant is on one knee.
+* He whirls round and strikes. You catch his fist with both hands. Your shoes dig into the stone. You turn, and throw him over your shoulder. Crash. The hall jumps up.
+* You look at your own hands. You can't believe it. Behind you, in the dust, he gets up. He wipes his shoulder. His fists come up again.
 
 # 14. The problem
 * You hit him in the middle of the chest, with everything you have. He does not move. He looks down at your fist.
@@ -207,11 +211,11 @@ N: So here is your choice. For the first time in your life, you look like a hero
 * You lift your fists. You take a run at him. And you step on your own shoelace.
 
 # 15. The face
-* You fall. You roll. Your hood slips over your head, back to front. You get up and box against the wall, with your back to him. The whole hall howls.
+* You fall. You roll. You sit up, and everything turns. You get up and box the wrong way, dizzy, with your back to him. The whole hall howls.
 N: The other half wakes up. But it's not enough. Not for him.
-* You pull the hood off and turn around to Grave. You breathe in.
+* You find out where he is and turn around to Grave. You breathe in.
 N: There is one thing left. You have practiced it every night. For the day you win.
-* You do the face. We finally see it, as big as the screen. It is terrible.
+* You do the face. We finally see it, as big as the screen. It is the most tired, most finished face in the world.
 = 2.0
 C: Mommy? What is wrong with him?
 * Forty thousand people, all at once. And then one sound that nobody in this hall has ever heard. It is rough, like a door that was shut for years.
@@ -238,9 +242,13 @@ N: It's everything you ever dreamed of. And you can't feel your hands.
 * The sound goes soft, like under water. Only your heartbeat, uneven. Your lips turn blue. You go down on your knees.
 N: They think you are bowing. So they clap harder.
 = 0.8
-* Iron steps. Boulder, Viper, Mammoth, Spark and Hammer come into the ring and stand around you.
+* Iron steps at the gate. The clapping dies down.
 H: The champion is down! Who wants him?
-N: All five of them want to be the one who beats the man who beat Grave. And you can't even lift your head.
+* They come, one after the other, each with his own power. Boulder falls out of the air like a rock. Viper comes flat over the floor, and her claws cut the stone. Spark is not there, and then he is. Hammer strikes once, and the floor stands up in spikes.
+N: All five of them want to be the one who beats the man who beat Grave.
+* And the last one does not hurry. Mammoth, the strongest. Every step breaks the floor. He runs, he strikes. You cross your arms, the way Grave did. You block it. It pushes you over the stone. It holds.
+* You can't believe it. And the hall can't either. They clap. The watch falls to one.
+N: And you can't even lift your head.
 * Hammer lifts his hammer. Its shadow falls on you. It comes down. And stops.
 = 1.0
 * A hand holds it. A small hand. With a bent gold ring.
@@ -283,9 +291,9 @@ N: One.
 N: You don't ask. In this family, everybody almost says something.
 
 # 20. What the watch saw
-* On the chair beside your bed, Max. Asleep, still in his jacket. His phone is on his knees, and your heartbeat runs across it.
+* On the chair beside your bed, Max. Asleep, still in his jacket. His phone is on his knees, and your heartbeat runs across it. On your wrist, the watch.
 N: His phone is still on. And on the screen, there is your heartbeat. So you look.
-* The first page. Child's handwriting, a nine-year-old's.
+* The screen goes back, ten years, to the first day.
 N: Day one. Children's hospital. You are six. The doctor told Mom your heart won't get you to ten.
 = 1.2
 * Soft colors. A ward with eleven beds. Little Max puts a bedpan on your head. Eleven children laugh.
@@ -294,11 +302,11 @@ N: You remember that day. Your stupid brother put a bedpan on your head, and the
 N: Because a heart is a muscle, too.
 = 1.0
 N: Eleven beds. Eleven laughs. It beats right. So he gave you a watch.
-* Next page. Mom sits on the bed with a bowl of soup. You eat a spoon. She claps for you. Behind her, the line breaks. Only little Max sees it.
+* Day four. Mom sits on the bed with a bowl of soup. You eat a spoon. She claps for you. Behind her, the line breaks. Only little Max sees it.
 N: Day four. Mom came with soup. You ate it, and she clapped. And the line broke. He told her that clapping gives him a headache. He never told her why.
 = 1.0
 N: Two people loved you. One made you strong. One made you weak. And they never told each other.
-* The pages turn. Every scene again, from Max's side.
+* The days run past. Every scene again, from Max's side.
 N: Day thirty. The bus, nine. The classroom, twenty-eight. Safe. Sunday. No school today. Chicken suit. Two hundred. Safe.
 * Max behind the wall with a rope and a bucket. Behind the hedge with a goat. Running, out of breath, looking at his watch.
 N: The doctor. Four laughs. He listened twice. Safe. Ten builders, one bucket. Safe. One goat. Safe.
@@ -318,10 +326,10 @@ N: You have no idea what to say to that. So you take the cereal bowl from his ch
 = 1.0
 M: Ha!
 N: Two.
-* You take his pen. You write on the letter yourself, under the three words Who does breakfast? One word: Me.
+* You take a pen. You write on the letter yourself, under the three words Who does breakfast? One word: Me.
 = 1.0
-* And under that, today's line. One word. SAFE.
+* On the phone, today's line. One word. SAFE.
 = 1.5
-* The arena. Empty, the lamps out. Grave sits alone in the first row and looks up at the screen. He is smiling. A new card turns over. There is no face on it.
+* The arena. Empty, the lamps out. Grave sits alone in the first row and looks up at the screen. He is smiling. A new card turns over. There is no face on it. Under it, where the name should stand, a bent gold ring.
 = 1.0
 * Black.

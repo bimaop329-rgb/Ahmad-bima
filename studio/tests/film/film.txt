@@ -80,7 +80,7 @@ Y: Mom, clap for me.
 @705 N: And on stage, the old jokes are dead. The first time you fell off a stage, six thousand people laughed. @706 The tenth time, four thousand. The twentieth time, somebody shouts, 
 @716 L: We love you!
 @707 N: Which is a terrible thing to hear @708 from under an elephant.
-@709 2.6
+@709 3.4
 @710 N: So you have to be worse. Louder. Dumber. Every night. @711 And the only person who still laughs at you like on the first day, is Max.
 ## 8
 @801 N: Then a letter comes. From your own school. @802 One last show, in the hall where it all started. And this time, they want to see you jump.
@@ -101,7 +101,7 @@ Y: Mom, clap for me.
 @816 2.2
 ## 9
 @901 N: The first morning without Max is perfect. Nobody laughs at you. @902 You walk to school like a king. @908 Then you stop on the stairs. You know. For the view.
-@903 N: But strange things start to happen. On Monday, a bucket of paint falls on you, in front of ten builders.
+@903 N: But strange things start to happen. On Monday, a bucket of water falls on you, in front of ten builders.
 @904 2.2
 @905 N: On Tuesday, somebody has tied your bike to a goat. @906 On Wednesday, you are glued to the bus stop.
 @907 N: Every morning, before nine o'clock, about ten strangers get a really good laugh. You call it bad luck.
@@ -149,6 +149,17 @@ Y: Mom, clap for me.
 @1315 1.6
 @1316 4.2
 @1317 2.6
+@1318 2.6
+@1319 2.9
+@1320 1.7
+@1321 2.6
+@1322 2.4
+@1323 2.5
+@1324 1.4
+@1325 3.0
+@1326 1.6
+@1327 1.8
+@1328 2.9
 ## 14
 @1401 1.5
 @1402 N: And then you hit him. With everything you have. And nothing happens.
@@ -184,9 +195,18 @@ Y: Mom, clap for me.
 @1703 N: It's everything you ever dreamed of. @1704 And you can't feel your hands.
 @1705 2.2
 @1706 N: They think you are bowing. So they clap harder.
-@1707 2.0
+@1707 1.7
 @1708 H: The champion is down! Who wants him?
-@1709 N: All five of them want to be the one who beats the man who beat Grave. And you can't even lift your head.
+@1712 2.1
+@1713 1.8
+@1714 1.9
+@1715 2.2
+@1709 N: All five of them want to be the one who beats the man who beat Grave.
+@1716 2.4
+@1717 3.0
+@1718 2.7
+@1719 1.6
+@1720 N: And you can't even lift your head.
 @1710 1.8
 @1711 2.4
 ## 18

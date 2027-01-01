@@ -65,6 +65,38 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 41 | At school it is not his brother who laughs at him, it is his FRIENDS | pictures of scene 4 changed (a friend has the microphone); script.txt still says Max. Proposal: "My best friend will now lift the teacher's barbell!"; Max comes in only for "Stop clapping!" |
 | 42 | The people who sit: they "look weird", "look the same". Better design, better animation | eight friends `CHAR_FRIEND_*` sit in the front of the school hall. To fix: hands too high (they cover the eyes), Kai's hair looks like a hat. Then the rest of the school and the arena crowd |
 
+## Wishes on the pictures (1 Jan 2027, night). ORDER: no video before the owner gives the go-ahead (D-072)
+| # | Wish | State |
+|---|---|---|
+| 43 | The cow stands outside the house, never in the kitchen | done, she looks in through the window |
+| 44 | A real bus driver, not Max | done |
+| 45 | Better light, shadows, colours, backgrounds, all the time | `sets3d/finish.py`, sharp places rendered one after the other |
+| 46 | Pacing: a strike is quick, but one sees what is coming, and a hold after it. One event a shot | rule for the animation |
+| 47 | Study Toi: light, picture, movement | `00_BIBLE/study-toi.md` |
+| 48 | A real fight: block, dodge, think of a way to win | scene 13, 1308 to 1328 |
+| 49 | The hero never looks as if he stands in the crowd. Crowd dark and far behind him | done |
+| 50 | The face in scene 15 is just very tired. No teeth, no tongue | done |
+| 51 | Mom stands beside the baby's bed, not in it. Hands that hold each other move as one | done |
+| 52 | He lies in a bed like a real person | done |
+| 53 | After the arena he faints and wakes up at home, Mom beside him. Then the script goes on | done |
+| 54 | Max writes nothing. No notebook. The watch counts | done, script changed |
+| 55 | The cereal bowl: one sees the bowl and the cereal, milk runs in front of his face, step by step | done |
+| 56 | In the kitchen Mom stands at the stove, the brothers sit. Nobody inside a chair | done |
+| 57 | Things are really held: bowl, microphone, banana, sugar, letter, barbell | `grip()` and `palm()` in `tests/film/kit.js` |
+| 58 | No beeping phone in Max's hand | only left in scene 20, where the story needs it |
+| 59 | 304: Max does not stand inside the table, no broken-looking arm | new picture, both stand at the door |
+| 60 | The elephant real, not a cartoon | new one, `sets3d/elephant.py` and `tests/film/elephant.js` |
+| 61 | They clap only after the elephant is put down | done (612, 708, 709, 716) |
+| 62 | Everybody has legs | both crowds have legs |
+| 63 | No pink on his clothes or hair | the paint is water now, the narrator says "water" |
+| 64 | 1003: he lies on the floor, not in it | done |
+| 65 | The fight longer: block, dodge, throw | eleven new shots, 1318 to 1328 |
+| 66 | 1502: his face is not black under the hood | no hood any more, he is dizzy |
+| 67 | Grave may laugh, because he lost | kept |
+| 68 | The other fighters come in with an animation, attacking with their powers, then Mammoth, the strongest, and he blocks it | scene 17, 1712 to 1719 |
+| 69 | Questions, plot twists, like a film. Small own ideas are allowed, few. The script stays | own: 1718/1719 (they clap for his block, and that takes his last strength), the ring on the empty card in 2029 |
+| 70 | One long video a week | plan |
+
 ## Still open, waits for the owner
 The narrator's voice; the calmer way of moving.
 
