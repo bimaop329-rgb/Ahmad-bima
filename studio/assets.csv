@@ -125,3 +125,11 @@ CHAR_NURSE_B_v01,Nurse with dark pony tail and cap,character,v01,PROPOSED,studio
 CHAR_MOM_GOWN_v01,Mom at night in a lilac dressing gown,character,v01,PROPOSED,studio/engine/people/cast/CHAR_MOM_GOWN_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 5
 ENV_STAIRS_v01,The stairs of the school,environment,v01,PROPOSED,studio/sets3d/stairs.py,made in Blender by own code,STAGE_PLATE_v01,camera side
 ENV_DOCTOR_v01,The doctor's room,environment,v01,PROPOSED,studio/sets3d/doctor.py,made in Blender by own code,STAGE_PLATE_v01,camera wide
+CHAR_FRIEND_BEN_v01,Friend at school: round; red curls; yellow jumper,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_BEN_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
+CHAR_FRIEND_LINA_v01,Friend at school: black bob; pink glasses; purple jacket,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_LINA_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
+CHAR_FRIEND_SAM_v01,Friend at school: blue cap turned round; red jacket; he has the microphone,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_SAM_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
+CHAR_FRIEND_NIA_v01,Friend at school: pony tail; sports band; green shirt,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_NIA_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
+CHAR_FRIEND_OTTO_v01,Friend at school: long and thin; blond quiff; green jumper,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_OTTO_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
+CHAR_FRIEND_IVY_v01,Friend at school: orange bun; denim jacket,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_IVY_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
+CHAR_FRIEND_KAI_v01,Friend at school: headphones; orange jacket,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_KAI_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
+CHAR_FRIEND_JO_v01,Friend at school: the small one; red woollen hat,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_JO_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10

@@ -57,8 +57,16 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 37 | Movement drastically better, after the movement guide and Toi |
 | 38 | Sound minimal and natural, voice in front |
 
+## Newest wishes (1 Jan 2027, evening): NOT FINISHED, start here
+| # | Wish | State |
+|---|---|---|
+| 39 | Scene 13: the NARRATOR says that the left shoulder drops. The picture then shows not Grave but the HERO: hurt, getting up, his feet firm on the ground | not in script.txt yet, the fight clip still shows Grave; first pictures `tests/film/s12.js` (1203, the feet, is framed too close) |
+| 40 | A WATCH like an Apple Watch on his wrist: heart rate, and it works out his power: "strength level increased to ...". Seen when they laugh (up) and when they clap (down) | own design made, `engine/watch.js`, pictures 1201, 1202, 1204; not seen by the owner; not in script.txt. Open: where he has it from (our proposal: he wears it from scene 2 on) |
+| 41 | At school it is not his brother who laughs at him, it is his FRIENDS | pictures of scene 4 changed (a friend has the microphone); script.txt still says Max. Proposal: "My best friend will now lift the teacher's barbell!"; Max comes in only for "Stop clapping!" |
+| 42 | The people who sit: they "look weird", "look the same". Better design, better animation | eight friends `CHAR_FRIEND_*` sit in the front of the school hall. To fix: hands too high (they cover the eyes), Kai's hair looks like a hat. Then the rest of the school and the arena crowd |
+
 ## Still open, waits for the owner
-How the viewer sees the power grow (the counter at the side, the bar, the notebook page and the growing arm were refused); the narrator's voice; the calmer way of moving.
+The narrator's voice; the calmer way of moving.
 
 ## Replaced by a newer wish (do not bring back)
 Goku as the fighter; the barbell in the opening; Mom fetching him to the school; the crowd laughing before the fight; the long teaser with the list of fighters and the punch; paint tins as weights; stars on his clothes.

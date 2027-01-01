@@ -1,0 +1,31 @@
+yard.py wide - tests/yard/plates/wide
+yard.py high - tests/yard/plates/high
+yard.py low nobar tests/yard/plates/low_free
+house.py kit_table morning tests/film/plates/kit_table 28
+house.py kit_stove morning tests/film/plates/kit_stove 28
+house.py kit_door morning tests/film/plates/kit_door 28
+house.py kit_book morning tests/film/plates/kit_book 28
+house.py kit_photos morning tests/film/plates/kit_photos 28
+house.py kit_bin morning tests/film/plates/kit_bin 28
+house.py bed_wide morning tests/film/plates/bed_wide 28
+house.py bed_bed morning tests/film/plates/bed_bed 28
+house.py bed_door morning tests/film/plates/bed_door 28
+market.py wide - tests/film/plates/market_wide 28
+market.py low - tests/film/plates/market_low 28
+bath.py open - tests/film/plates/bath_open 32
+bath.py shut - tests/film/plates/bath_shut 32
+bus.py front - tests/film/plates/bus 32
+yard.py high - tests/yard/plates/high
+yard.py low nobar tests/yard/plates/low_free
+yard.py low - tests/yard/plates/low
+yard.py wide - tests/yard/plates/wide
+stairs.py side - tests/film/plates/stairs 28
+doctor.py wide - tests/film/plates/doctor 28
+house.py kit_front night tests/film/plates/kit_front_night 28
+house.py kit_front morning tests/film/plates/kit_front 28
+house.py kit_door night tests/film/plates/kit_door_night 28
+house.py kit_floor night tests/film/plates/kit_floor_night 28
+house.py kit_floor morning tests/film/plates/kit_floor 28
+schoolhall.py up roof tests/film/plates/hall_up 32
+schoolhall.py front new tests/film/plates/hall_new 32
+end
