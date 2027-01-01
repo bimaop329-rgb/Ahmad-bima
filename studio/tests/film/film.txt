@@ -19,7 +19,7 @@
 ## 3
 @301 N: Every day of your life starts the same way. You walk into the kitchen. @302 Your big brother Max looks up. And he laughs at you.
 @303 M: Ha! Look at that face!
-@304 N: Then he writes something down. He has a red notebook, and he's had it for ten years. Every stupid thing you ever did is in there. With the date.
+@304 N: Then he checks your watch. He gave it to you ten years ago. You are never allowed to take it off. And he won't tell you why.
 @305 N: Mom is different. Mom never laughs at you. Not once, in sixteen years. @306 When something is funny, she puts a hand over her mouth @307 and leaves the room. You think she is the only one on your side.
 @308 2.4
 @309 2.2
@@ -94,7 +94,7 @@ Y: Mom, clap for me.
 @809 1.6
 @810 Y: Every day, Max. Every single day you laughed at me. Did you ever say well done? Even once?
 @811 M: No.
-@812 N: He could explain it. You can see him almost do it. Then he puts the red notebook in his bag, and he walks to the door.
+@812 N: He could explain it. You can see him almost do it. Then he puts his phone in his bag, and he walks to the door.
 @813 M: Don't skip breakfast.
 @814 N: That's it. Ten years, and that's all he says.
 @815 N: Mom almost says something, too. In this family, everybody almost says something.
@@ -204,8 +204,11 @@ Y: Mom, clap for me.
 @1815 N: She clapped when you ate. She clapped you to sleep. No clowns. No guests. No funny uncle. For six years, she kept every laugh away from you. And she told nobody. Not even Max.
 @1816 N: She thought she was keeping you safe.
 = 1.0
-@1817 2.6
+@1817 2.2
+@1818 3.0
 ## 19
+@1920 3.0
+@1921 2.0
 @1901 A: You jumped at school, and you fell. That's all.
 @1902 N: You want to believe her. It would be easier.
 @1903 2.4
@@ -219,22 +222,22 @@ Y: Mom, clap for me.
 @1911 2.0
 @1912 N: You don't ask. In this family, everybody almost says something.
 ## 20
-@2001 N: Ten years, and he never let you look inside. So you look.
-@2002 N: Day one. Children's hospital. He is six. The doctor told Mom his heart won't get him to ten.
+@2001 N: His phone is still on. And on the screen, there is your heartbeat. So you look.
+@2002 N: Day one. Children's hospital. You are six. The doctor told Mom your heart won't get you to ten.
 = 1.0
 @2003 N: You remember that day. Your stupid brother put a bedpan on your head, and the whole room laughed at you. @2004 What you didn't see was the screen behind you.
 @2005 1.8
 @2006 N: Because a heart is a muscle, too.
 = .8
-@2007 N: Eleven beds. Eleven laughs. It beats right. Don't tell him.
-@2008 N: Day four. Mom came with soup. He ate it, and she clapped. And the line broke. @2009 I told her that clapping gives me a headache. She must never know.
+@2007 N: Eleven beds. Eleven laughs. It beats right. So he gave you a watch.
+@2008 N: Day four. Mom came with soup. You ate it, and she clapped. And the line broke. @2009 He told her that clapping gives him a headache. He never told her why.
 = .8
 @2010 N: Two people loved you. One made you strong. One made you weak. And they never told each other.
 @2011 N: Day thirty. The bus, nine. The classroom, twenty-eight. Safe. @2012 Sunday. No school today. Chicken suit. Two hundred. Safe.
 @2013 N: The doctor. Four laughs. He listened twice. Safe. @2014 Ten builders, one bucket. Safe. @2015 One goat. Safe.
 @2016 N: And a letter from a university, nine hundred kilometers away. Under it, he wrote three words. Who does breakfast?
 = 1.2
-@2017 N: Ten years. Three thousand six hundred mornings. He never wrote down your mistakes. He wrote down that you were still here.
+@2017 N: Ten years. Three thousand six hundred mornings. He was never laughing at your mistakes. @2031 He was making sure that you were still here.
 @2018 1.6
 @2019 Y: Why didn't you tell me?
 = .7

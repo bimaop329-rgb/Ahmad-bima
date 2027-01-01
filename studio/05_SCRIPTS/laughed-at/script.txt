@@ -19,25 +19,25 @@ N: Well. You try.
 * Max sits on the porch steps with a bowl of cereal. He has seen everything.
 M: Ha! Are you lifting it, or are you hugging it?
 N: And that is your big brother.
-* He writes something in a red notebook. Nobody explains it yet.
+* He looks at his phone for a second. Nobody explains it yet.
 * You are angry now. You pull again. The bar comes off the grass. One finger high. You are so surprised that you let go and sit down in the flower bed.
 N: You think it was your anger. It wasn't.
-* On the porch, Max has stopped laughing. He looks at the bar. Then at you. He closes the notebook.
+* On the porch, Max has stopped laughing. He looks at the bar. Then at you. He looks at his phone.
 = 0.8
 
 # 3. The brother who laughs
 * Kitchen, sunrise. You walk in half asleep. Max looks up from his cereal.
 N: Every day of your life starts the same way. You walk into the kitchen. Your big brother Max looks up. And he laughs at you.
 M: Ha! Look at that face!
-* He writes in the red notebook.
-N: Then he writes something down. He has a red notebook, and he's had it for ten years. Every stupid thing you ever did is in there. With the date.
+* He takes your wrist and looks at your watch.
+N: Then he checks your watch. He gave it to you ten years ago. You are never allowed to take it off. And he won't tell you why.
 * Mom at the stove. Her shoulders shake. She puts a hand over her mouth and leaves the kitchen. Her wedding ring is bent. Nobody asks.
 N: Mom is different. Mom never laughs at you. Not once, in sixteen years. When something is funny, she puts a hand over her mouth and leaves the room. You think she is the only one on your side.
 * Birthday pictures on the wall. You and a cake. Never a guest, never a clown.
 * In the bin behind Max: an opened letter with a university stamp. Two seconds, nobody mentions it.
 N: Max is nineteen. He could be anywhere. Instead he took a job on your school bus. You think he just didn't want to miss anything.
 M: Good morning, everybody! Guess who called his teacher Mom again!
-* The whole bus laughs. In the mirror, Max counts heads and writes.
+* The whole bus laughs. In the mirror, Max looks at the heads, then at his phone.
 N: Even on Sundays. When you were nine, he put you in a chicken suit and left you in the middle of the market.
 * Two hundred people laughing. A farmer looks at you and takes out his wallet.
 N: You don't want money. You don't want muscles. You want to walk into a room, one time, and hear people clap.
@@ -84,14 +84,14 @@ N: Now do the math. The strongest men on Earth can lift about half a ton. You ne
 N: It turns out getting laughed at is a skill. And you have trained for it your whole life.
 * You bow to the crowd and fall off the back of the stage. The crowd roars. The cow looks down. The ground is leaving.
 N: You win a cow.
-* Breakfast. The cow stands outside the house and looks in through the kitchen window. Max looks at it, writes it down.
+* Breakfast. The cow stands outside the house and looks in through the kitchen window. Max looks at it, then at his phone.
 N: Then a circus calls. They put your name on a tent. The Human Disaster. Six thousand people a night. And an elephant. Five tons.
 * The elephant sits on you. The tent howls. Pause. Slowly, the elephant goes up. Close-up: its face.
 = 1.2
 N: The trick is to leave in time. You fall. They laugh. You lift. And then you run, before they clap.
 * You sprint out of the back door with your fingers in your ears. Behind you, the sound of a whole tent on its feet.
 N: Every night, you run away from the only sound you ever wanted.
-* Inside. Six thousand people standing. One man in row one sits on his hands. Red notebook on his knees.
+* Inside. Six thousand people standing. One man in row one sits on his hands. A phone on his knees.
 N: And every night, one person in that tent does not clap. Guess who.
 
 # 7. The problem with being famous
@@ -119,7 +119,7 @@ Y: That's what scares you? That somebody might like me?
 * Max opens his mouth. Closes it.
 Y: Every day, Max. Every single day you laughed at me. Did you ever say well done? Even once?
 M: No.
-N: He could explain it. You can see him almost do it. Then he puts the red notebook in his bag, and he walks to the door.
+N: He could explain it. You can see him almost do it. Then he puts his phone in his bag, and he walks to the door.
 M: Don't skip breakfast.
 N: That's it. Ten years, and that's all he says.
 * Mom stands in the hall. She is not looking at you. She is looking at the letter, at the words SCHOOL HALL. She opens her mouth. And closes it.
@@ -263,10 +263,10 @@ N: She clapped when you ate. She clapped you to sleep. No clowns. No guests. No 
 * Night. She claps beside your bed, tired and happy. Behind her back, your lips are a little blue. She does not see it.
 N: She thought she was keeping you safe.
 = 1.2
-* The arena. She looks at your blue lips. Now she sees it. She pulls. White.
+* The arena. She looks at your blue lips. Now she sees it. You faint. She catches you. Black.
 
 # 19. Home
-* Your own room. Evening light. You lie in your bed. Mom sits on the edge and holds your hand with both of hers.
+* Your own room. Evening light. You lie asleep in your bed. Mom sits beside you and holds your hand with both of hers. You wake up.
 A: You jumped at school, and you fell. That's all.
 N: You want to believe her. It would be easier.
 * You open your other hand. Sand runs out of it, onto the blanket. You both look at it.
@@ -282,30 +282,30 @@ N: One.
 * She stands up fast and wipes her eyes. And for one second you see her knuckles. They are bruised. She closes the door behind her.
 N: You don't ask. In this family, everybody almost says something.
 
-# 20. The red notebook
-* On the chair beside your bed, Max. Asleep, still in his jacket. The red notebook is open on his knees.
-N: Ten years, and he never let you look inside. So you look.
+# 20. What the watch saw
+* On the chair beside your bed, Max. Asleep, still in his jacket. His phone is on his knees, and your heartbeat runs across it.
+N: His phone is still on. And on the screen, there is your heartbeat. So you look.
 * The first page. Child's handwriting, a nine-year-old's.
-N: Day one. Children's hospital. He is six. The doctor told Mom his heart won't get him to ten.
+N: Day one. Children's hospital. You are six. The doctor told Mom your heart won't get you to ten.
 = 1.2
 * Soft colors. A ward with eleven beds. Little Max puts a bedpan on your head. Eleven children laugh.
 N: You remember that day. Your stupid brother put a bedpan on your head, and the whole room laughed at you. What you didn't see was the screen behind you.
 * The heart line behind your bed. Broken, uneven. The children laugh. It goes even.
 N: Because a heart is a muscle, too.
 = 1.0
-N: Eleven beds. Eleven laughs. It beats right. Don't tell him.
+N: Eleven beds. Eleven laughs. It beats right. So he gave you a watch.
 * Next page. Mom sits on the bed with a bowl of soup. You eat a spoon. She claps for you. Behind her, the line breaks. Only little Max sees it.
-N: Day four. Mom came with soup. He ate it, and she clapped. And the line broke. I told her that clapping gives me a headache. She must never know.
+N: Day four. Mom came with soup. You ate it, and she clapped. And the line broke. He told her that clapping gives him a headache. He never told her why.
 = 1.0
 N: Two people loved you. One made you strong. One made you weak. And they never told each other.
 * The pages turn. Every scene again, from Max's side.
 N: Day thirty. The bus, nine. The classroom, twenty-eight. Safe. Sunday. No school today. Chicken suit. Two hundred. Safe.
 * Max behind the wall with a rope and a bucket. Behind the hedge with a goat. Running, out of breath, looking at his watch.
 N: The doctor. Four laughs. He listened twice. Safe. Ten builders, one bucket. Safe. One goat. Safe.
-* The letter from the bin, flattened, glued into the notebook.
+* Under the phone: the letter from the bin, flattened.
 N: And a letter from a university, nine hundred kilometers away. Under it, he wrote three words. Who does breakfast?
 = 1.5
-N: Ten years. Three thousand six hundred mornings. He never wrote down your mistakes. He wrote down that you were still here.
+N: Ten years. Three thousand six hundred mornings. He was never laughing at your mistakes. He was making sure that you were still here.
 * Max is awake. He has been watching you read.
 Y: Why didn't you tell me?
 = 0.8
@@ -318,7 +318,7 @@ N: You have no idea what to say to that. So you take the cereal bowl from his ch
 = 1.0
 M: Ha!
 N: Two.
-* You take his pen. You write in the notebook yourself, under the three words Who does breakfast? One word: Me.
+* You take his pen. You write on the letter yourself, under the three words Who does breakfast? One word: Me.
 = 1.0
 * And under that, today's line. One word. SAFE.
 = 1.5
