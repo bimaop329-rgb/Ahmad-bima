@@ -1,4 +1,4 @@
-# ENV_YARD_v01: the brothers' home in Laughed At, late afternoon. Old wooden house with a porch, a big tree with a swing, a stone path, the home-made barbell.
+# ENV_YARD_v01: the brothers' home in Laughed At, late afternoon. Old wooden house with a porch, a big tree with a swing, a stone path, a real black barbell in the grass.
 #   python yard.py <out folder> <scale 0..1> <samples> <camera>
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kit import *
 OUT, SC, SPP = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]); s = reset(); L = leafmat('leaf'); LG = leafmat('grassm', .25); LF = leafmat('flower', .3)
@@ -114,12 +114,15 @@ branch((TX, TY, .1), (-.04, 0, 1), 2.8, .36, 0); TREE = ['#3f8f2f', '#5fb038', '
 tube([(TX + .15, TY, 2.75), (TX - .3, TY - .15, 3.12), (TX - 1.0, TY - .5, 3.35), (TX - 1.9, TY - .8, 3.45)], [.2, .15, .1, .07], bark, 10); rope = plain('rope', '#d9b06a', .9)
 for x in (-1.72, -1.28): tube([(TX + x, TY - .73, 3.42), (TX + x + .03, TY - .75, 2), (TX + x + .02, TY - .76, .62)], .017, rope, 6)
 box(TX - 1.48, TY - .76, .6, .62, .24, .045, floor)
-# ---- the barbell Tobi trains with: paint tins full of stones on a pipe, across two stumps
-BX, BY_ = 1.75, .35
-for x in (BX - .42, BX + .42): lathe([(0, 0), (.2, 0), (.185, .42), (.17, .44), (0, .44)], bark, (x, BY_, 0), 18); lathe([(0, 0), (.168, 0), (0, .004)], wood('cut' + str(x), '#b98650', '#e0b273', '#f3d09a'), (x, BY_, .442), 18)
-o = lathe([(0, -.95), (.024, -.95), (.024, .95), (0, .95)], plain('steel', '#b9bdca', .3), (BX, BY_, .475), 14, (0, math.pi / 2, 0)); tin = [plain('tin' + c, c, .35) for c in ('#e2453a', '#3f7fd0', '#ffc02e', '#f4efe6')]
+# ---- a real barbell lying in the grass (the owner, 1 Jan 2027: real weight, black): steel bar 2.2 m, per side two big black plates, one smaller, a collar
+BX, BY_, BH = 1.75, .35, .31
+iron, steel, paint_ = plain('iron', '#1d1d24', .36, .03, .1), plain('steel', '#c9ccd6', .2), plain('plate_text', '#d9d9de', .5)
+for m_, v_ in ((iron, .35), (steel, 1)): next(n for n in m_.node_tree.nodes if n.type == 'BSDF_PRINCIPLED').inputs['Metallic'].default_value = v_
+lathe([(0, -.6), (.0165, -.6), (.0165, .6), (0, .6)], steel, (BX, BY_, BH), 20, (0, math.pi / 2, 0))
+def disc(x, sd, R, t): a, b = .8 * R, .87 * R; lathe([(.028, 0), (.066, 0), (.074, .016), (a, .016), (b, 0), (R - .012, 0), (R, .012), (R, t - .012), (R - .012, t), (b, t), (a, t - .016), (.074, t - .016), (.066, t), (.028, t)], iron, (BX + sd * x, BY_, BH), 64, (0, sd * math.pi / 2, 0))
 for sd in (-1, 1):
-    for k, (r, l) in enumerate(((.2, .24), (.15, .17))): lathe([(0, 0), (r, 0), (r, l), (r * 1.04, l), (r * 1.04, l + .015), (r * .9, l + .015), (r * .9, l - .02), (0, l - .02)], tin[(k * 2 + (sd > 0)) % 4], (BX + sd * (.6 + k * .27), BY_, .475), 26, (0, sd * math.pi / 2, 0))
+    lathe([(0, 0), (.046, 0), (.046, .03), (.026, .03), (.026, .5), (.022, .505), (0, .505)], steel, (BX + sd * .6, BY_, BH), 28, (0, sd * math.pi / 2, 0)); disc(.632, sd, .31, .08); disc(.714, sd, .31, .08); disc(.796, sd, .215, .06); lathe([(.027, 0), (.05, 0), (.05, .035), (.027, .035)], steel, (BX + sd * .857, BY_, BH), 28, (0, sd * math.pi / 2, 0))
+    for txt, dz, sz, X in (('20', .108, .085, .843), ('KG', -.108, .06, .843)): c = bpy.data.curves.new('t', 'FONT'); c.body, c.size, c.extrude, c.align_x, c.align_y = txt, sz, .002, 'CENTER', 'CENTER'; c.materials.append(paint_); o = bpy.data.objects.new('t', c); bpy.context.scene.collection.objects.link(o); o.location = (BX + sd * X, BY_, BH + dz); o.rotation_euler = (math.pi / 2, 0, sd * math.pi / 2)
 # ---- fence, lane, neighbours, hills
 for x in np.arange(-1.0, 15, .19):
     y0 = 7.6 + .02 * x; o = mesh([(-.065, -.015, 0), (.065, -.015, 0), (.065, -.015, .85), (0, -.015, .98), (-.065, -.015, .85), (-.065, .015, 0), (.065, .015, 0), (.065, .015, .85), (0, .015, .98), (-.065, .015, .85)], [(0, 1, 2, 3, 4), (9, 8, 7, 6, 5), *[(i, 5 + i, 5 + (i + 1) % 5, (i + 1) % 5) for i in range(5)]], pick); o.location = (x, y0, .06); o.rotation_euler = (0, R.uniform(-.02, .02), 0)
