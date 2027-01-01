@@ -6,7 +6,7 @@ This is the true story of the Millennium Bridge, the "Wobbly Bridge". The engine
 
 #shorts #engineering #london
 
-Thumbnail: `thumbnail.jpg` (made by `thumbnail.js` from a still of the "Right." moment with a nearer camera: [-.2, 3.6, 8.0, 46] looking at [.95, 1.2, 0]).
+Thumbnail: `thumbnail.jpg` (made by `thumbnail.py`, version 3, then `studio/engine/render.js n3 stills 4`): one giant face, the bending bridge, four words.
 
 ## Script
 London built a footbridge that couldn't handle feet!

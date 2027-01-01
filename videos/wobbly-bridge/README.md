@@ -32,3 +32,6 @@ The owner chose the voice "energetic" (see `channel/voices/README.md`). `join_vo
 
 ## Laughs
 The owner heard the computer-made laugh as "playing from a radio". Use real recordings for human sounds. `audio/laughs/` holds three, all CC0 (public domain) from Freesound through the FSD50K set: `group` (403058, wrc4all), `man` (119459, Eneasz), `woman` (235103, Reitanna). They sit about 12 dB under the voice.
+
+## Clear voice
+The owner heard the voice as "like a radio". The voice tool stops at 12 kHz, the old speed-up smeared it and it was squeezed too hard. `join_voice.py` now builds the missing air, speeds up with `rubberband-r3` and squeezes lightly. Do not cut the finished sound at 15 kHz. Final video: `bridge-full-clear-voice.mp4`.
