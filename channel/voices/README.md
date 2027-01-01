@@ -12,3 +12,14 @@ All voices stay saved here. `current` is the narrator of every Short so far: nev
 Goal for the sound (the owner's example of 2027-01-01): warm and low, about 125 Hz, lively pitch, a clear pause before the big word.
 Always run `words.py` on a new recording: at high speed the first "S" of a line can disappear.
 Samples to listen to are in `samples/`; `example.json` makes them again.
+
+## New, more human narrators (test of 2027-01-01, the owner has not chosen yet)
+Made with Qwen3-TTS 1.7B (Apache 2.0, free, commercial use allowed), on the CPU: about 7 s of work for 1 s of voice. No real person is copied.
+| Sample | What it is |
+|---|---|
+| `5-new-deep-storyteller` | preset Aiden, 1.36 times faster, then `rubberband=pitch=0.855:formant=shifted`: 123 Hz, as deep as the owner's example |
+| `6-new-energetic` | model VoiceDesign, the description `energy` in `qwen_test.py`, seed 7, 1.27 times faster |
+| `7-new-ryan` | preset Ryan, 1.27 times faster |
+
+`qwen_test.py <CustomVoice|VoiceDesign>` makes the raw voices (`pip install qwen-tts`; models from huggingface.co in `m/`). `qwen_finish.py` sets the pace, puts about 0.95 s between the beat words and finishes the sound.
+Lessons: VoiceDesign does not obey "deep" (it gave about 200 Hz), so measure it. Cut for a pause after the "t" of "left", or it sounds like "left to right".
