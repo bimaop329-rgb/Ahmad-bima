@@ -9,3 +9,6 @@ Everything has a strange story. 👀
 Food, history, space, animals, inventions, even your own body. We find the weird true story behind it and turn it into a fun cartoon.
 Easy to understand. Never boring.
 Subscribe and learn something strange today!
+
+## The look
+The name is big and a mixed cast plays on it: sitting, hanging, sliding off. Ten characters in `banner/cast2.js` (king, chef, pirate, caveman, scientist, viking, pharaoh, astronaut, grandma, girl), none from a single video; they can be used in Shorts too. The logo is the caveman looking out of a yellow O. No penguin (the owner asked to remove it).
