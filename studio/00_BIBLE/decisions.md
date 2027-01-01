@@ -62,6 +62,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-057 | The order of the film: teaser, then he trains outside and his brother laughs at him, then the script as it was up to the fight, then the film ends. Everything added so far stands in ONE script and nothing may be forgotten | "just include that in the script, and then we follow the script well. The teaser. Next is his bro him training outside, his brother laughing at him. We follow the script till we reach to the fight, then we end it [...] you should not forget anything or miss any" | 1 Jan 2027 |
 | D-058 | In the script only what the owner says is changed, nothing else. Own ideas are shown as proposals first | "I hope the only thing you change for the script is what I told you to change. You did not change anything else" | 1 Jan 2027 |
 | D-059 | The script with the six listed changes of the studio is okay (harbor, opera and Kroll out; letter from his school; notebook at home; the face; five fighters; the clues). Answers P-032 | "No problem, bro. [...] This is okay. Send me the video when it's ready", after the list of changes | 1 Jan 2027 |
+| D-060 | In the fight the crowd cheers, laughs and shouts "Hey!", and all the time his strength goes up without anybody knowing | "As the crowd is cheering and laughing and doing hey, his strength too is increasing, but they don't know" | 1 Jan 2027 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner

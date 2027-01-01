@@ -12,6 +12,7 @@ Read this before any scene is made. Only the owner's own words make something ap
 | He jumped at school, that is how he got there | 1, 10 |
 | Every fighter has a style of his own (D-054) | 1, 14, 17 |
 | Nobody claps in the fight, they laugh: "he's too weak", they do not know that he gets strong (D-055) | 11, 12 |
+| While the crowd cheers, laughs and shouts "Hey!", his strength goes up and they do not know (D-060). They cheer for Grave's hits: cheering for HIM takes power away, as on the bus in scene 7 | 11, 12 |
 | He learns moves from Grave, fights back, wins (D-055) | 13 to 16 |
 | People clap only when he has won, then all his power goes, other fighters come (D-045) | 17 |
 | Mom saves him and brings him HOME, not to the school (D-056) | 18, 19 |

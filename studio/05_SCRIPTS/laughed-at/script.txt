@@ -174,6 +174,7 @@ N: One.
 N: They are laughing at the weakest man who ever stood in here. And nobody tells them what that does.
 
 # 12. They don't know
+* The whole hall is on its feet. They cheer for Grave, they shout "Hey!" on every hit, and they laugh at you. With every shout your strength goes up, and only we see it: your fist gets tighter, your feet stand firmer, the dust around your shoes starts to shake.
 * You stand up. He knocks you down. They laugh. You stand up.
 N: So you stand up. He knocks you down. And they laugh.
 * The same again, from the side. You fly half as far. You stand up twice as fast.
