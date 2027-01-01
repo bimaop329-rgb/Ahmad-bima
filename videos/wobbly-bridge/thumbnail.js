@@ -1,0 +1,7 @@
+const { chromium } = require('playwright'), fs = require('fs'); const [font] = process.argv.slice(2), b64 = f => fs.readFileSync(f).toString('base64');
+(async () => { const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+ await p.setContent(`<style>@font-face{font-family:P;src:url(data:font/opentype;base64,${b64(font)})}body{margin:0}canvas{display:block}</style><canvas id=c width=1080 height=1920></canvas><img id=i src="data:image/jpeg;base64,${b64('ob/s_7.0.jpg')}" style="display:none">`);
+ await p.evaluate(async () => { await document.fonts.load('200px P'); await document.getElementById('i').decode(); const x = document.getElementById('c').getContext('2d'); x.filter = 'brightness(1.14) saturate(1.12) contrast(1.03)'; x.drawImage(document.getElementById('i'), 0, 0, 1080, 1920); x.filter = 'none';
+  const line = (t, y, size, col, rot) => { x.save(); x.translate(540, y); x.rotate(rot); x.font = `${size}px P`; x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.lineJoin = 'round'; x.strokeStyle = '#140e14'; x.lineWidth = 52; x.shadowColor = 'rgba(0,0,0,.55)'; x.shadowBlur = 24; x.shadowOffsetY = 12; x.strokeText(t, 0, 0); x.shadowColor = 'transparent'; x.fillStyle = col; x.fillText(t, 0, 0); x.restore(); };
+  line('SHUT IN', 330, 205, '#ffffff', -.04); line('2 DAYS!', 560, 235, '#ffd21f', -.04); });
+ await p.screenshot({ path: 'thumb.png' }); await b.close(); })();
