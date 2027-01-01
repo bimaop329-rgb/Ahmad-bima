@@ -13,7 +13,7 @@ Updated 1 Jan 2027.
 
 **How we work now (D-042):** no renders. Scene by scene through the script: shot plan with the owner's pictures and `00_BIBLE/movement-guide.md`, the owner says yes, then the next step. Scene 1 is planned: `06_STORYBOARDS/laughed-at/scene-01.md`.
 
-**Waiting for the owner:** yes or no on the plan for scene 1 (P-027), how the power is shown (P-026: six ideas in `06_STORYBOARDS/laughed-at/counter/`; refused so far: weight plates, notebook page, growing arm), the calmer movement (P-028: `tests/moves/`, rules in `00_BIBLE/study-toi.md`), the narrator, the finished looks (P-025). Dad stays out of the script (D-039).
+**Waiting for the owner:** yes or no on the plan for scene 1 (P-027), how the power is shown (P-026: six ideas in `06_STORYBOARDS/laughed-at/counter/`; refused so far: weight plates, notebook page, growing arm), the calmer movement (P-028: `tests/moves/` and the newer `tests/moves2/`, rules in `00_BIBLE/study-toi.md`), the narrator, the finished looks (P-025). Dad stays out of the script (D-039).
 
 **Left half done on purpose:** `tests/yard/` has the new black barbell only in the low camera; the wide and high plates still show the old paint tins (`sets3d/yard.py` is ready). `tests/barbell/` and `tests/yard/` still draw the refused weight bar.
 

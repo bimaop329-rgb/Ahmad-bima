@@ -18,6 +18,29 @@ Learn the method, never copy his character, drawings, jokes, titles or stories.
 
 What this changes for us: `study-movement.md` rule 2 ("the whole body acts") is only for big moments now. In all other shots: one pose, one change. In code: `actor(start, keys, { calm: 1 })` and `mouth(spans)` in `engine/acting.js`. Example: `tests/moves/`.
 
+## Second look: every shot of the speed video, in order (180 shots, 8 frames each)
+Also looked at: 52 of 130 shots of the Goku video, 52 of 119 of the Strength recording, 26 of 168 of the Impostor video. Not looked at: the other shots, and anything else on YouTube.
+Shot tricks worth learning (the method, never his jokes or drawings):
+1. **Empty picture first.** The place stands still for 3 to 10 frames, then somebody shoots in, or out. The waiting makes it fast.
+2. **Gone.** He leaves in 1 or 2 frames. Dust and paper keep moving for a second. What is left behind tells the speed.
+3. **Big face, then small world.** A still face fills the picture, the camera flies back, and the trouble stands beside him.
+4. **Small action, own picture.** A hand, a shoe, a button fills the screen for 1 to 1.5 s. One finger action, then the cut.
+5. **Same picture again.** The same camera comes back three times with one thing changed (bus stop 1, 2, 3). The third time is the joke.
+6. **Over the shoulder.** One back in front, the other person acts small behind it.
+7. **He looks at us.** After something mad: body still, half-closed eyes into the camera.
+8. **Ask, wait, answer.** Face shot (eyes go wide), what he sees, face again with the other face.
+9. **People who stand and talk** change at most one hand in a shot. The sister puts her hands together once and keeps them there.
+10. **Fight and weight (Strength video) is different:** longer shots, the camera travels and turns inside the shot, a flat two-colour picture for one or two frames on a hit, and the others move much more than the hero. Use this only for the big moments.
+
+| Video | Middle shot length | Shots that are almost still |
+|---|---|---|
+| Goku (stick man) | 1.96 s | 63 % |
+| Impostor (humans and hero) | 1.60 s | 20 % |
+| Strength (screen recording) | 1.60 s | 15 % |
+| TOI speed | 1.46 s | about 57 %, measured in another way |
+
+Stick-man videos stand still and let the cut do the work. Videos with human bodies keep moving. Exercise with these tricks, eleven shots without words: `tests/moves2/`. Two people's hands that meet: set the hands with `lTouch` / `rTouch` (a plane between the palms), as in its clap; plain hand targets make a knot.
+
 ## Why the videos are clicked (channel page, 30 newest videos, read on 1 Jan 2027)
 | Kind of story | Views |
 |---|---|

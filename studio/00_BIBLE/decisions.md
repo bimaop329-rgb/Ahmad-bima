@@ -77,7 +77,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-025 | The finished looks after D-034 and D-035: Tobi v10 (black hoodie, dark jeans, red trainers), Max 19 without hair in a shirt (v05), Mom v02, Dad v01 (mustache, mustard jumper), you at six in striped pyjamas, Max at nine | `01_CHARACTERS/LAUGHED_AT/`, `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v10.jpg`, `tests/cast2/`, `tests/maxpick/` |
 | P-026 | How the power is shown, six new ideas after D-040 and D-043: line of his heart (our pick), what you can lift right now, his three hairs, jar of laughs, faces of everybody who laughed, battery | `06_STORYBOARDS/laughed-at/counter/counter-ideas.jpg`, drawn over a still |
 | P-027 | Shot plan for scene 1 of Laughed At | `06_STORYBOARDS/laughed-at/scene-01.md` |
-| P-028 | Calmer movement after TOI: one pose, one change | `00_BIBLE/study-toi.md`, movement test `tests/moves/` |
+| P-028 | Calmer movement after TOI: one pose, one change | `00_BIBLE/study-toi.md`, movement tests `tests/moves/` and `tests/moves2/` |
 
 ## Studio's own working choices (small, can be changed freely)
 | ID | Choice | Why |
