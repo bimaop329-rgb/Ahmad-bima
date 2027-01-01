@@ -26,8 +26,8 @@ def crowd(kind, a, b, copies, seed, young=0, dull=(1500, 5200)):
 def level(x, a, b): return x / rms(x[int(a * SR):int(b * SR)])
 OPEN, LAND, HUSH, FIRE, BEAT, STEP, HIT = (C[k] for k in ('OPEN', 'LAND', 'HUSH', 'FIRE', 'BEAT', 'STEP', 'HIT')); SIL = C['T1'] + 1.42
 school = crowd('l_', 0, OPEN + .2, 3, 1, 2); school = level(school * .5 + hall(school, 1.1, 5200) * .9, .6, 4) * env([(0, .7), (.1, 1), (.3, 1), (.55, .6), (C['N2'], .6), (C['N2'] + .9, .34), (C['N2'] + 1.7, .5), (OPEN - .04, .42), (OPEN + .14, 0), (END, 0)])
-roar = crowd('w_', CUT[8] - .2, HUSH + .2, 5, 3, -1); roar = level(roar * .30 + hall(roar, 2.3, 4200, .03), 12, 14)
-roar *= env([(0, 0), (CUT[8] - .02, 0), (CUT[8] + .12, .8), (CUT[8] + .5, 1), (CUT[9] + .2, .60), (C['H1'] + 1.5, .55), (C['H1'] + 2.0, 1.0), (CUT[11] - .1, .75), (CUT[11] + .2, .22), (C['H2'] + 1.05, .25), (C['BOARD'] + .15, .95), (CUT[13], .62), (CUT[15] - .2, .46), (CUT[15] + .2, .16), (C['T1'] - .2, .12), (SIL - .1, .13), (SIL + .12, 0), (FIRE - .06, 0), (FIRE + .10, 1.15), (CUT[26], 1.25), (HUSH, 1.2), (HUSH + .12, .10), (HUSH + .5, 0), (END, 0)])
+roar = crowd('w_', CUT[8] - .2, HUSH + .2, 5, 3, -1); roar = level(roar * .30 + hall(roar, 2.3, 4200, .03), CUT[8] + 1, CUT[9])
+roar *= env([(0, 0), (CUT[8] - .02, 0), (CUT[8] + .12, .8), (CUT[8] + .5, 1), (CUT[9] - .25, 1.08), (CUT[9] + .15, .58), (C['H1'] + 1.5, .55), (C['H1'] + 2.0, 1.0), (CUT[11] - .1, .75), (CUT[11] + .2, .22), (C['H2'] + 1.05, .25), (C['BOARD'] + .15, .95), (CUT[13], .62), (CUT[15] - .2, .46), (CUT[15] + .2, .16), (C['T1'] - .2, .12), (SIL - .1, .13), (SIL + .12, 0), (FIRE - .06, 0), (FIRE + .10, 1.15), (CUT[26], 1.25), (HUSH, 1.2), (HUSH + .12, .10), (HUSH + .5, 0), (END, 0)])
 gasp = crowd('l_', C['N5'] + .2, C['N5'] + 1.5, 2, 8, -3, (500, 1100)); gasp = level(hall(gasp, 1.8, 1800), C['N5'] + .4, C['N5'] + 1.3) * env([(0, 0), (C['N5'] + .45, 0), (C['N5'] + .65, 1), (C['N5'] + 1.3, .25), (C['N5'] + 2, 0), (END, 0)])
 # ---- the rooms: almost nothing. In the black space there is really nothing
 def tone(lo, hi, g): x = filt(r.standard_normal((N, 2)), 'bp', [lo, hi], 1); return x / rms(x) * g
@@ -89,5 +89,5 @@ host += hall(host, 1.9, 3200, .07) * .36
 bed = school * .028 + roar * .050 + gasp * .016 + chant * .060 + stamp * .85; mix = V + tobi + host + fx + big + bed + air + fire; mix *= np.clip((CUT[31] + .04 - tt) / .05, 0, 1)[:, None]; mix /= np.abs(mix).max() / .84; sf.write(H + 'mix.wav', mix.astype(np.float32), SR)
 db = lambda x: round(float(20 * np.log10(rms(x))), 1); part = lambda x, a, b: db(x[int(a * SR):int(b * SR)]); talk = V + tobi + host
 print('voice | what is under it');
-for n, a, b in (('school', .4, 4.8), ('host 1', 11.3, 13.4), ('names', 16.5, 19.9), ('five of them', 20.2, 23.4), ('I choose', 24.05, 25.6), ('never laughs', 40.2, 42.3)): print(f'{n:14} {part(talk, a, b)} | {part(mix * 0 + bed + fx + big + fire, a, b)}')
-print('stamping', part(bed + big, 36, 37.8), '| roar', part(bed + big, 38, 40), '| whole', db(mix))
+for n, a, b in (('school', .4, 4.8), ('everybody cheers', CUT[8] + .5, CUT[9] - .2), ('host 1', C['H1'], C['H1'] + 2.1), ('names', C['H3'], C['H3'] + 3.4), ('five of them', C['N4'], C['N4'] + 3.2), ('I choose', C['T1'], C['T1'] + 1.6), ('the fires', FIRE, HUSH), ('never laughs', C['N6'], C['N6'] + 2.1)): print(f'{n:14} {part(talk, a, b)} | {part(mix * 0 + bed + fx + big + fire, a, b)}')
+print('stamping', part(bed + big, BEAT + 4, FIRE - .1), '| roar', part(bed + big, FIRE, HUSH), '| whole', db(mix))

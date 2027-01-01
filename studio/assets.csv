@@ -88,6 +88,7 @@ CHAR_MOM_v01,Mom,character,v01,PROPOSED,studio/engine/people/cast/CHAR_MOM_v01.b
 CHAR_TOBI_6_v01,You age 6 in the hospital,character,v01,PROPOSED,studio/engine/people/cast/CHAR_TOBI_6_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,star pyjamas; baby curls; P-025
 CHAR_MAX_9_v01,Max age 9,character,v01,PROPOSED,studio/engine/people/cast/CHAR_MAX_9_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,striped T-shirt; plaster; P-025
 CHAR_TOBI_v10,Tobi in a black hoodie; dark jeans; red trainers,character,v10,PROPOSED,studio/engine/people/cast/CHAR_TOBI_v10.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,look.toon.v2; D-034; P-025
+CHAR_TOBI_v11,Tobi in a shorter and wider black hoodie,character,v11,PROPOSED,studio/engine/people/cast/CHAR_TOBI_v11.bin.gz,own code on a CC0 skeleton,CHAR_TOBI_v10,look.toon.short + boxy; D-062; the owner sends pictures of clothes
 CHAR_MAX_v04,Max at 19 with short hair,character,v04,PROPOSED,studio/engine/people/cast/CHAR_MAX_v04.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,look.toon.v2; D-034; P-025
 CHAR_MAX_v05,Max at 19 without hair in a teal button shirt,character,v05,PROPOSED,studio/engine/people/cast/CHAR_MAX_v05.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,look.toon.v2; D-034; P-025
 CHAR_MOM_v02,Mom with drawn hair,character,v02,PROPOSED,studio/engine/people/cast/CHAR_MOM_v02.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,look.toon.v2; D-034; P-025
@@ -98,6 +99,7 @@ FX_WEIGHTBAR_v01,The weight bar at the side: laughs become plates (refused D-040
 CHAR_RIVAL_v01,The fighter nobody has beaten: no shirt; scars; wild dark-red hair; glowing eyes,character,v01,PROPOSED,studio/engine/people/cast/CHAR_RIVAL_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,look.toon.bare vee neck leg wrap; face.glare; D-049; P-029
 CHAR_HOST_v01,The man with the microphone: purple jacket; ginger quiff,character,v01,PROPOSED,studio/engine/people/cast/CHAR_HOST_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,D-045; P-029
 ENV_SCHOOLHALL_v01,Sports hall of the school in the morning,environment,v01,PROPOSED,studio/sets3d/schoolhall.py,made in Blender by own code,STAGE_PLATE_v01,cameras front feet down back; P-029
+ENV_SCHOOLHALL_v02,The sports hall with a floor that breaks,environment,v02,PROPOSED,studio/sets3d/schoolhall.py,made in Blender by own code,ENV_SCHOOLHALL_v01,states crack1 crack2 hole; camera under; plan of the break sets3d/floorbreak.py
 ENV_FINAL_v01,Dark violet arena of the other world with a ring of light,environment,v01,REPLACED,studio/sets3d/arena.py,made in Blender by own code,STAGE_PLATE_v01,cameras high host giant crowd side; D-048
 ENV_FINAL_v02,Arena with a stone gate; tunnel; big screen; fire bowls; empty seats for the living crowd,environment,v02,PROPOSED,studio/sets3d/arena.py,made in Blender by own code,ENV_FINAL_v01,cameras high host crowd side gate walk in the lights lit dark fire; D-050
 STADIUM_v01,Living crowd for thousands of seats: idle cheer laugh still awe stamp,engine,v01,PROPOSED,studio/engine/stadium.js,made in code,STAGE_PLATE_v01,D-052; seats come from plate.json

@@ -1,18 +1,20 @@
-# ENV_SCHOOLHALL_v01: the sports hall of Tobi's school, morning sun through high windows. Our own room, mood of the owner's picture 3C.
-#   python schoolhall.py <out folder> <scale 0..1> <samples> <camera>      cameras: front (to the door wall) back (over his shoulder to the school) down (from above) feet (his shoes)
+# ENV_SCHOOLHALL_v02 (ENV_SCHOOLHALL_v01 = state whole): the sports hall of Tobi's school, morning sun through high windows. Our own room, mood of the owner's picture 3C.
+#   python schoolhall.py <out folder> <scale 0..1> <samples> <camera> [whole | crack1 | crack2 | hole]      cameras: front (to the door wall) back (over his shoulder to the school) down (from above) feet (his shoes) under (from below the floor, up through the hole)
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kit import *
-OUT, SC, SPP, CAM = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; s = reset(); X, Y0, Y1, H = 9.0, -9.5, 11.5, 7.2  # half width, near wall, far wall, height
-CAMS = dict(front=((.5, -5.4, 1.42), (-.1, 1, 1.22), 38), back=((1.3, 3.6, 2.15), (-.25, -6, .75), 42), down=((.0, -3.0, 5.6), (0, .35, 0), 40), feet=((.35, -1.9, .42), (0, .2, .22), 34)); AT, LK, FOV = CAMS[CAM]
+OUT, SC, SPP, CAM = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; STATE = sys.argv[5] if len(sys.argv) > 5 else 'whole'; s = reset(); import kit, floorbreak; X, Y0, Y1, H = 9.0, -9.5, 11.5, 7.2  # half width, near wall, far wall, height
+CAMS = dict(front=((.5, -5.4, 1.42), (-.1, 1, 1.22), 38), back=((1.3, 3.6, 2.15), (-.25, -6, .75), 42), down=((.0, -3.0, 5.6), (0, .35, 0), 40), feet=((.35, -1.9, .42), (0, .2, .22), 34), under=((.12, -.35, -4.4), (0, .5, 0), 46)); AT, LK, FOV = CAMS[CAM]
 floor = wood('fl', '#c9935a', '#dbaa70', '#e8c08a', 1, .09, .8); wall = plain('wall', '#f6ead2', .85, .03, .04); low = plain('low', '#4aa3a0', .55, .05, .06); white = plain('white', '#f7f3ea', .5, .03, .04); blue = plain('blue', '#3f6fb8', .5); red = plain('red', '#dd4f3e', .5); lines = plain('li', '#fdf8ec', .5, .02, .02); yl = plain('yl', '#f4bd3b', .5); dk = plain('dk', '#4a4560', .5); bar = wood('bar', '#b87a3c', '#d09550', '#e2b06c', 2, .1); mat_ = plain('mat', '#3b78c9', .8); roof = plain('roof', '#dfe6ea', .7, .04, .05); steel = plain('st', '#6f8fae', .5); glass = glow('glass', '#eaf6ff', 1.5); lampm = glow('lp', '#fff6df', 7); rope = plain('rope', '#c9a877', .9)
 # floor boards, laid lengthwise
+torn = wood('torn', '#c98f4e', '#e6bd80', '#f6dcaa', 1, .12, .5); joist = wood('joist', '#6b4426', '#8a5c34', '#a8794a', 0, .12)
+if STATE != 'whole': floorbreak.below(STATE, kit, joist, torn, plain('pit', '#050409', 1, 0, 0))
 w = .24
 for i in range(int(2 * X / w) + 1):
     y = Y0 - R.random() * 2
-    while y < Y1: L = R.uniform(1.6, 2.6); box(-X + (i + .5) * w, y + L / 2, -.02, w - .004, L - .004, .04, floor, .004); y += L
+    while y < Y1: L = R.uniform(1.6, 2.6); STATE != 'whole' and floorbreak.broken(STATE, -X + (i + .5) * w, y, L, floor, torn, kit) or box(-X + (i + .5) * w, y + L / 2, -.02, w - .004, L - .004, .04, floor, .004); y += L
 def flat(P, m, z=.003): mesh([(x, y, z) for x, y in P], [tuple(range(len(P)))], m)
 def strip(x0, y0, x1, y1, m, w=.055): a = math.atan2(y1 - y0, x1 - x0); u, v = -math.sin(a) * w / 2, math.cos(a) * w / 2; flat([(x0 - u, y0 - v), (x1 - u, y1 - v), (x1 + u, y1 + v), (x0 + u, y0 + v)], m)
 def ring(cx, cy, r, m, a0=0, a1=TAU, w=.055, n=72, z=.0035): [flat([((r + d) * math.cos(a) + cx, (r + d) * math.sin(a) + cy) for a, d in ((A, -w / 2), (B, -w / 2), (B, w / 2), (A, w / 2))], m, z) for A, B in ((a0 + (a1 - a0) * i / n, a0 + (a1 - a0) * (i + 1) / n) for i in range(n))]
-for a in ((-7.2, -8.6, 7.2, -8.6), (-7.2, 10.4, 7.2, 10.4), (-7.2, -8.6, -7.2, 10.4), (7.2, -8.6, 7.2, 10.4), (-7.2, .9, 7.2, .9)): strip(*a, lines)
+for a in ((-7.2, -8.6, 7.2, -8.6), (-7.2, 10.4, 7.2, 10.4), (-7.2, -8.6, -7.2, 10.4), (7.2, -8.6, 7.2, 10.4), *(((-7.2, .9, 7.2, .9),) if STATE != 'hole' else ((-7.2, .9, -floorbreak.half(.9), .9), (floorbreak.half(.9), .9, 7.2, .9)))): strip(*a, lines)
 ring(0, .9, 1.9, red, w=.07); ring(0, 10.4, 5.2, yl, math.pi, TAU); ring(0, 6.2, 1.5, lines)
 # walls: green-blue boards below, cream above; far wall with doors, hoop, clock, climbing frames
 for x in (-X, X): box(x * 1.011, 1, H / 2, .2, 21.4, H, wall, 0); box(x * .998, 1, .85, .05, 21.2, 1.7, low, 0); box(x * .995, 1, 1.72, .09, 21.2, .07, bar); box(x * .995, 1, .08, .08, 21.2, .16, dk)

@@ -8,11 +8,12 @@ Read this before any scene is made. Only the owner's own words make something ap
 | Then he trains outside and his brother laughs at him; then the script as it was, up to the fight; then the film ends (D-057) | 2, then 3 to 10, 11 to 17, end 18 to 20 |
 | Real black barbell (D-036) | 2, 4 |
 | Dad not at breakfast, not in the script (D-039) | 3 |
-| Max 19, no hair, shirt (D-037); hero black hoodie, jeans, red trainers, no stars (D-034) | all |
+| Max 19, no hair, shirt (D-037); hero short black hoodie (v11, D-062), jeans, red trainers, no stars (D-034) | all |
 | He jumped at school, that is how he got there | 1, 10 |
 | Every fighter has a style of his own (D-054) | 1, 14, 17 |
 | Nobody claps in the fight, they laugh: "he's too weak", they do not know that he gets strong (D-055) | 11, 12 |
-| While the crowd cheers, laughs and shouts "Hey!", his strength goes up and they do not know (D-060). They cheer for Grave's hits: cheering for HIM takes power away, as on the bus in scene 7 | 11, 12 |
+| Before the fight the crowd only cheers. His strength comes from Max (almost every day) and the school; in the fight from the laughing that starts when Grave hits him and a man says "he's too weak" (D-061) | 1, 3, 4, 11, 12 |
+| Who talks moves his mouth, except the narrator: `lips()` in `engine/acting.js` (D-062) | all |
 | He learns moves from Grave, fights back, wins (D-055) | 13 to 16 |
 | People clap only when he has won, then all his power goes, other fighters come (D-045) | 17 |
 | Mom saves him and brings him HOME, not to the school (D-056) | 18, 19 |
@@ -65,7 +66,7 @@ The old lines of scenes 2 to 8 and of the notebook are back word for word. Still
 ## Scene by scene
 | Scene | Place | State |
 |---|---|---|
-| 1 | school hall, black, arena | made and sent on 1 Jan 2027, `tests/opening/`, waits for the owner |
+| 1 | school hall, black, arena | liked (D-062); second version with more crowd, lips, new floor, new way into the arena |
 | 2 | garden (`sets3d/yard.py`, approved style) | next; movement from `tests/yard/` can be used again, without the weight bar |
 | 3 | kitchen, bus, market, bathroom | places to build |
 | 4 | stairs, doctor's room, school hall (ready) | |
