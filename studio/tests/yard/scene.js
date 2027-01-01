@@ -1,9 +1,10 @@
 // THE YARD: proof of the new look (00_BIBLE/visual-spec.md). Our drawn hero inside a place that was really built, lit and rendered in Blender (sets3d/yard.py). No words, 14 s.
-import { T, S, shot, loadPerson, sm, cl, LOOK } from '/engine/stage3.js'; import { actor, gait, camera, flow, cling } from '/engine/acting.js'; import { plate, touch } from '/engine/plate.js';
+import { T, S, shot, scr, loadPerson, sm, cl, LOOK } from '/engine/stage3.js'; import { actor, gait, camera, flow, cling } from '/engine/acting.js'; import { plate, touch } from '/engine/plate.js'; import { weight } from '/engine/counter.js';
 LOOK.clean = 1; const P = Object.fromEntries(await Promise.all(['wide', 'porch', 'low', 'high'].map(async n => [n, await plate('/plates/' + n, { mood: 'yard_' + n })])));
 const [B, X] = await Promise.all(['CHAR_TOBI_v10', 'CHAR_MAX_v05'].map(n => loadPerson(n))), sin = Math.sin, PI = Math.PI;
 const BAR = [1.75, .31, -.35], gx = z => { const a = [[8, 1.4], [4, .35], [2, -1.0], [.6, -2.6]]; for (let i = 0; i < 3; i++) if (z >= a[i + 1][0]) { const [p, q] = [a[i + 1], a[i]]; return p[1] + (q[1] - p[1]) * (z - p[0]) / (q[0] - p[0]); } return -2.6; };
-const film = (t, p, cam, folk, o = {}) => { folk.forEach(([w, f]) => { w.pose(f); cling(w, f); }); shot(t, { set: P[p], cam: P[p].cam(cam), people: folk, focus: o.focus || [0, .8, 0], shadowSize: o.shadow || 5, contact: touch(...folk.map(f => f[0])), ...o }); };
+const W8 = weight([{ t: 7.0, n: 1, from: () => scr(-2.95, 1.98, -.5) }]); // the first laugh of the day
+const film = (t, p, cam, folk, o = {}) => { folk.forEach(([w, f]) => { w.pose(f); cling(w, f); }); shot(t, { set: P[p], cam: P[p].cam(cam), people: folk, focus: o.focus || [0, .8, 0], shadowSize: o.shadow || 5, contact: touch(...folk.map(f => f[0])), ...o }); W8(t); };
 const HAPPY = { happy: 1, open: .7, smile: 1, brow: .5, lid: 0 }, GRIT = { grit: .9, lid: .15, brow: -.6, angry: .6, red: .5 }, onBar = s => () => [BAR[0] + s * .24, BAR[1] + .046, BAR[2] + .022];
 // 1 · wide, the place: he marches down the path, proud of himself
 const walk = t => { const g = gait(t, { from: [-1.75, .04, 1.25], to: [-.35, .05, 3.05], t0: 0, t1: 2.9, L: .52, style: 'walk' }); return flow(t => ({ ...gait(t, { from: [-1.75, .04, 1.25], to: [-.35, .05, 3.05], t0: 0, t1: 2.9, L: .52, style: 'walk' }), face: { smile: 1, brow: .6, lid: .25 }, gaze: [1.6, 1.4, 6], gazeK: .7, chest: g.chest }), t); };

@@ -88,6 +88,9 @@ fxcut = int(Q['freeze'] * SR)
 [clapper(37.45 + i * .3, 37.47 + i * .3, .3, .09, .5) for i in range(2)]   # the last one who did not get it
 [piano(m, a, .06, 3.4) for m, a in ((62, 38.05), (69, 38.45), (65, 39.05), (57, 40.35), (50, 40.4))]; chord(37.9, 41, (38, 45, 50, 53), .34, 800)
 # ---- voice in the room, everything else steps back a little while someone speaks
+# the weight bar at the side (engine/counter.js): plates land, plates are knocked off
+def clank(at, g, f=330, pan=.55): t = T(.45); x = sum(np.sin(tau * f * m * t + m) * np.exp(-t * (14 + 5 * i)) / (i + 1) for i, m in enumerate((1, 1.51, 2.74, 4.1))) * np.minimum(1, t / .0006); put(fx, x, at, g, pan); put(wet, x, at, g * .3, pan); snap(at, 500, 3200, 60, g * .9, pan, .2)
+clank(Q['snort'] + .58, .09); [clank(Q['burst'] + .75 + i / 7, .045 + .02 * (i % 3 == 0), 300 + 14 * i) for i in range(16)]; clank(Q['clap1'] + .02, .07, 250); [clank(Q['clapAll'] + .1 + i * .3, .035, 420 - 14 * i) for i in range(15)]
 for k, a in Q['say'].items(): x, sr = sf.read(f'{D}{k}.wav'); assert sr == SR; put(voice, x, a); put(vroom, x, a * 1.0, 1.0 + 1.2 * (k in ('ladies', 'brother')))
 mono = voice[:, 0]; env = np.sqrt(np.convolve(mono ** 2, np.ones(4800) / 4800, 'same')); env = sg.filtfilt(*sg.butter(1, 4 / (SR / 2)), np.clip(env * 14, 0, 1))
 f = int(.02 * SR); fx[fxcut + int(.12 * SR):fxcut + int(.3 * SR)] *= 0

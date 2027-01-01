@@ -1528,11 +1528,6 @@
     "trousers": "#35344a",
     "shoe": "#f4efe6",
     "fine": 1,
-    "jacket": [
-     0.052,
-     0.066,
-     1
-    ],
     "under": "#fff1d6",
     "book": "#e0283c",
     "v2": 1,
@@ -1542,7 +1537,8 @@
     "muscle": 1.15,
     "head": 1.23,
     "sole": "#ff8a3c",
-    "wide": 1.04
+    "wide": 1.04,
+    "shirt": 1
    },
    "marks": {
     "brow": 1.15

@@ -12,4 +12,5 @@ for n in (6, 5, 4):  # the brother laughs
     at += .22
 walkb(6.5, 8.5, (55, 62, 59, 62), .06, .25); whoosh(9.18, .32, .12, 300, 4200); body(9.62, 95, 14, .34); snap(9.62, 300, 2600, 26, .15); boom(9.62, .16, 50); [snap(9.7 + i * .05, 1500, 6000, 60, .03) for i in range(4)]
 [piano(m, a, .08, 3) for m, a in ((67, 10.35), (64, 10.7), (62, 11.05), (55, 11.45))]; chord(10.2, 12.2, (43, 50, 55), .3, 900)
+clank_ = lambda at, g, f=330, pan=.55: [(put(b, sum(np.sin(tau * f * m * T(.45) + m) * np.exp(-T(.45) * (14 + 5 * i)) / (i + 1) for i, m in enumerate((1, 1.51, 2.74, 4.1))), at, k, pan)) for b, k in ((fx, g), (wet, g * .3))]; clank_(7.5, .10); snap(7.5, 500, 3200, 60, .09, .55)  # the plate lands on the weight bar
 rest = mus * .55 + fx + room(wet, .9, 5200, .2); t = np.arange(N) / SR; x = np.tanh(rest * 1.1) * np.clip((DUR - .03 - t) / .6, 0, 1)[:, None]; os.makedirs(H0 + '/audio', exist_ok=True); sf.write(H0 + '/audio/mix.wav', x / np.abs(x).max() * .92, SR); print('ok', DUR)
