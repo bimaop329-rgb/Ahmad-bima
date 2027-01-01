@@ -19,3 +19,10 @@
 - `film/core.js`: renderer with drawn ink lines (found in the depth picture), paint, flat people (`Fig`), crowd, captions. `film/world.js`: the bridge that really bends (`setBridge`, `F(x, y, z)` = a point on the swinging deck), Thames, London, sky. `film/scene.js`: how the bridge swings, acting, camera; list `SHOTS` at the end.
 - Render: `cd film && NODE_PATH=../../../animation-skills/kit/node_modules node ../../../studio/engine/render.js . clip out.mp4 0 15.1` (about 0.45 s a frame). `film/words.json` is a copy of the word times from `words.py`.
 - Sound: `sound.py [seconds]` from this folder; final chain as in `videos/elevator-rope/README.md`.
+
+## The full Short, new look (53 s)
+- Picture: `film2/` with the shared people and paint in `studio/engine/short`. `scene.js` holds all 20 shots; word times in `film2/words.json` (copy of `audio/vo.words.json`).
+- Voice: the channel's current narrator (`voice.py`). "Left. Right. Left. Right." is slow on purpose, with a pause after each word: the owner asked for it.
+- Sound: `sound.py 53.0` writes `audio/mix.wav`. Nothing but the voice sounds between 48.3 and 50.4. (`film/sound.py` belongs to the old look.)
+- Render in parts: `node ../../studio/engine/render.js film2 clip out.mp4 <start> <end>`; cut on whole frames (n / 30).
+- True: opened June 2000, closed after two days, the nickname, the sideways push of walking people, dampers, a test with 2,000 people. Made up: the one engineer (he stands for a team), his soup, the penguin, the banner.

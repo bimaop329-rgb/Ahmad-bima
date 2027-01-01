@@ -10,7 +10,10 @@ N, R, O = 'am_fenrir', 'bm_george', 'am_michael'   # only the narrator speaks in
 L = [
  ([(N, "London built a footbridge that couldn't handle feet!", 1.14)], .2),
  ([(N, "Thousands of people step on, and the whole bridge starts to swing.", 1.14)], .15),
- ([(N, "Left. Right. Left. Right.", 1.12)], .2),
+ ([(N, "Left.", .88)], .36),          # slow and easy: the owner asked for a real pause after each word
+ ([(N, "Right.", .88)], .36),
+ ([(N, "Left.", .88)], .36),
+ ([(N, "Right.", .88)], .42),
  ([(N, "People grab the rails. They waddle like penguins.", 1.14)], .2),
  ([(N, "Too crowded, thinks the engineer.", 1.14)], .1),
  ([(N, "So the next day, he lets fewer people on. And it swings again!", 1.14)], .25),
