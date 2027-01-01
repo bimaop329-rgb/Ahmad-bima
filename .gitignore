@@ -8,3 +8,7 @@ videos/**/export/
 studio/**/__pycache__/
 studio/tests/**/audio/*.wav
 studio/tests/**/*.mp4
+
+# keys: never in the repository
+.env
+.env.*
