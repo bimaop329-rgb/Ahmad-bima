@@ -1,0 +1,6 @@
+# Joins the parts that render.js made (names and times as in the add lines, cut list in cues.json) with audio/mix.wav. Parts: a1 0-2.4, a2 -6.2667, a3 -9.5667, b1 -12.1667, b2 -15.0667, b3 -20.0333, c1+c1b -27.1333, c2 -33.5, d1 -35.6333, d2 -37.5, d3 -39.2667, e -40.0667, f1 -42.4333, f3+f3b -45.0667, f2 -47
+cd /tmp/claude-0/s/738666624199/scratchpad/op
+I=""; F=""; k=0; add() { I="$I -i $1.mp4"; F="$F[$k:v]${2:+trim=end_frame=$2,}setpts=PTS-STARTPTS[v$k];"; L="$L[v$k]"; k=$((k+1)); }
+add a1; add a2; add a3; add b1; add b2; add b3; add c1 171; add c1b; add c2; add d1; add d2; add d3; add e; add f1; add f3 39; add f3b; add f2
+ffmpeg -v error -y $I -i /home/user/Ahmad-bima/studio/tests/opening/audio/mix.wav -filter_complex "$F$L""concat=n=$k:v=1:a=0,fps=30[v]" -map "[v]" -map $k:a -c:v libx264 -preset medium -crf 15 -pix_fmt yuv420p -af "aresample=192000,alimiter=limit=0.9:level=false,lowpass=f=15000,aresample=48000" -c:a aac -b:a 192k -movflags +faststart Laughed-At-scene-1.mp4
+ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets,duration -of csv=p=0 Laughed-At-scene-1.mp4; ls -la Laughed-At-scene-1.mp4; ffmpeg -hide_banner -i Laughed-At-scene-1.mp4 -af volumedetect,ebur128=peak=true -f null - 2>&1 | grep -E "max_volume|I:|Peak:" | tail -3

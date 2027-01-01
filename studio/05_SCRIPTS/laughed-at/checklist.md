@@ -65,7 +65,7 @@ The old lines of scenes 2 to 8 and of the notebook are back word for word. Still
 ## Scene by scene
 | Scene | Place | State |
 |---|---|---|
-| 1 | school hall, black, arena | being made, `tests/opening/` |
+| 1 | school hall, black, arena | made and sent on 1 Jan 2027, `tests/opening/`, waits for the owner |
 | 2 | garden (`sets3d/yard.py`, approved style) | next; movement from `tests/yard/` can be used again, without the weight bar |
 | 3 | kitchen, bus, market, bathroom | places to build |
 | 4 | stairs, doctor's room, school hall (ready) | |
