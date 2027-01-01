@@ -165,6 +165,7 @@ N: And you know the rest. You had six fighters. You chose the man who was asleep
 = 0.6
 * You fly across the whole arena and hit the wall. Dust. Nobody makes a sound.
 N: Nobody laughs. They have seen this a thousand times. It is usually over now.
+* Grave lifts one hand and turns slowly all the way round, like a wrestler. The whole hall shouts: Grave! Grave! Grave!
 * You lie on your back. One hand comes up, shaking, and falls down again. In the third row, one man.
 B: That's the challenger? He's too weak!
 B: Ha!

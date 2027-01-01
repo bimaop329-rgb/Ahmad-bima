@@ -25,6 +25,7 @@ Read this before any scene is made. Only the owner's own words make something ap
 | Fight effects white like the recording, the floor really breaks, fists really touch, hits sound like hits (D-065) | 1, 11, 13, 16 |
 | Every shot has an emotion, who is hit looks hurt (D-066) | all |
 | Black and white after effect only on Grave's first blow (D-067) | 11 |
+| Not too fast; after his first blow Grave lifts his hand and turns round like a wrestler, "Grave! Grave! Grave!", somebody says he is weak, they laugh, fun (D-068) | 11 |
 | Sound minimal and natural (D-046) | all |
 
 ## The rules of his power (no scene may break them)
