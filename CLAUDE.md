@@ -1,5 +1,7 @@
 # Faceless YouTube channel
 
+**New chat? Read `studio/STATUS.md` first (long videos): what is done, what the owner decided, what is next. Do not ask the owner for what stands there. Update it when something changes.**
+
 Videos are made with the skills in `animation-skills/` (third-party, MIT), linked into `.claude/skills/`.
 
 ## Cloud sessions

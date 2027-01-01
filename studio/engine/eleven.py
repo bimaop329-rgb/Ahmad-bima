@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ElevenLabs voices (D-028). The key is never in a file: it is saved in the cloud environment as a network secret for api.elevenlabs.io (header xi-api-key)
-and the proxy puts it into the request. Not run with a real key yet.
+and the proxy puts it into the request. The key works since 1 Jan 2027 (speech only: it lacks voices_read, so 'voices' fails; at most 2 requests at once). Ready-made voices tried: Liam TX3LPaxmHKxFdv7VOQHJ, Will bIHbv24MWmeRgasZH58o, Charlie IKne3meq5aSn9XLyUdCD, Chris iP95p4xoKVk53GoZ742B, Brian nPczCjzI2devNBz1zQrb.
   eleven.py voices                                  the voices this account can use, with a link to a free sample
   eleven.py say VOICE_ID out.wav "the words"        one line, 48 kHz mono      [--model eleven_multilingual_v2] [--stability .4] [--style .35] [--speed 1.05]
   eleven.py count 05_SCRIPTS/<name>/script.txt      how many characters the script costs"""
