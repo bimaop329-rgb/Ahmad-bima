@@ -50,8 +50,16 @@ So in the arena: 40,000 people = 40 tons at most. In scene 14 only half have lau
 | "The only man in here who never laughs" | 1 | 15 |
 | His strike | 1 | 13, 16 |
 
-## Taken out of the old script (archive/script-v1.txt), because the fight now ends the film
-Magnus Kroll, the harbor, the opera, the stadium with the ring of 38 tons, the breakfast and the train in September. The circus, the baby, the hospital and the notebook are kept.
+## What the studio changed without being told (the owner asked on 1 Jan 2027 that ONLY his changes go in)
+The old lines of scenes 2 to 8 and of the notebook are back word for word. Still different from `archive/script-v1.txt`, the owner decides (Q-005):
+| Change | Why |
+|---|---|
+| Harbor, opera and Magnus Kroll are out | they lead to a final against Kroll, and now the fight is against Grave |
+| The gold letter comes from his own school (scene 8) | he has to be in the school hall to fall into the arena |
+| The notebook and the hospital come after the fight, at home (scene 20) | Max read them out in the old final, which is gone |
+| The face from the bathroom mirror wins the fight (scene 15) | it won the old final |
+| The five others come into the ring when his power is gone (scene 17) | "another fighter comes" (D-045) |
+| The small mystery clues (table above) | "questions in some things" (D-056) |
 
 ## Scene by scene
 | Scene | Place | State |
