@@ -96,6 +96,12 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 68 | The other fighters come in with an animation, attacking with their powers, then Mammoth, the strongest, and he blocks it | scene 17, 1712 to 1719 |
 | 69 | Questions, plot twists, like a film. Small own ideas are allowed, few. The script stays | own: 1718/1719 (they clap for his block, and that takes his last strength), the ring on the empty card in 2029 |
 | 70 | One long video a week | plan |
+| 71 | The end: not Grave but Mom in the arena, scary, powerful, a cliffhanger like in films | scene 20, 2028 and 2032 to 2036 |
+| 72 | Nobody bows to her; she blocks their attack | 2034 |
+| 73 | No Grave there; Spark ("Flash") and Hammer are the main attackers | 2034, 2036 |
+| 74 | Her look simple, no cape, "a bit much"; angry face with glowing eyes stays | CHAR_MOM_ARENA_v02 |
+| 75 | The other people in the ward must not be tiny | 2003 |
+| 76 | The pages "Day 30" and "Sunday" were not understood | 2011, 2012, 2027: real scenes, a heart that fills with every laugh |
 
 ## Still open, waits for the owner
 The narrator's voice; the calmer way of moving.

@@ -307,7 +307,8 @@ N: Day four. Mom came with soup. You ate it, and she clapped. And the line broke
 = 1.0
 N: Two people loved you. One made you strong. One made you weak. And they never told each other.
 * The days run past. Every scene again, from Max's side.
-N: Day thirty. The bus, nine. The classroom, twenty-eight. Safe. Sunday. No school today. Chicken suit. Two hundred. Safe.
+* No writing on the phone: one sees the bus, the classroom, the market, and a heart that fills up with every laugh. Full and green means safe.
+N: Your heart needs laughs, every single day. So he counts them. Nine on the bus. Twenty-eight in the classroom. Your heart is full. Safe. But on Sunday there is no school, and nobody laughs. So he puts you in a chicken suit. Two hundred laughs. Safe.
 * Max behind the wall with a rope and a bucket. Behind the hedge with a goat. Running, out of breath, looking at his watch.
 N: The doctor. Four laughs. He listened twice. Safe. Ten builders, one bucket. Safe. One goat. Safe.
 * Under the phone: the letter from the bin, flattened.
@@ -328,8 +329,12 @@ M: Ha!
 N: Two.
 * You take a pen. You write on the letter yourself, under the three words Who does breakfast? One word: Me.
 = 1.0
-* On the phone, today's line. One word. SAFE.
+* Today: Mom laughs, Max laughs. Two laughs, and the heart is full.
 = 1.5
-* The arena. Empty, the lamps out. Grave sits alone in the first row and looks up at the screen. He is smiling. A new card turns over. There is no face on it. Under it, where the name should stand, a bent gold ring.
+* The arena, at night. The gate opens once more. Somebody stands in the light, and the whole hall goes quiet. It is Mom. Black clothes, a scar, eyes that glow. One step, and the floor breaks.
+H: No... She's back.
+* Spark with his lightning and Hammer with his iron strike at the same moment, the other three behind them. She does not move. She stops both with her bare hands.
+A: Who touched my son?
+* Her eyes blaze. Her power throws them through the air.
 = 1.0
 * Black.

@@ -3349,5 +3349,106 @@
    },
    "size": 0.98
   }
+ },
+ "CHAR_MOM_ARENA_v01": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.45,
+  "ideal": 0.8,
+  "gender": 0.0,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#7a3a2c",
+   "shoe": "#1a1430",
+   "line": 0.0085,
+   "style": "bob",
+   "hands": 1.36,
+   "toon": {
+    "top": "#2a2340",
+    "trousers": "#1f1a33",
+    "shoe": "#15112a",
+    "fine": 1,
+    "v2": 1,
+    "jeans": 1,
+    "sneaker": 0,
+    "tee": 0
+   },
+   "marks": {
+    "lash": 1,
+    "scar": 1,
+    "brow": 1.35
+   },
+   "size": 1.0
+  }
+ },
+ "CHAR_MOM_ARENA_v02": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.45,
+  "ideal": 0.8,
+  "gender": 0.0,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#7a3a2c",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "bun",
+   "hands": 1.36,
+   "toon": {
+    "top": "#2b2542",
+    "trousers": "#1f1a33",
+    "shoe": "#15112a",
+    "jacket": [
+     0.06,
+     0.058,
+     2
+    ],
+    "under": "#a3223a",
+    "fine": 1,
+    "v2": 1,
+    "sneaker": 0
+   },
+   "marks": {
+    "lash": 1,
+    "scar": 1
+   },
+   "size": 1.0
+  }
  }
 }

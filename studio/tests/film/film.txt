@@ -253,7 +253,7 @@ Y: Mom, clap for me.
 @2008 N: Day four. Mom came with soup. You ate it, and she clapped. And the line broke. @2009 He told her that clapping gives him a headache. He never told her why.
 = .8
 @2010 N: Two people loved you. One made you strong. One made you weak. And they never told each other.
-@2011 N: Day thirty. The bus, nine. The classroom, twenty-eight. Safe. @2012 Sunday. No school today. Chicken suit. Two hundred. Safe.
+@2011 N: Your heart needs laughs, every single day. So he counts them. Nine on the bus. Twenty-eight in the classroom. Your heart is full. Safe. @2012 But on Sunday there is no school, and nobody laughs. So he puts you in a chicken suit. Two hundred laughs. Safe.
 @2013 N: The doctor. Four laughs. He listened twice. Safe. @2014 Ten builders, one bucket. Safe. @2015 One goat. Safe.
 @2016 N: And a letter from a university, nine hundred kilometers away. Under it, he wrote three words. Who does breakfast?
 = 1.2
@@ -271,6 +271,10 @@ Y: Mom, clap for me.
 @2025 N: Two.
 @2026 2.8
 @2027 2.6
-@2028 3.4
-@2029 2.2
+@2028 3.2
+@2032 1.5
+@2033 H: No... She's back.
+@2034 3.0
+@2035 A: Who touched my son?
+@2036 2.6
 @2030 .8
