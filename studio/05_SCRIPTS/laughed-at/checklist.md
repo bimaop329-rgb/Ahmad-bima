@@ -1,5 +1,5 @@
 # Laughed At: everything the owner asked for, and where it stands in script.txt
-Read this before any scene is made. Only the owner's own words make something approved; the lines are ours (PROPOSED, P-032).
+Read this before any scene is made. Only the owner's own words make something approved; the script as a whole is okay (D-059).
 
 ## The owner's wishes
 | Wish | Scene |
@@ -51,7 +51,7 @@ So in the arena: 40,000 people = 40 tons at most. In scene 14 only half have lau
 | His strike | 1 | 13, 16 |
 
 ## What the studio changed without being told (the owner asked on 1 Jan 2027 that ONLY his changes go in)
-The old lines of scenes 2 to 8 and of the notebook are back word for word. Still different from `archive/script-v1.txt`, the owner decides (Q-005):
+The old lines of scenes 2 to 8 and of the notebook are back word for word. Still different from `archive/script-v1.txt`, the owner said "this is okay" (D-059):
 | Change | Why |
 |---|---|
 | Harbor, opera and Magnus Kroll are out | they lead to a final against Kroll, and now the fight is against Grave |
