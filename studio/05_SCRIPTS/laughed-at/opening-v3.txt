@@ -15,7 +15,7 @@ H: Boulder! Viper! Mammoth! Spark! Hammer!
 N: Five of them want to break you. The last one... is asleep.
 * Grave, eyes closed. You smile: that one.
 Y: I choose... Grave.
-* The whole hall goes silent. On the screen he opens his eyes: 1000 wins, 0 losses.
+* The whole hall goes silent. On the screen he opens his eyes: 1000 wins, 0 losses, 1 draw. Nobody mentions the draw (fight-plan.txt, Q1).
 N: Wrong one.
 H: (whispers) Nobody... ever chooses Grave.
 * The lamps go out, row by row. In the dark the crowd begins to stamp, then to shout his name.
