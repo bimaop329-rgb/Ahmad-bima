@@ -119,3 +119,9 @@ ENV_HOUSE_v01,Inside the brothers' home: Tobi's bedroom and the kitchen,environm
 ENV_BUS_v01,Inside the school bus Max drives,environment,v01,PROPOSED,studio/sets3d/bus.py,made in Blender by own code,STAGE_PLATE_v01,camera front
 ENV_MARKET_v01,Market square of the town,environment,v01,PROPOSED,studio/sets3d/market.py,made in Blender by own code,STAGE_PLATE_v01,cameras wide low
 ENV_BATH_v01,Bathroom at night seen from the hall,environment,v01,PROPOSED,studio/sets3d/bath.py,made in Blender by own code,STAGE_PLATE_v01,cameras open shut
+CHAR_DOCTOR_v01,The doctor: white coat; forehead mirror; stethoscope; grey moustache,character,v01,PROPOSED,studio/engine/people/cast/CHAR_DOCTOR_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 4
+CHAR_NURSE_A_v01,Nurse with blond bob and cap,character,v01,PROPOSED,studio/engine/people/cast/CHAR_NURSE_A_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 4
+CHAR_NURSE_B_v01,Nurse with dark pony tail and cap,character,v01,PROPOSED,studio/engine/people/cast/CHAR_NURSE_B_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 4
+CHAR_MOM_GOWN_v01,Mom at night in a lilac dressing gown,character,v01,PROPOSED,studio/engine/people/cast/CHAR_MOM_GOWN_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 5
+ENV_STAIRS_v01,The stairs of the school,environment,v01,PROPOSED,studio/sets3d/stairs.py,made in Blender by own code,STAGE_PLATE_v01,camera side
+ENV_DOCTOR_v01,The doctor's room,environment,v01,PROPOSED,studio/sets3d/doctor.py,made in Blender by own code,STAGE_PLATE_v01,camera wide

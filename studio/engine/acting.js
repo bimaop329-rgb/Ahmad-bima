@@ -13,7 +13,7 @@ export const snap = (u, { d = .13, a = .1, k = .1, z = .52 } = {}) => { if (u < 
 const ease = (u, d) => sm((u + d) / d);
 // [delay, bounce changes] of every channel: this is what makes a body drag along instead of moving like one piece
 const CH = { hip: [0, .56], pel: [0, .56], ry: [0, .62], sp: [.018, .54], ch: [.03, .5], nk: [.045, .5], hd: [.055, .48], L: [.03, .5], R: [.03, .5], lsh: [.02, .5], rsh: [.02, .5], sq: [0, .42], tip: [0, .8], lift: [0, .9], gk: [-.05, .9], tremble: [0, .95] };
-const NUM = new Set(['lid', 'brow', 'browL', 'browR', 'smile', 'frown', 'sad', 'angry', 'wide', 'skew', 'smirk', 'red', 'open', 'round', 'grit', 'tear', 'sweat', 'puff', 'wob', 'pain']);
+const NUM = new Set(['lid', 'cold', 'brow', 'browL', 'browR', 'smile', 'frown', 'sad', 'angry', 'wide', 'skew', 'smirk', 'red', 'open', 'round', 'grit', 'tear', 'sweat', 'puff', 'wob', 'pain']);
 const add = (r, v, w) => { if (typeof v === 'number') return (r || 0) + v * w; r ||= v.map(() => 0); return r.map((x, i) => x + v[i] * w); }, sub = (a, b) => typeof a === 'number' ? a - b : a.map((x, i) => x - b[i]);
 export const BASE = { at: [0, 0, 0], ry: 0, hip: [0, 0, 0], pel: [0, 0, 0], sp: [0, 0, 0], ch: [0, 0, 0], nk: [0, 0, 0], hd: [0, 0, 0], L: [.26, .98, .1], R: [-.26, .98, .1], LF: [.13, 0, .02], RF: [-.13, 0, .02], la: [0, .3, 0], ra: [0, -.3, 0], lf: 'relaxed', rf: 'relaxed', lsh: 0, rsh: 0, sq: 1, tip: [0, 0], lift: 0, gk: .8, tremble: 0, face: { lid: .4, brow: -.7 } };
 const toWorld = (at, ry, v) => [at[0] + v[0] * C(ry) + v[2] * S(ry), at[1] + v[1], at[2] - v[0] * S(ry) + v[2] * C(ry)], toBody = (at, ry, w) => { const x = w[0] - at[0], z = w[2] - at[2]; return [x * C(ry) - z * S(ry), w[1] - at[1], x * S(ry) + z * C(ry)]; };
