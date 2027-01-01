@@ -22,6 +22,9 @@ Read this before any scene is made. Only the owner's own words make something ap
 | Mom has fought there once; some things stay open so that viewers ask (D-056) | see below |
 | The viewer must see the power grow (D-038); how is not chosen (P-026) | 2, 5, 11 to 15, when chosen |
 | Fight movement like the recording: long stillness, strike in 3 to 4 frames, long hold with dust | 11, 13, 16 |
+| Fight effects white like the recording, the floor really breaks, fists really touch, hits sound like hits (D-065) | 1, 11, 13, 16 |
+| Every shot has an emotion, who is hit looks hurt (D-066) | all |
+| Black and white after effect only on Grave's first blow (D-067) | 11 |
 | Sound minimal and natural (D-046) | all |
 
 ## The rules of his power (no scene may break them)

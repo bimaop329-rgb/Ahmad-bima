@@ -1,12 +1,13 @@
 # ENV_FINAL_v02: the dark hall in the other world. A round stone floor, 28 rows of seats, a steel ring of lamps (14 m wide) high above the fight, a gate with a tunnel
 # for the fighters, a screen on top of it and bowls for fire. The seats are EMPTY: the engine puts 2000 living people on them (engine/stadium.js; plate.json has their places).
-#   python arena.py <out folder> <scale 0..1> <samples> <camera> [lit | dark | fire]
+#   python arena.py <out folder> <scale 0..1> <samples> <camera> [lit | dark | fire | broken]        broken = the fires, and the floor is smashed where Grave put his foot down (stonebreak.py)
 #   cameras: high (all of it) gate (from the floor: gate and screen) walk (low, close to the gate) host (the man with the microphone) crowd side (the fight) fans (the faces in front) tiers (from the ring up into the seats) sky (from high above, state drop: only one lamp on the stone)
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kit import *
-OUT, SC, SPP, CAM = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; STATE = sys.argv[5] if len(sys.argv) > 5 else 'lit'; LIT, FIRE, DROP = STATE == 'lit', STATE == 'fire', STATE == 'drop'; s = reset(); cos, sin = math.cos, math.sin; BEAM = 9.7  # height of the ring of light
-CAMS = dict(high=((3.6, -15.8, 7.3), (0, 4, 3.7), 50), gate=((1.35, -7.4, 1.15), (-.15, 6.5, 4.35), 56), walk=((.95, -3.4, .62), (-.05, 8, 2.75), 47), host=((.6, -1.2, 1.40), (-4.6, 1.0, 1.66), 36), crowd=((.5, -6.9, 1.25), (-.3, -16, 4.1), 44), side=((5.3, .62, 1.30), (-4, .78, 1.98), 38), fans=((-3.9, -5.0, 1.45), (-6.9, -10.9, 2.95), 38), sky=((.6, -3.2, 31), (0, .2, 0), 50), tiers=((1.2, 2.4, 1.1), (-9.5, -9.5, 5.6), 62))
+OUT, SC, SPP, CAM = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; STATE = sys.argv[5] if len(sys.argv) > 5 else 'lit'; BROKEN = STATE == 'broken'; STATE = 'fire' if BROKEN else STATE; LIT, FIRE, DROP = STATE == 'lit', STATE == 'fire', STATE == 'drop'; s = reset(); cos, sin = math.cos, math.sin; BEAM = 9.7  # height of the ring of light
+CAMS = dict(high=((3.6, -15.8, 7.3), (0, 4, 3.7), 50), gate=((1.35, -7.4, 1.15), (-.15, 6.5, 4.35), 56), walk=((.95, -3.4, .62), (-.05, 8, 2.75), 47), host=((.6, -1.2, 1.40), (-4.6, 1.0, 1.66), 36), crowd=((.5, -6.9, 1.25), (-.3, -16, 4.1), 44), foot=((2.55, .50, .34), (-1.6, .02, .50), 32), side=((5.3, .62, 1.30), (-4, .78, 1.98), 38), fans=((-3.9, -5.0, 1.45), (-6.9, -10.9, 2.95), 38), sky=((.6, -3.2, 31), (0, .2, 0), 50), tiers=((1.2, 2.4, 1.1), (-9.5, -9.5, 5.6), 62))
 AT, LK, FOV = CAMS[CAM]; GW = 2.35  # half the width of the gate
 stepm = stone('step', '#3c3a63', '#4b4878', '#5d5990', .10); riser = stone('riser', '#2c2a4e', '#37345e', '#45416f', .08); floor = stone('tile', '#57506f', '#6e6685', '#877d99', .13); steel = Mat('steel', .38); steel.b.inputs['Metallic'].default_value = .65; v = steel.coord(); steel = steel.out(steel.tone(steel.ramp(steel.noise(v, 5, 6), [(.3, '#565a78'), (.6, '#8287a5'), (.8, '#a6abc6')]), .12)); dark = plain('dark', '#23213c', .5); yellow = plain('yellow', '#e0a52c', .5); gold = glow('lamp', '#ffd58a', 26 if LIT else .02); strip = glow('strip', '#ff8d3a', 1.1 if LIT else .05); rim = glow('rim', '#ffa444', 2.6 if LIT else .03); chainm = plain('chain', '#4a4d68', .4); cloth = [plain('cl%d' % i, c, .9) for i, c in enumerate(('#5b3a86', '#3b4b8f', '#8a4a4f'))]
+from stonebreak import smash, rubble
 # ---- floor: rings of stone tiles, each a little different
 def sector(r0, r1, a0, a1, z, h, m, b=.02, n=4):
     A = [a0 + (a1 - a0) * i / n for i in range(n + 1)]; V = [(r * cos(a), r * sin(a), zz) for zz in (z - h, z) for r in (r0, r1) for a in A]; k = n + 1; q = lambda l, e, i: (l * 2 + e) * k + i; F = []
@@ -15,8 +16,11 @@ def sector(r0, r1, a0, a1, z, h, m, b=.02, n=4):
 g = .012
 for i in range(7):
     r0 = .0 + i * 1.18 + .02; n = max(6, int(TAU * (r0 + .6) / 1.5)); ph = R.random()
-    for j in range(n): da = g / max(r0, .5); sector(max(.01, r0), r0 + 1.18 - g * 2, TAU * (j + ph) / n + da, TAU * (j + 1 + ph) / n - da, R.uniform(-.006, .006), .12, floor)
-lathe([(0, -.03), (9, -.03)], dark)
+    for j in range(n):
+        da = g / max(r0, .5); T_ = (max(.01, r0), r0 + 1.18 - g * 2, TAU * (j + ph) / n + da, TAU * (j + 1 + ph) / n - da, R.uniform(-.006, .006))
+        if not (BROKEN and smash(T_, floor)): sector(*T_, .12, floor)
+lathe([(0, -.03 - .4 * BROKEN), (9, -.03 - .4 * BROKEN)], dark)
+if BROKEN: rubble(floor)
 # ---- the stands: two blocks of rows, stairs, a wall with a line of light
 ROWS = [(8.9 + i * .95, .45 + i * .48) for i in range(12)] + [(22.4 + i * .95, 7.4 + i * 1.0) for i in range(16)]; STAIR = 12
 for i, (r, z) in enumerate(ROWS):

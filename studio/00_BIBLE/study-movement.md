@@ -38,4 +38,13 @@ max(t)      // the pose at time t, for shot(); time in the list = when the new p
 4. The floor shows the weight: dust in a low roll, broken slabs at the feet, small stones that rise fast and then nearly stop in the air.
 5. Then the picture holds for 2 to 3 s. Only stones, dust and a small tremble move. Closer pictures of the same held pose (face, feet, fist) follow.
 6. One strike, one answer. No exchange of fast punches.
-7. A star of light appears only where two bodies meet, for 2 frames.
+7. (Out since D-065: the star of light. The stones of rule 4 fall like stones, they do not float.)
+
+### Newer, and it wins (D-065 to D-067; example: `tests/fight/`)
+8. **Name the emotion first.** Before a shot is built, write down what each person in it feels and what the watcher should feel. Face, body and camera follow. Hit = pain: eyes pressed shut with creases, teeth or a cry, body folded (`face: { pain: 1 }`, one eye open again: `peek: 1`).
+9. **Contact is measured, not guessed.** `land(who, pose, side, point, ..)` in `tests/fight/scene.js` puts the knuckles exactly on a point of the other body, with a straight arm, by moving the whole body. The fist stays there about a second before the hit one flies off.
+10. **Fist in line with the forearm.** `toonbody.js` does it for every closed fist; `p.lRoll` / `p.rRoll` turn it so that the camera sees the fingers.
+11. **White effects** from `engine/impact.js`: `needles` at the contact, `spikes` and `arcs` out of the far side of the body, `swoosh` behind a fist or foot, `ring` on the floor, `stones` that fly, fall, bounce once and lie. Dust: `smoke.js`, colour `ice`.
+12. **The after effect, measured in the recording at 94.6 s** and used only on Grave's first blow: 2 frames of contact in colour, 2 frames white with black people, 10 frames black with white people while the burst grows in steps of 3 to 4 frames, closer camera, no shake; then colour again, wide, burst at its biggest, camera shakes. `flash(1)`, `flash(0)`.
+13. **Its sound:** a dry slap at the contact, then not a sound while the picture is ink, and the whole blow (body, low thud, stone) on the first frame in colour.
+14. **The floor breaks in Blender** (`sets3d/stonebreak.py`, state `broken` of `arena.py`), at the stomp, and stays broken in every later shot.
