@@ -1,0 +1,64 @@
+# Laughed At: everything the owner ever said about this film, in one list
+Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chats, study what I've said, include them in the script, write them down". **Every picture and every scene is checked against this list before it is shown.** Quotes and numbers: `00_BIBLE/decisions.md`. A newer wish wins over an older one; what is replaced stands at the end.
+
+**The heart of the film (said again on 1 Jan 2027: "don't forget, is when people clap that he loses his powers"): LAUGHING makes him strong, CLAPPING takes his power away.** Seen in scenes 4, 5, 6, 7, 17, 18. In no picture may he be strong while people clap.
+
+## Story: where each wish stands in script.txt
+| # | The owner's wish | Scene |
+|---|---|---|
+| 1 | Short teaser: he falls into the other world, sees the arena, cut. People must ask: why is he in an arena? | 1 |
+| 2 | Then his house: he wakes up in bed, goes out, trains, his brother laughs at him | 2 |
+| 3 | Mom in the kitchen WANTS to laugh, and does not: hand over her mouth, she leaves | 3 |
+| 4 | No Dad at breakfast | 3 |
+| 5 | His brother laughs at him almost every day, his school laughs: that is where the power comes from | 2, 3, 4, 10 |
+| 6 | He jumps at school, the floor breaks, he falls into a black space (no portal) | 1, 10 |
+| 7 | The man with the microphone: choose your fighter. A list with a little picture of each face and a name. "I choose ...", the wrong one. Grand entrance | 10 |
+| 8 | Before the fight the crowd only cheers, nobody laughs | 1, 10 |
+| 9 | Grave hits first. He lifts his hand, turns round like a wrestler: "Grave! Grave! Grave!" | 11 |
+| 10 | Somebody says "he's too weak", they start laughing. They do not know that it makes him strong | 11, 12 |
+| 11 | He learns Grave's moves, fights back and WINS | 13 to 16 |
+| 12 | They clap only when he wins. Then all his power is gone and another fighter comes | 17 |
+| 13 | Mom saves him. She has fought there herself once. She brings him HOME, not to the school | 18, 19 |
+| 14 | Some things stay open, so that viewers ask questions | 10, 18, 19, 20 |
+| 15 | The baby: he lies in his little bed, Mom plays with him and laughs, he holds her hand too tight. She knows, tells nobody, keeps laughter away and always claps so that he is not strong. That was not good for him | 18 |
+| 16 | After the fight the film ends. 10 to 15 minutes, a story of its own, failure, suspense, greatness, real quality | all |
+| 17 | In the script ONLY the owner's changes. Own ideas are asked first | all |
+
+## People
+| # | Wish | Check in every picture |
+|---|---|---|
+| 18 | Hero: stick man, three curled strands (not too long, not too short), black hoodie v12 (short, after the outfit guide), jeans, red trainers, NO stars | never another shirt in the day; in bed a plain T-shirt |
+| 19 | As a baby: the short tight curls | 18 |
+| 20 | Max: 19, no hair, a shirt, a bit of muscle, not old | no beard, no hair |
+| 21 | Grave: very big, muscular, scary, no shirt, a name. He never laughs before scene 15 | |
+| 22 | Every side character has a style of his own, nobody looks "just normal" | also the farmer, doctor, builders, audience |
+| 23 | Nothing childish, nothing copied from other channels | |
+
+## Things and places
+| # | Wish | Check in every picture |
+|---|---|---|
+| 24 | The weight is a REAL barbell with BLACK plates. No red, blue or yellow plates, no paint tins. Anywhere | garden, his poster, school hall |
+| 25 | The first arena: the dark violet hall, but not too dark | |
+| 26 | Rich rendered 3D places, clean 2D people with outlines who really stand in them: shadows, light, depth | |
+| 27 | Clean, sharp, never "filmed with an old camera": no grain, no dark corners | |
+| 28 | The owner's reference pictures set the mood of each scene (`pictures.txt`) | |
+
+## Movement, fight, feeling
+| # | Wish |
+|---|---|
+| 29 | Every shot has an emotion, for the people in it and for the viewer |
+| 30 | Who talks moves his mouth, except the narrator |
+| 31 | Who is hit looks hurt, never surprised |
+| 32 | Fists really touch. Straight wrist, straight arm, nothing bent backwards |
+| 33 | Effects white like in the fight recording, real cracking ground. No stars, no coloured lines, no cartoon |
+| 34 | Black and white only as an after effect, only on Grave's first blow |
+| 35 | Not too fast: time to enjoy a moment. Make it fun |
+| 36 | The crowd never stands still |
+| 37 | Movement drastically better, after the movement guide and Toi |
+| 38 | Sound minimal and natural, voice in front |
+
+## Still open, waits for the owner
+How the viewer sees the power grow (the counter at the side, the bar, the notebook page and the growing arm were refused); the narrator's voice; the calmer way of moving.
+
+## Replaced by a newer wish (do not bring back)
+Goku as the fighter; the barbell in the opening; Mom fetching him to the school; the crowd laughing before the fight; the long teaser with the list of fighters and the punch; paint tins as weights; stars on his clothes.

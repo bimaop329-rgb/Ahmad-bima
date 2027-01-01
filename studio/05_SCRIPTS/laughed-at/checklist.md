@@ -1,9 +1,11 @@
 # Laughed At: everything the owner asked for, and where it stands in script.txt
-Read this before any scene is made. Only the owner's own words make something approved; the script as a whole is okay (D-059).
+Read `wishes.md` first (every wish in one list, the check for each picture), then this, before any scene is made. Only the owner's own words make something approved; the script as a whole is okay (D-059).
 
 ## The owner's wishes
 | Wish | Scene |
 |---|---|
+| NEWEST (D-069): the teaser is only him falling into the other world and seeing the arena, then a cut to his house: he wakes up, goes out, his brother laughs at him. Choosing a fighter and the entrance of Grave stand word for word in scene 10 now | 1, 2, 10 |
+| Pictures of the whole film first, one for every shot, then the animation (D-070) | all |
 | Teaser first: school laughs, black space, arena, list of fighters, "I choose", wrong one, grand entrance, one strike (D-045, D-049 to D-053) | 1 |
 | Then he trains outside and his brother laughs at him; then the script as it was, up to the fight; then the film ends (D-057) | 2, then 3 to 10, 11 to 17, end 18 to 20 |
 | Real black barbell (D-036) | 2, 4 |
@@ -35,7 +37,7 @@ So in the arena: 40,000 people = 40 tons at most. In scene 14 only half have lau
 ## Open questions: we show the clue and never explain it
 | | The viewer sees | Scene | Our answer (never in the film) |
 |---|---|---|---|
-| Q1 | 1000 wins, 0 losses, 1 draw | 1, 16 | the draw was Mom, before he was born |
+| Q1 | 1000 wins, 0 losses, 1 draw | 10, 16 | the draw was Mom, before he was born |
 | Q2 | Newer boards in the red circle: "Somebody has closed this hole before" | 4, 10 | Mom closed it |
 | Q3 | Mom stares at the words SCHOOL HALL | 8 | she knows what is under it |
 | Q4 | The host knows her, Grave bows | 18 | she left as the best and never came back |
@@ -53,8 +55,8 @@ So in the arena: 40,000 people = 40 tons at most. In scene 14 only half have lau
 | The red notebook, the red corner behind the hedge | 2, 9 | 20 |
 | The face nobody has seen | 3 | 15, 19 |
 | The open shoelace | 10 | 14 |
-| "The only man in here who never laughs" | 1 | 15 |
-| His strike | 1 | 13, 16 |
+| "The only man in here who never laughs" | 10 | 15 |
+| His strike | 11 | 13, 16 |
 
 ## What the studio changed without being told (the owner asked on 1 Jan 2027 that ONLY his changes go in)
 The old lines of scenes 2 to 8 and of the notebook are back word for word. Still different from `archive/script-v1.txt`, the owner said "this is okay" (D-059):
@@ -65,6 +67,7 @@ The old lines of scenes 2 to 8 and of the notebook are back word for word. Still
 | The notebook and the hospital come after the fight, at home (scene 20) | Max read them out in the old final, which is gone |
 | The face from the bathroom mirror wins the fight (scene 15) | it won the old final |
 | The five others come into the ring when his power is gone (scene 17) | "another fighter comes" (D-045) |
+| With D-069: the line "And you know the rest. You had six fighters. You chose the man who was asleep." and "His fist stops a hand's breadth from your face" are out | the viewers have not seen the choosing before, and his first blow lands |
 | The small mystery clues (table above) | "questions in some things" (D-056) |
 
 ## Scene by scene

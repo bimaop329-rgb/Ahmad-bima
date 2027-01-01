@@ -7,24 +7,13 @@ N: But every laugh makes you stronger. So strong... the floor breaks open.
 N: And then... there is nothing.
 * You land on stone. Two switches: the lamps go on. Forty thousand people jump up and roar.
 H: Ladies and gentlemen... we have a challenger!
-H: Choose... your fighter!
-* The screen over the gate: six fighters, faces and names. Each card jumps forward on its name.
-H: Boulder! Viper! Mammoth! Spark! Hammer!
-N: Five of them want to break you. The last one... is asleep.
-Y: I choose... Grave.
-* The hall goes silent. On the screen he opens his eyes. 1000 WINS, 0 LOSSES, 1 DRAW. Nobody mentions the draw.
-N: Wrong one.
-H: Nobody... ever chooses Grave.
-* The lamps go out, row by row. The crowd stamps, then shouts his name. The gate goes up. A black figure, two burning eyes. The fires catch.
-* He stands in front of you, twice as big. Silence.
-N: The only man in here... who never laughs.
-N: And you... need people to laugh.
-* His fist stops a hand's breadth from your face. Stones hang in the air. Black.
-= 1.0
+* Cut, in the middle of the roar.
 
 # 2. Training
+* Your room, early morning. You wake up in your bed. You get up and go out.
+N: Three months earlier. This is you.
 * The garden behind your house, early sun. You march down the path, very proud, to a real black barbell in the grass.
-N: Three months earlier. This is you. You want to be strong. So every morning, before school, you train.
+N: You want to be strong. So every morning, before school, you train.
 * You grab the bar and pull. Your whole body shakes. The bar does not.
 N: Well. You try.
 * Max sits on the porch steps with a bowl of cereal. He has seen everything.
@@ -157,11 +146,22 @@ N: Your whole school is laughing at you. And you have never felt so light. So yo
 N: The problem with jumping is the second half.
 * You land in the red circle. On the newer boards. They crack, and there is no ground under them.
 N: Somebody has closed this hole before.
-* Black. The ring of light. The stone. The lamps. The roar. Very fast, six pictures from the teaser. Then: his fist.
-N: And you know the rest. You had six fighters. You chose the man who was asleep.
+* Black. The ring of light. The stone. The lamps. The roar. Very fast, the pictures from the teaser.
+H: Choose... your fighter!
+* The screen over the gate: six fighters, faces and names. Each card jumps forward on its name.
+H: Boulder! Viper! Mammoth! Spark! Hammer!
+N: Five of them want to break you. The last one... is asleep.
+Y: I choose... Grave.
+* The hall goes silent. On the screen he opens his eyes. 1000 WINS, 0 LOSSES, 1 DRAW. Nobody mentions the draw.
+N: Wrong one.
+H: Nobody... ever chooses Grave.
+* The lamps go out, row by row. The crowd stamps, then shouts his name. The gate goes up. A black figure, two burning eyes. The fires catch.
+* He stands in front of you, twice as big. Silence.
+N: The only man in here... who never laughs.
+N: And you... need people to laugh.
 
 # 11. Too weak
-* The fist in front of your nose. Stones in the air. This time it does not stop.
+* His fist. Three frames.
 = 0.6
 * You fly across the whole arena and hit the wall. Dust. Nobody makes a sound.
 N: Nobody laughs. They have seen this a thousand times. It is usually over now.
@@ -222,7 +222,7 @@ G: Ha! Ha ha ha!
 N: That is only one kilo more. But a man who really laughs, closes his eyes.
 
 # 16. One thousand wins
-* The picture from the teaser, the other way round. Long stillness. Your left shoulder drops. Three frames.
+* The picture of his strike, the other way round. Long stillness. Your left shoulder drops. Three frames.
 = 1.0
 * Your fist, his chest. Dust stands still in the air. Then Grave flies. Through the arena, through his own gate, into the white light.
 * On the screen a number turns over. 1000 WINS, 1 LOSS, 1 DRAW.

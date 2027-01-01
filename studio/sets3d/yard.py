@@ -115,12 +115,12 @@ tube([(TX + .15, TY, 2.75), (TX - .3, TY - .15, 3.12), (TX - 1.0, TY - .5, 3.35)
 for x in (-1.72, -1.28): tube([(TX + x, TY - .73, 3.42), (TX + x + .03, TY - .75, 2), (TX + x + .02, TY - .76, .62)], .017, rope, 6)
 box(TX - 1.48, TY - .76, .6, .62, .24, .045, floor)
 # ---- a real barbell lying in the grass (the owner, 1 Jan 2027: real weight, black): steel bar 2.2 m, per side two big black plates, one smaller, a collar
-BX, BY_, BH = 1.75, .35, .31
+BX, BY_, BH = 1.75, .35, .31; NOBAR = 'nobar' in sys.argv[5:]   # nobar: the grass alone, when the bar moves and the scene draws it itself
 iron, steel, paint_ = plain('iron', '#1d1d24', .36, .03, .1), plain('steel', '#c9ccd6', .2), plain('plate_text', '#d9d9de', .5)
 for m_, v_ in ((iron, .35), (steel, 1)): next(n for n in m_.node_tree.nodes if n.type == 'BSDF_PRINCIPLED').inputs['Metallic'].default_value = v_
-lathe([(0, -.6), (.0165, -.6), (.0165, .6), (0, .6)], steel, (BX, BY_, BH), 20, (0, math.pi / 2, 0))
+if not NOBAR: lathe([(0, -.6), (.0165, -.6), (.0165, .6), (0, .6)], steel, (BX, BY_, BH), 20, (0, math.pi / 2, 0))
 def disc(x, sd, R, t): a, b = .8 * R, .87 * R; lathe([(.028, 0), (.066, 0), (.074, .016), (a, .016), (b, 0), (R - .012, 0), (R, .012), (R, t - .012), (R - .012, t), (b, t), (a, t - .016), (.074, t - .016), (.066, t), (.028, t)], iron, (BX + sd * x, BY_, BH), 64, (0, sd * math.pi / 2, 0))
-for sd in (-1, 1):
+for sd in () if NOBAR else (-1, 1):
     lathe([(0, 0), (.046, 0), (.046, .03), (.026, .03), (.026, .5), (.022, .505), (0, .505)], steel, (BX + sd * .6, BY_, BH), 28, (0, sd * math.pi / 2, 0)); disc(.632, sd, .31, .08); disc(.714, sd, .31, .08); disc(.796, sd, .215, .06); lathe([(.027, 0), (.05, 0), (.05, .035), (.027, .035)], steel, (BX + sd * .857, BY_, BH), 28, (0, sd * math.pi / 2, 0))
     for txt, dz, sz, X in (('20', .108, .085, .843), ('KG', -.108, .06, .843)): c = bpy.data.curves.new('t', 'FONT'); c.body, c.size, c.extrude, c.align_x, c.align_y = txt, sz, .002, 'CENTER', 'CENTER'; c.materials.append(paint_); o = bpy.data.objects.new('t', c); bpy.context.scene.collection.objects.link(o); o.location = (BX + sd * X, BY_, BH + dz); o.rotation_euler = (math.pi / 2, 0, sd * math.pi / 2)
 # ---- fence, lane, neighbours, hills
