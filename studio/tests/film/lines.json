@@ -1,53 +1,990 @@
 {
-"201":["N","Three months earlier. This is you."],
-"202":["","You wake up in your bed."],
-"203":["","You get up and go out."],
-"204":["N","You want to be strong. So every morning, before school, you train."],
-"205":["","You grab the bar and pull. Your whole body shakes. The bar does not."],
-"206":["N","Well. You try."],
-"207":["MAX","Ha! Are you lifting it, or are you hugging it?"],
-"208":["","You are angry now. You pull again."],
-"209":["","The bar comes off the grass. One finger high."],
-"210":["N","You think it was your anger. It wasn't."],
-"211":["","Max has stopped laughing. He looks at the bar. He closes the red notebook."],
-"301":["N","Every day of your life starts the same way. You walk into the kitchen."],
-"302":["N","Your big brother Max looks up. And he laughs at you."],
-"303":["MAX","Ha! Look at that face!"],
-"304":["N","Then he writes something down. He has a red notebook, and he's had it for ten years."],
-"305":["N","Mom is different. Mom never laughs at you. Not once, in sixteen years."],
-"306":["N","When something is funny, she puts a hand over her mouth..."],
-"307":["N","...and leaves the room. You think she is the only one on your side."],
-"308":["","Birthday pictures on the wall. You and a cake. Never a guest."],
-"309":["","In the bin: an opened letter from a university. Nobody mentions it."],
-"310":["MAX","Good morning, everybody! Guess who called his teacher Mom again!"],
-"311":["","The whole bus laughs. Max counts heads and writes."],
-"312":["N","When you were nine, he put you in a chicken suit and left you in the middle of the market."],
-"313":["","A farmer looks at you and takes out his wallet."],
-"314":["N","You want to walk into a room, one time, and hear people clap."],
-"315":["N","At night you even practice your face, for the day you win."],
-"316":["N","Nobody has ever seen that face. Nobody ever should."],
-"401":["N","You are the weakest kid in school. On the stairs, you stop halfway..."],
-"402":["N","...and pretend to enjoy the view."],
-"403":["N","Once a year, a doctor listens to your heart. He frowns. He always frowns."],
-"404":["MAX","Careful, doctor. Last time, he cried because of the lollipop."],
-"405":["N","Then the doctor listens a second time. And everything is fine."],
-"406":["MAX","Ladies and gentlemen! My little brother will now lift the teacher's barbell!"],
-"407":["N","A hundred and fifty kilos. You pull. Nothing moves. You pull harder."],
-"408":["N","And your trousers rip. From the front to the back."],
-"409":["N","Three hundred and twelve people laugh at you."],
-"410":["N","And the bar goes up."],
-"411":["","It flies. Through the ceiling. Daylight falls on your face."],
-"412":["YOU","Did I do that?"],
-"413":["N","Then somebody claps. Then all of them. It's the best sound you have ever heard."],
-"414":["","Your lips turn blue. You drop like a coat."],
-"415":["MAX","Stop clapping! Stop it!"],
-"501":["N","So you test it."],
-"502":["N","Rule one. When somebody laughs at you, you get one kilo stronger."],
-"503":["YOU","Mom, clap for me."],
-"504":["MOM","Do I have to?"],
-"505":["N","Rule two. When somebody claps, you lose one."],
-"506":["N","Rule three. Every person counts once. So Max can laugh all morning. He is still one kilo."],
-"507":["N","Rule four. You have to hear it. Ninety million views, and you still can't open the pickles."],
-"508":["N","Rule five. At sunrise, it all goes back to zero."],
-"509":["N","You need six hundred people, and a banana."]
+"201": [
+"",
+""
+],
+"202": [
+"N",
+"Three months earlier. This is you."
+],
+"203": [
+"",
+""
+],
+"204": [
+"N",
+"You want to be strong. So every morning, before school, you train."
+],
+"205": [
+"",
+""
+],
+"206": [
+"N",
+"Well. You try."
+],
+"207": [
+"MAX",
+"Ha! Are you lifting it, or are you hugging it?"
+],
+"212": [
+"N",
+"And that is your big brother."
+],
+"208": [
+"",
+""
+],
+"209": [
+"",
+""
+],
+"210": [
+"N",
+"You think it was your anger. It wasn't."
+],
+"211": [
+"",
+""
+],
+"301": [
+"N",
+"Every day of your life starts the same way. You walk into the kitchen."
+],
+"302": [
+"N",
+"Your big brother Max looks up. And he laughs at you."
+],
+"303": [
+"MAX",
+"Ha! Look at that face!"
+],
+"304": [
+"N",
+"Then he checks your watch. He gave it to you ten years ago. You are never allowed to take it off. And he won't tell you why."
+],
+"305": [
+"N",
+"Mom is different. Mom never laughs at you. Not once, in sixteen years."
+],
+"306": [
+"N",
+"When something is funny, she puts a hand over her mouth"
+],
+"307": [
+"N",
+"and leaves the room. You think she is the only one on your side."
+],
+"308": [
+"",
+""
+],
+"309": [
+"",
+""
+],
+"317": [
+"N",
+"Max is nineteen. He could be anywhere. Instead he took a job on your school bus. You think he just didn't want to miss anything."
+],
+"310": [
+"MAX",
+"Good morning, everybody! Guess who called his teacher Mom again!"
+],
+"311": [
+"",
+""
+],
+"312": [
+"N",
+"Even on Sundays. When you were nine, he put you in a chicken suit and left you in the middle of the market."
+],
+"313": [
+"",
+""
+],
+"314": [
+"N",
+"You don't want money. You don't want muscles. You want to walk into a room, one time, and hear people clap."
+],
+"315": [
+"N",
+"At night you even practice your face, for the day you win."
+],
+"316": [
+"N",
+"Nobody has ever seen that face. Nobody ever should."
+],
+"401": [
+"N",
+"Because the truth is, you are the weakest kid in school. You can't open a bottle of water. On the stairs, you stop halfway,"
+],
+"402": [
+"N",
+"and pretend to enjoy the view."
+],
+"403": [
+"N",
+"Once a year, a doctor listens to your heart. He frowns. He always frowns. And every year, Max does the same thing."
+],
+"416": [
+"MAX",
+"Careful, doctor. Last time, he cried because of the lollipop."
+],
+"404": [
+"",
+""
+],
+"405": [
+"N",
+"Then the doctor listens a second time. And everything is fine. You just think, great. Now the doctor knows, too."
+],
+"406": [
+"FRIEND",
+"Ladies and gentlemen! My best friend will now lift the teacher's barbell!"
+],
+"407": [
+"N",
+"A hundred and fifty kilos. Three hundred and twelve people. You pull. Nothing moves. You pull harder."
+],
+"408": [
+"N",
+"And your trousers rip. From the front to the back."
+],
+"409": [
+"N",
+"Three hundred and twelve people laugh at you."
+],
+"417": [
+"N",
+"And the bar goes up."
+],
+"410": [
+"",
+""
+],
+"411": [
+"",
+""
+],
+"412": [
+"YOU",
+"Did I do that?"
+],
+"413": [
+"N",
+"Then somebody claps. Then all of them. It's the best sound you have ever heard. It lasts four seconds."
+],
+"414": [
+"",
+""
+],
+"418": [
+"N",
+"You wake up on the floor. Max is standing over you, white as paper, screaming at the whole school."
+],
+"415": [
+"MAX",
+"Stop clapping! Stop it!"
+],
+"419": [
+"N",
+"Wow, you think. He can't even give me this."
+],
+"501": [
+"N",
+"So you test it."
+],
+"502": [
+"N",
+"Rule one. When somebody laughs at you, you get one kilo stronger."
+],
+"510": [
+"",
+""
+],
+"503": [
+"N",
+"Rule two. When somebody claps, you lose one. Mom, clap for me."
+],
+"504": [
+"MOM",
+"Do I have to?"
+],
+"505": [
+"",
+""
+],
+"506": [
+"N",
+"Rule three. Every person counts once. Only the last thing they did. So Max can laugh all morning. He is still one kilo."
+],
+"507": [
+"N",
+"Rule four. You have to hear it. A video of you gets ninety million views, and you still can't open the pickles."
+],
+"508": [
+"N",
+"And rule five. At sunrise, it all goes back to zero."
+],
+"509": [
+"N",
+"Now do the math. The strongest men on Earth can lift about half a ton. You need six hundred people, and a banana."
+],
+"601": [
+"N",
+"It turns out getting laughed at is a skill."
+],
+"602": [
+"N",
+"And you have trained for it your whole life."
+],
+"603": [
+"",
+""
+],
+"604": [
+"",
+""
+],
+"605": [
+"N",
+"You win a cow."
+],
+"606": [
+"",
+""
+],
+"607": [
+"N",
+"Then a circus calls. They put your name on a tent. The Human Disaster."
+],
+"608": [
+"N",
+"Six thousand people a night. And an elephant. Five tons."
+],
+"609": [
+"",
+""
+],
+"610": [
+"",
+""
+],
+"611": [
+"",
+""
+],
+"612": [
+"N",
+"The trick is to leave in time. You fall. They laugh. You lift."
+],
+"613": [
+"N",
+"And then you run, before they clap."
+],
+"614": [
+"N",
+"Every night, you run away from the only sound you ever wanted."
+],
+"615": [
+"N",
+"And every night, one person in that tent does not clap. Guess who."
+],
+"701": [
+"N",
+"But there is a problem with being the funniest loser in the world. People start to like you."
+],
+"702": [
+"N",
+"You go to buy bread. They clap."
+],
+"703": [
+"N",
+"You can't carry the bread."
+],
+"704": [
+"N",
+"You get on the bus. They cheer. You can't get up the steps."
+],
+"705": [
+"N",
+"And on stage, the old jokes are dead. The first time you fell off a stage, six thousand people laughed."
+],
+"706": [
+"N",
+"The tenth time, four thousand. The twentieth time, somebody shouts,"
+],
+"716": [
+"CROWD",
+"We love you!"
+],
+"707": [
+"N",
+"Which is a terrible thing to hear"
+],
+"708": [
+"N",
+"from under an elephant."
+],
+"709": [
+"",
+""
+],
+"710": [
+"N",
+"So you have to be worse. Louder. Dumber. Every night."
+],
+"711": [
+"N",
+"And the only person who still laughs at you like on the first day, is Max."
+],
+"801": [
+"N",
+"Then a letter comes. From your own school."
+],
+"802": [
+"N",
+"One last show, in the hall where it all started. And this time, they want to see you jump."
+],
+"803": [
+"",
+""
+],
+"804": [
+"MAX",
+"You're not going."
+],
+"805": [
+"YOU",
+"Say that again?"
+],
+"806": [
+"MAX",
+"A tent has a back door. That hall has one door, and it's behind them. What if they like you?"
+],
+"807": [
+"N",
+"And there it is."
+],
+"808": [
+"YOU",
+"That's what scares you? That somebody might like me?"
+],
+"809": [
+"",
+""
+],
+"810": [
+"YOU",
+"Every day, Max. Every single day you laughed at me. Did you ever say well done? Even once?"
+],
+"811": [
+"MAX",
+"No."
+],
+"812": [
+"N",
+"He could explain it. You can see him almost do it. Then he puts his phone in his bag, and he walks to the door."
+],
+"813": [
+"MAX",
+"Don't skip breakfast."
+],
+"814": [
+"N",
+"That's it. Ten years, and that's all he says."
+],
+"815": [
+"N",
+"Mom almost says something, too. In this family, everybody almost says something."
+],
+"816": [
+"",
+""
+],
+"901": [
+"N",
+"The first morning without Max is perfect. Nobody laughs at you."
+],
+"902": [
+"N",
+"You walk to school like a king."
+],
+"908": [
+"N",
+"Then you stop on the stairs. You know. For the view."
+],
+"903": [
+"N",
+"But strange things start to happen. On Monday, a bucket of paint falls on you, in front of ten builders."
+],
+"904": [
+"",
+""
+],
+"905": [
+"N",
+"On Tuesday, somebody has tied your bike to a goat."
+],
+"906": [
+"N",
+"On Wednesday, you are glued to the bus stop."
+],
+"907": [
+"N",
+"Every morning, before nine o'clock, about ten strangers get a really good laugh. You call it bad luck."
+],
+"1001": [
+"N",
+"And then it's the day of the show. You walk out."
+],
+"1002": [
+"N",
+"You step on your own shoelace."
+],
+"1003": [
+"",
+""
+],
+"1004": [
+"N",
+"Your whole school is laughing at you. And you have never felt so light."
+],
+"1005": [
+"N",
+"So you jump."
+],
+"1006": [
+"",
+""
+],
+"1007": [
+"N",
+"The problem with jumping is the second half."
+],
+"1008": [
+"",
+""
+],
+"1009": [
+"N",
+"Somebody has closed this hole before."
+],
+"1101": [
+"N",
+"Nobody laughs. They have seen this a thousand times. It is usually over now."
+],
+"1102": [
+"N",
+"One."
+],
+"1103": [
+"",
+""
+],
+"1104": [
+"",
+""
+],
+"1105": [
+"N",
+"They are laughing at the weakest man who ever stood in here. And nobody tells them what that does."
+],
+"1201": [
+"N",
+"So you stand up. He knocks you down. And they laugh."
+],
+"1202": [
+"",
+""
+],
+"1203": [
+"N",
+"You stand up. He knocks you down. And they laugh."
+],
+"1204": [
+"",
+""
+],
+"1205": [
+"N",
+"Forty thousand people think they are watching the same joke three times."
+],
+"1206": [
+"",
+""
+],
+"1207": [
+"N",
+"Only one man in here can count."
+],
+"1301": [
+"N",
+"But strong is not enough. His strike is too fast to see."
+],
+"1302": [
+"",
+""
+],
+"1303": [
+"N",
+"Or is it?"
+],
+"1304": [
+"N",
+"Before every strike, his left shoulder drops."
+],
+"1305": [
+"N",
+"Like a door that opens, before somebody comes through."
+],
+"1306": [
+"",
+""
+],
+"1307": [
+"N",
+"He just doesn't know it."
+],
+"1308": [
+"",
+""
+],
+"1309": [
+"",
+""
+],
+"1310": [
+"",
+""
+],
+"1311": [
+"",
+""
+],
+"1312": [
+"",
+""
+],
+"1313": [
+"",
+""
+],
+"1314": [
+"",
+""
+],
+"1315": [
+"",
+""
+],
+"1316": [
+"",
+""
+],
+"1317": [
+"",
+""
+],
+"1401": [
+"",
+""
+],
+"1402": [
+"N",
+"And then you hit him. With everything you have. And nothing happens."
+],
+"1403": [
+"N",
+"Because you're too good now. Half of them have laughed. The other half just stare. And every person only counts once."
+],
+"1404": [
+"",
+""
+],
+"1405": [
+"N",
+"You need the ones who haven't laughed yet. And nobody laughs at a man who fights well."
+],
+"1406": [
+"N",
+"So here is your choice. For the first time in your life, you look like a hero. And you have to ruin it."
+],
+"1407": [
+"",
+""
+],
+"1501": [
+"",
+""
+],
+"1502": [
+"",
+""
+],
+"1503": [
+"N",
+"The other half wakes up. But it's not enough."
+],
+"1504": [
+"N",
+"Not for him."
+],
+"1505": [
+"N",
+"There is one thing left. You have practiced it every night. For the day you win."
+],
+"1506": [
+"",
+""
+],
+"1507": [
+"CHILD",
+"Mommy? What is wrong with him?"
+],
+"1508": [
+"",
+""
+],
+"1509": [
+"GRAVE",
+"Ha."
+],
+"1510": [
+"",
+""
+],
+"1511": [
+"N",
+"The only man in here, who never laughs."
+],
+"1512": [
+"GRAVE",
+"Ha! Ha ha ha!"
+],
+"1513": [
+"N",
+"That is only one kilo more. But a man who really laughs, closes his eyes."
+],
+"1601": [
+"",
+""
+],
+"1602": [
+"",
+""
+],
+"1603": [
+"",
+""
+],
+"1604": [
+"",
+""
+],
+"1605": [
+"HOST",
+"I... I don't have a word for this."
+],
+"1606": [
+"N",
+"You won. You. The kid who can't open a bottle of water."
+],
+"1607": [
+"",
+""
+],
+"1701": [
+"YOU",
+"No, no, no! Don't clap!"
+],
+"1702": [
+"",
+""
+],
+"1703": [
+"N",
+"It's everything you ever dreamed of."
+],
+"1704": [
+"N",
+"And you can't feel your hands."
+],
+"1705": [
+"",
+""
+],
+"1706": [
+"N",
+"They think you are bowing. So they clap harder."
+],
+"1707": [
+"",
+""
+],
+"1708": [
+"HOST",
+"The champion is down! Who wants him?"
+],
+"1709": [
+"N",
+"All five of them want to be the one who beats the man who beat Grave. And you can't even lift your head."
+],
+"1710": [
+"",
+""
+],
+"1711": [
+"",
+""
+],
+"1801": [
+"N",
+"You know that hand."
+],
+"1802": [
+"",
+""
+],
+"1803": [
+"HOST",
+"It's you."
+],
+"1804": [
+"",
+""
+],
+"1805": [
+"N",
+"Nobody explains it to you. Mom doesn't either."
+],
+"1806": [
+"MOM",
+"We are going home. Hold my hand."
+],
+"1807": [
+"N",
+"And you hold on. The way you did the first time."
+],
+"1808": [
+"",
+""
+],
+"1809": [
+"N",
+"You were three months old. She was playing with you in your bed. You pulled a face,"
+],
+"1810": [
+"N",
+"and she laughed."
+],
+"1811": [
+"N",
+"And you held her hand so tight that her wedding ring bent."
+],
+"1812": [
+"",
+""
+],
+"1813": [
+"N",
+"A baby who can bend gold isn't funny. What happens when he hugs somebody?"
+],
+"1814": [
+"N",
+"So she found the one thing that made you soft again. She clapped."
+],
+"1815": [
+"N",
+"She clapped when you ate. She clapped you to sleep. No clowns. No guests. No funny uncle. For six years, she kept every laugh away from you. And she told nobody. Not even Max."
+],
+"1816": [
+"N",
+"She thought she was keeping you safe."
+],
+"1817": [
+"",
+""
+],
+"1818": [
+"",
+""
+],
+"1920": [
+"",
+""
+],
+"1921": [
+"",
+""
+],
+"1901": [
+"MOM",
+"You jumped at school, and you fell. That's all."
+],
+"1902": [
+"N",
+"You want to believe her. It would be easier."
+],
+"1903": [
+"",
+""
+],
+"1904": [
+"YOU",
+"Mom? I did the face."
+],
+"1905": [
+"MOM",
+"Which face?"
+],
+"1906": [
+"",
+""
+],
+"1907": [
+"",
+""
+],
+"1908": [
+"",
+""
+],
+"1909": [
+"N",
+"Sixteen years. You have never heard that laugh. It sounds exactly like Max."
+],
+"1910": [
+"N",
+"One."
+],
+"1911": [
+"",
+""
+],
+"1912": [
+"N",
+"You don't ask. In this family, everybody almost says something."
+],
+"2001": [
+"N",
+"His phone is still on. And on the screen, there is your heartbeat. So you look."
+],
+"2002": [
+"N",
+"Day one. Children's hospital. You are six. The doctor told Mom your heart won't get you to ten."
+],
+"2003": [
+"N",
+"You remember that day. Your stupid brother put a bedpan on your head, and the whole room laughed at you."
+],
+"2004": [
+"N",
+"What you didn't see was the screen behind you."
+],
+"2005": [
+"",
+""
+],
+"2006": [
+"N",
+"Because a heart is a muscle, too."
+],
+"2007": [
+"N",
+"Eleven beds. Eleven laughs. It beats right. So he gave you a watch."
+],
+"2008": [
+"N",
+"Day four. Mom came with soup. You ate it, and she clapped. And the line broke."
+],
+"2009": [
+"N",
+"He told her that clapping gives him a headache. He never told her why."
+],
+"2010": [
+"N",
+"Two people loved you. One made you strong. One made you weak. And they never told each other."
+],
+"2011": [
+"N",
+"Day thirty. The bus, nine. The classroom, twenty-eight. Safe."
+],
+"2012": [
+"N",
+"Sunday. No school today. Chicken suit. Two hundred. Safe."
+],
+"2013": [
+"N",
+"The doctor. Four laughs. He listened twice. Safe."
+],
+"2014": [
+"N",
+"Ten builders, one bucket. Safe."
+],
+"2015": [
+"N",
+"One goat. Safe."
+],
+"2016": [
+"N",
+"And a letter from a university, nine hundred kilometers away. Under it, he wrote three words. Who does breakfast?"
+],
+"2017": [
+"N",
+"Ten years. Three thousand six hundred mornings. He was never laughing at your mistakes."
+],
+"2031": [
+"N",
+"He was making sure that you were still here."
+],
+"2018": [
+"",
+""
+],
+"2019": [
+"YOU",
+"Why didn't you tell me?"
+],
+"2020": [
+"MAX",
+"Because you would have counted. Every morning. How many. Is it enough."
+],
+"2021": [
+"MAX",
+"I counted, so you didn't have to."
+],
+"2022": [
+"N",
+"You have no idea what to say to that. So you take the cereal bowl from his chair. With the milk. And you put it on your head."
+],
+"2023": [
+"",
+""
+],
+"2024": [
+"MAX",
+"Ha!"
+],
+"2025": [
+"N",
+"Two."
+],
+"2026": [
+"",
+""
+],
+"2027": [
+"",
+""
+],
+"2028": [
+"",
+""
+],
+"2029": [
+"",
+""
+]
 }
