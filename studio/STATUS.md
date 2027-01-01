@@ -11,11 +11,11 @@ Updated 1 Jan 2027.
 | New characters (D-034 to D-036): Tobi v10 in a black hoodie, Max, Mom, Dad with a mustache; real black barbell in the yard | made and sent, see `tests/cast2/`, `tests/maxpick/`, `tests/yard/` |
 | ElevenLabs | key saved in the environment `ahmad-bima`, speech works |
 
-**Waiting for the owner:** the narrator (they will say which voice), yes or no on the finished looks (P-025, `01_CHARACTERS/LAUGHED_AT/family_v02.jpg`) and on the weight bar (P-026). Dad stays out of the script (D-039).
+**How we work now (D-042):** no renders. Scene by scene through the script: shot plan with the owner's pictures and `00_BIBLE/movement-guide.md`, the owner says yes, then the next step. Scene 1 is planned: `06_STORYBOARDS/laughed-at/scene-01.md`.
 
-**The weight bar** (`engine/counter.js`) is on screen whenever his strength matters; put every laugh and clap of a scene into its list, on the word.
+**Waiting for the owner:** yes or no on the plan for scene 1 (P-027), how the power is shown (P-026; the weight plates are refused, D-040), the narrator, the finished looks (P-025). Dad stays out of the script (D-039).
 
-**Next:** kitchen (2A, also 4A at night and 16A at sunrise) and school hall (3C) in Blender, then the other places, Kroll, the baby; then the storyboard.
+**Left half done on purpose:** `tests/yard/` has the new black barbell only in the low camera; the wide and high plates still show the old paint tins (`sets3d/yard.py` is ready). `tests/barbell/` and `tests/yard/` still draw the refused weight bar.
 
 **What the pictures say:**
 - Kitchen: warm yellow wall, green cupboards, white tiles, window over the sink with hills, big fridge with a week plan, wooden table in front, red-brown floor tiles. Table talk: two people in profile, red checked cloth, low camera.

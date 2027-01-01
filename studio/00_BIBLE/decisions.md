@@ -42,6 +42,9 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-037 | Max at 19 has no hair and wears a shirt (v05: teal button shirt, short sleeves). Version 4 with short hair is out | "leave max without hair give him a shirt" | 1 Jan 2027 |
 | D-038 | The viewer must see the power grow: something at the side of the picture shows what a laugh adds | "if someone laughs there will be something at the side showing it added do you understand" | 1 Jan 2027 |
 | D-039 | Dad is not added to the breakfast scene | "no need to add dad in breakfast" | 1 Jan 2027 |
+| D-040 | The weight bar (plates on a pole at the side) is REFUSED, another way to show the power is needed | "i really dont think it should be like this bro it should be something else the counter" | 1 Jan 2027 |
+| D-041 | The owner's movement guide is the rule for all movement: `00_BIBLE/movement-guide.md` | "Read animation-movement-guide.md fully" and "using the guide, check it with the checklist" | 1 Jan 2027 |
+| D-042 | No scene is rendered yet. We go step by step through the script with the owner's pictures | "dont render any scene yet we will start step by step folowing the scripts with the reference image i sent to you" | 1 Jan 2027 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -70,7 +73,8 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-022 | New way of moving: hold a pose, snap on the word, still camera. Tested on the barbell scene of Laughed At, 41 s, with Max and a hall of 312 | `00_BIBLE/study-movement.md`, `engine/acting.js`, `tests/barbell/` |
 | P-010 | Supporting people: his mother, the keeper, the lamp people v02 | `01_CHARACTERS/supporting-people_v01.jpg` |
 | P-025 | The finished looks after D-034 and D-035: Tobi v10 (black hoodie, dark jeans, red trainers), Max 19 without hair in a shirt (v05), Mom v02, Dad v01 (mustache, mustard jumper), you at six in striped pyjamas, Max at nine | `01_CHARACTERS/LAUGHED_AT/`, `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v10.jpg`, `tests/cast2/`, `tests/maxpick/` |
-| P-026 | The weight bar (answer to D-038): a pole at the right edge. Every laugh comes out of the mouth as HA!, turns into a black plate, flies to the pole and lands with a clank: +1 KG. A clap knocks a plate off. Ten plates become one bigger plate, so 312 and 26,000 still fit. Number under the pole, yellow while it grows, red while it falls | `engine/counter.js`, `tests/barbell/`, `tests/yard/` |
+| P-026 | How the power is shown, new idea after D-040: a page of Max's red notebook at the side. A laugh = a pencil stroke and the number, a clap = a stroke crossed out, a crowd = pages flying. Nobody says whose page it is; in scene 13 the viewer understands that Max counted all along. Second idea: a drawn arm that grows with each laugh and shrinks with each clap | words only, nothing built |
+| P-027 | Shot plan for scene 1 of Laughed At | `06_STORYBOARDS/laughed-at/scene-01.md` |
 
 ## Studio's own working choices (small, can be changed freely)
 | ID | Choice | Why |
