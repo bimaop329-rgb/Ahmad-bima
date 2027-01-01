@@ -52,6 +52,11 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-047 | The first ten seconds may be rendered as a test; other scenes still wait (D-042) | "lets create first 10 sec of the script and see as a test" | 1 Jan 2027 |
 | D-048 | The arena is the first one, the dark violet hall with the ring of light | "i prefer the first arena you made", "the arena can be dark" | 1 Jan 2027 |
 | D-049 | The opening is only a sneak peek, the fight comes later. The fighter looks scary and wears no shirt. He is not beaten: he lets you be, or Mom comes and saves you. The movement of fights follows the owner's recording of 1 Jan 2027. The owner would like Goku; the studio made an own fighter with that weight (`CHAR_RIVAL_v01`), because Goku belongs to others | "i thought the figth scene will come later just a sneak peak at first", "fighter should look scary and should not make s shirt", "he wont defeat goku goku will just let him be or the body will come ad save him" | 1 Jan 2027 |
+| D-050 | Scenes are made and rendered again: one scene at a time as a real film scene, liked by the owner, then the next, at the end all are joined. Replaces D-042 and D-047 | "I just want the opening scene to be very good. Then we move on to the next, that's how we'll do it, and we all will compile the everything" | 1 Jan 2027 |
+| D-051 | No cartoon portal: he falls into a black space | "the portal looks too cartoony. It just be like a black space, something that he just entered" | 1 Jan 2027 |
+| D-052 | The crowd lives: it must never stand still | "the crowd, they are just standing still. Create the crowd, craft it well" | 1 Jan 2027 |
+| D-053 | Choosing a fighter: a list of fighters with a picture of each face and a name, he says "I choose" and a name, the wrong one, and then the fighter has a grand entrance | "there should be like a list of fighters, then like their little like picture, of their face there. Then he now chooses the wrong one. Then maybe the fighter should have a name. Then I say I choose so one, and then the fighter has a grand entrance, something that will excite the viewers" | 1 Jan 2027 |
+| D-054 | Every fighter has a style and a character of his own, not only the strongest one; no normal people in T-shirts | "these other characters, they look just normal [...] them too, they should have like a style, like a character" | 1 Jan 2027 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -84,6 +89,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-027 | Shot plan for scene 1 of Laughed At | `06_STORYBOARDS/laughed-at/scene-01.md` |
 | P-028 | Calmer movement after TOI: one pose, one change | `00_BIBLE/study-toi.md`, movement tests `tests/moves/` and `tests/moves2/` |
 | P-029 | The opening in our words and as a test film; the host, the fighter and the school hall | `05_SCRIPTS/laughed-at/opening-v2.txt`, `tests/laughed-01/`; how the fight ends (Mom steps in, he bows to her) |
+| P-030 | The opening as a film scene of 47 s: text, the names and looks of the six fighters (Boulder, Viper, Mammoth, Spark, Hammer, Grave), the board, the entrance, the sound. Replaces the 14 s of P-029 | `05_SCRIPTS/laughed-at/opening-v3.txt`, `tests/opening/` |
 
 ## Studio's own working choices (small, can be changed freely)
 | ID | Choice | Why |

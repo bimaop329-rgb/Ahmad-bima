@@ -1,0 +1,26 @@
+# Opening, version 3: a real film scene of 47 seconds (D-050 to D-054), our words (PROPOSED). Replaces the 14 seconds of opening-v2.txt; the plan for the real fight stands there and still holds.
+# N narrator, Y you, H the man with the microphone. All times: tests/opening/cues.json
+* School hall, morning. You alone in the middle, everybody laughs and points.
+N: Your whole school is laughing at you.
+N: But every laugh makes you stronger. So strong... the floor breaks open.
+* Boards crack, jump and fall. You fall with them. The laughing stops at once.
+* Black. No portal, no colours, no sound. You are tiny. Far below a ring of light.
+N: And then... there is nothing.
+* You land on stone in one weak light. Two switches: the lamps go on. Thousands of people jump up and roar.
+H: Ladies and gentlemen... we have a challenger!
+H: Choose... your fighter!
+* The screen over the gate: six fighters, faces and names. Each card jumps forward on its name.
+H: Boulder! Viper! Mammoth! Spark! Hammer!
+* Boulder is stone with fire in the cracks, Viper has the hood of a cobra, Mammoth fur and two tusks, Spark hair of lightning, Hammer an iron helmet and a hammer as big as his head.
+N: Five of them want to break you. The last one... is asleep.
+* Grave, eyes closed. You smile: that one.
+Y: I choose... Grave.
+* The whole hall goes silent. On the screen he opens his eyes: 1000 wins, 0 losses.
+N: Wrong one.
+H: (whispers) Nobody... ever chooses Grave.
+* The lamps go out, row by row. In the dark the crowd begins to stamp, then to shout his name.
+* The gate goes up. A black figure in the light, two eyes begin to burn. He walks on the beat. The fires catch, the hall explodes.
+* He stands in front of you, twice as big. All at once silence.
+N: The only man in here... who never laughs.
+N: And you... need people to laugh.
+* His fist stops a hand's breadth from your face. Stones hang in the air. Black.
