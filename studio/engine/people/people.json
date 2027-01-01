@@ -1389,5 +1389,367 @@
     "plaster": 1
    }
   }
+ },
+ "CHAR_TOBI_v10": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.46,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#1f1250",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "hands": 1.36,
+   "toon": {
+    "top": "#33303f",
+    "trousers": "#2d4578",
+    "shoe": "#e8403a",
+    "fine": 1,
+    "v2": 1,
+    "jeans": 1,
+    "sneaker": 1,
+    "hood": 1,
+    "string": "#ffffff"
+   },
+   "style": "strands"
+  }
+ },
+ "CHAR_MAX_v04": {
+  "muscle": 0.42,
+  "weight": 0.52,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.72,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#1f1250",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "short",
+   "hands": 1.36,
+   "toon": {
+    "top": "#167f86",
+    "trousers": "#35344a",
+    "shoe": "#f4efe6",
+    "fine": 1,
+    "jacket": [
+     0.052,
+     0.066,
+     1
+    ],
+    "under": "#fff1d6",
+    "book": "#e0283c",
+    "v2": 1,
+    "jeans": 1,
+    "sneaker": 1,
+    "tee": 1,
+    "muscle": 1.15,
+    "head": 1.23,
+    "sole": "#ff8a3c",
+    "wide": 1.04
+   },
+   "marks": {
+    "brow": 1.15
+   },
+   "size": 1.09
+  }
+ },
+ "CHAR_MAX_v05": {
+  "muscle": 0.42,
+  "weight": 0.52,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.72,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#1f1250",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "bald",
+   "hands": 1.36,
+   "toon": {
+    "top": "#167f86",
+    "trousers": "#35344a",
+    "shoe": "#f4efe6",
+    "fine": 1,
+    "jacket": [
+     0.052,
+     0.066,
+     1
+    ],
+    "under": "#fff1d6",
+    "book": "#e0283c",
+    "v2": 1,
+    "jeans": 1,
+    "sneaker": 1,
+    "tee": 1,
+    "muscle": 1.15,
+    "head": 1.23,
+    "sole": "#ff8a3c",
+    "wide": 1.04
+   },
+   "marks": {
+    "brow": 1.15
+   },
+   "size": 1.09
+  }
+ },
+ "CHAR_MOM_v02": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.45,
+  "ideal": 0.8,
+  "gender": 0.0,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#7a3a2c",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "bun",
+   "hands": 1.36,
+   "toon": {
+    "top": "#d9674e",
+    "trousers": "#54407e",
+    "shoe": "#fff3e0",
+    "jacket": [
+     0.06,
+     0.058,
+     2
+    ],
+    "under": "#ffe9b8",
+    "fine": 1,
+    "v2": 1,
+    "sneaker": 0
+   },
+   "marks": {
+    "lash": 1
+   },
+   "size": 1.0
+  }
+ },
+ "CHAR_DAD_v01": {
+  "muscle": 0.42,
+  "weight": 0.52,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.72,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#2a1a5c",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "dad",
+   "hands": 1.36,
+   "toon": {
+    "top": "#d79a35",
+    "trousers": "#6a5a4c",
+    "shoe": "#5b3a2e",
+    "fine": 1,
+    "under": "#dcebff",
+    "v2": 1,
+    "knit": 1,
+    "belly": 0.9,
+    "wide": 1.08,
+    "arm": 1.12,
+    "head": 1.27
+   },
+   "marks": {
+    "moustache": 1,
+    "grey": 1,
+    "lines": 1,
+    "brow": 1.5
+   },
+   "size": 1.07
+  }
+ },
+ "CHAR_TOBI_6_v02": {
+  "muscle": 0.42,
+  "weight": 0.3,
+  "height": 0.46,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.42,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#1f1250",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "hands": 1.36,
+   "toon": {
+    "top": "#a9d6f5",
+    "trousers": "#a9d6f5",
+    "shoe": "#ffffff",
+    "band": "#ffffff",
+    "fine": 1,
+    "dots": "#ffffff",
+    "head": 1.62,
+    "v2": 1,
+    "stripes": 1
+   },
+   "style": "babycurls",
+   "size": 0.66
+  }
+ },
+ "CHAR_MAX_9_v02": {
+  "muscle": 0.42,
+  "weight": 0.52,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.72,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#1f1250",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "short",
+   "hands": 1.36,
+   "toon": {
+    "top": "#ff8a3c",
+    "trousers": "#3a62b0",
+    "shoe": "#2f8f95",
+    "fine": 1,
+    "tee": 1,
+    "stripe": [
+     1.02,
+     1.12
+    ],
+    "stripeC": "#fff1d6",
+    "head": 1.54,
+    "v2": 1,
+    "jeans": 1,
+    "sneaker": 1
+   },
+   "size": 0.78,
+   "marks": {
+    "plaster": 1
+   }
+  }
  }
 }

@@ -1,6 +1,8 @@
 # The protagonist: design system
 
-**Newest design: `CHAR_TOBI_v09` (APPROVED, D-031).** Same boy as v08 with drawn clothes (folds, stitches, pockets, worn knees, an orange patch on the right knee), brows that taper, violet light in the eyes and a hint of colour on the cheeks. Sheets: `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v09_sides.jpg`, `_faces`, `_poses`, `_close`.
+**Newest design: `CHAR_TOBI_v10` (clothes asked for by the owner, D-034; the finished look waits for a yes, P-025).** Head, hair and face of v09 with a black hoodie (white strings, front pocket, hood at the back), dark blue jeans with side seams and red trainers. No star, no wristband, no torn trousers, no bare feet. Sheet: `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v10.jpg`.
+
+**Before that: `CHAR_TOBI_v09` (APPROVED, D-031).** Same boy as v08 with drawn clothes (folds, stitches, pockets, worn knees, an orange patch on the right knee), brows that taper, violet light in the eyes and a hint of colour on the cheeks. Sheets: `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v09_sides.jpg`, `_faces`, `_poses`, `_close`.
 Status: **PROPOSED** (P-001, P-003, P-009), except that he is a boy who grows, fails and becomes great (D-002), drawn in the style of the references in the look of D-011.
 
 ## Identity

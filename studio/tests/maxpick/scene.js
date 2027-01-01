@@ -1,0 +1,11 @@
+// MAX AT 19, two choices for the owner (1 Jan 2027: "too much hair ... put them side by side with hair and without"). t = 0
+import { T, S, shot, loadPerson, LOOK, MOODS, out, W, H } from '/engine/stage3.js'; import { actor } from '/engine/acting.js';
+LOOK.clean = 1; const [A, B] = await Promise.all(['CHAR_MAX_v04', 'CHAR_MAX_v05'].map(n => loadPerson(n))), g = new T.Group(); g.visible = false; S.add(g);
+MOODS.sheet = { sun: [.78, .55, .62], tint: '#ffffff', shade: '#6a5a9a', rim: '#fff', rimAmt: 0, lamps: [], who: {}, who3: '#fffaf0', bounce: '#4a4038', sunEdge: '#3a3020' }; const set = { g, mood: 'sheet', sky() { } };
+const still = o => actor({ LF: [.13, 0, .02], RF: [-.13, 0, .02], gk: 0, face: { lid: .25, brow: -.1, smile: .5 }, ...o })(.9), card = document.createElement('canvas'); card.width = W; card.height = H; const cx = card.getContext('2d'); cx.imageSmoothingQuality = 'high';
+const cell = (x, y, w, h, people, cam) => { shot(.9, { set, cam, people, focus: [0, 1, 0], shadowSize: 3 }); const s = Math.min(W, H * w / h), sh = s * h / w; cx.drawImage(out.canvas, (W - s) / 2, 0, s, sh, x, y, w, h); out.clearRect(0, 0, W, H); };
+const HAPPY = { happy: 1, open: .8, smile: 1, brow: .5, lid: 0 }, AFRAID = { wide: .5, brow: .9, sad: .8, open: .5, lid: 0 };
+window.renderAt = () => { const q = cx.createLinearGradient(0, 0, 0, H); q.addColorStop(0, '#fbf3e4'); q.addColorStop(1, '#efdfc6'); cx.fillStyle = q; cx.fillRect(0, 0, W, H); cx.fillStyle = '#d9c7a8'; cx.fillRect(W / 2 - 1, 60, 2, H - 120);
+  [[A, '1 · short hair'], [B, '2 · no hair']].forEach(([P, n], i) => { const X = i * 960; cell(X + 30, 110, 480, 920, [[P, still({ ry: -.25, L: [.34, .98, .1], R: [-.34, .98, .1], le: [1, -.2, -.5], re: [-1, -.2, -.5] })]], { at: [0, 1.1, 7.2], look: [0, 1.09, 0], fov: 20 });
+    [{}, { face: HAPPY }, { face: AFRAID }].forEach((f, k) => cell(X + 550, 110 + k * 310, 370, 290, [[P, still({ ry: [.45, -.3, -Math.PI / 2][k], ...f })]], { at: [0, 1.88, 5], look: [0, 1.88, 0], fov: 10 })); cx.textAlign = 'center'; cx.fillStyle = '#2a1f6b'; cx.font = '700 44px Poppins'; cx.fillText(n, X + 480, 76); });
+  out.setTransform(1, 0, 0, 1, 0, 0); out.globalAlpha = 1; out.drawImage(card, 0, 0); };

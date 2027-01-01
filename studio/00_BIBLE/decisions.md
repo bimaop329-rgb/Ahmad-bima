@@ -36,6 +36,9 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-031 | Hero CHAR_TOBI_v09 is APPROVED | the same answer | 31 Dec 2026 |
 | D-032 | The owner reads the script and sends reference pictures for each scene; scenes are built from them | "i will look at your script ans send you reference images for each scene i think that will be better" | 31 Dec 2026 |
 | D-033 | In Laughed At, Mom knew: she laughed at the baby, he gripped her hand too tight, she told nobody, kept laughter away from him and always clapped so he would not be strong | "the mother laughed at the child, and the child like tightened his grip while holding the mother's hand, so the mother knew, but she did not tell the siblings" and "she would always clap so that he won't be strong as a baby" | 31 Dec 2026 |
+| D-034 | New clothes for the hero: no stars, a black hoodie, good trousers. Max looks older with a bit of muscle, Dad has a mustache | "the main character should not have stars on his cloth give him a black hoodie and a good trouser like the one in the reference picture, the older brother should look older and have a bit of muscle not too much and the dad can have a mustache" | 1 Jan 2027 |
+| D-035 | Max at 19 must not look old and must not have much hair (my first version had a beard and a high quiff); the owner leans to no hair and wants to see both side by side | "max at 19 lowkey looks old and he has too much hair dont give max hair i think put them side by side with hair and without" | 1 Jan 2027 |
+| D-036 | The weight is a real barbell with black plates, no paint tins | "the weight in the video should look like real weight a barbell and the weight should be black like normal ones" | 1 Jan 2027 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -63,7 +66,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-021 | First full long-form script: Laughed At, about 11 minutes, stick men only | `04_STORY_IDEAS/IDEA_012_laughed-at.md`, `05_SCRIPTS/laughed-at/` |
 | P-022 | New way of moving: hold a pose, snap on the word, still camera. Tested on the barbell scene of Laughed At, 41 s, with Max and a hall of 312 | `00_BIBLE/study-movement.md`, `engine/acting.js`, `tests/barbell/` |
 | P-010 | Supporting people: his mother, the keeper, the lamp people v02 | `01_CHARACTERS/supporting-people_v01.jpg` |
-| P-025 | The family of Laughed At: Max 19 (v03: open teal jacket, cream shirt, orange shoes, tired lines, the red notebook in his pocket), Mom, you at six in star pyjamas, Max at nine with a plaster | `01_CHARACTERS/LAUGHED_AT/`, `tests/family/` |
+| P-025 | The finished looks after D-034 and D-035: Tobi v10 (black hoodie, dark jeans, red trainers), Max 19 without hair (v05) or with short hair (v04), Mom v02, Dad v01 (mustache, mustard jumper), you at six in striped pyjamas, Max at nine | `01_CHARACTERS/LAUGHED_AT/`, `01_CHARACTERS/CHAR_TOBI/CHAR_TOBI_v10.jpg`, `tests/cast2/`, `tests/maxpick/` |
 
 ## Studio's own working choices (small, can be changed freely)
 | ID | Choice | Why |
