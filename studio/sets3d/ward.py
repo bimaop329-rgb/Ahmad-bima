@@ -1,0 +1,29 @@
+# ENV_WARD_v01: the children's hospital, a memory: warm, soft light. A long wall with beds, a screen beside the middle bed (black, the heart line is drawn in the film), drawings, balloons.
+#   python ward.py <out folder> <scale 0..1> <samples> <wide | bed>     INFO: the screen in plate.json is at (.86, 1.62, 1.50), .50 x .36
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from rooms import *
+OUT, SC, SPP, CAM = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; s = reset()
+CAMS = dict(wide=((-.3, -4.6, 1.75), (.1, 1.4, .95), 44), bed=((-.55, -2.3, 1.35), (.20, 1.5, 1.05), 40)); X, Y1, Y0, H = 5.4, 2.2, -5.2, 3.0
+wall = plain('wall', '#f7e3bd', .85, .03, .05); low = plain('low', '#9fcfc4', .6, .03, .05); white = plain('white', '#fbf8ee', .45, .03, .03); ink = plain('ink', '#3a3152', .6); red = plain('red', '#d9452f', .45); steel = plain('steel', '#d3d7df', .25); yl = plain('yl', '#f2b93a', .5); blue = plain('blue', '#6fa3d8', .7); sheet = plain('sheet', '#fdf9ee', .9, .02, .03); scr = plain('scr', '#1d2438', .25); oak = wood('oak', '#a9703c', '#c98d52', '#e0ae74', 0, .08)
+for i in range(30):
+    for j in range(20): box(-5.5 + i * .38, -5.1 + j * .38, -.01, .37, .37, .02, plain('fa', '#ecdcc0', .4, .03, .03) if (i + j) % 2 else plain('fb', '#d9c7ac', .4, .03, .03), .003)
+W = [(-3.6, 1.5), (-1.45, 1.1), (2.35, 1.5), (4.5, 1.3)]; A = [-X] + sum([[x - w / 2, x + w / 2] for x, w in W], []) + [X]
+for i in range(0, len(A), 2): box((A[i] + A[i + 1]) / 2, Y1 + .06, H / 2, A[i + 1] - A[i], .12, H, wall, 0)
+for x, w in W:
+    box(x, Y1 + .06, .6, w, .12, 1.2, wall, 0); box(x, Y1 + .06, 2.75, w, .12, .5, wall, 0); [box(x + q * w / 2, Y1 - .01, 1.85, .07, .14, 1.38, white, .01) for q in (-1, 0, 1)]; [box(x, Y1 - .01, z, w + .1, .14, .07, white, .01) for z in (1.2, 1.95, 2.5)]
+    for q in (-1, 1): n = 16; P = [(x + q * (w / 2 + .02) + q * .30 * i / n - q * .1, Y1 - .12 + .03 * math.sin(i * 1.9), z) for z in (.95, 2.66) for i in range(n + 1)]; mesh(P, [(i, i + 1, n + 2 + i, n + 1 + i) for i in range(n)], yl, True)
+box(0, Y1 - .006, .45, 2 * X, .02, .9, low, 0); box(0, Y1 - .02, .91, 2 * X, .04, .04, white, .004); [box(q * (X + .05), -1.5, H / 2, .1, 7.6, H, wall, 0) for q in (-1, 1)]; box(0, -1.5, H + .05, 2 * X, 7.6, .1, white, 0)
+def cush(x, y, z, sx, sy, sz, m, rot=(0, 0, 0)): o = mesh([(i * sx / 2, j * sy / 2, k * sz / 2) for i in (-1, 1) for j in (-1, 1) for k in (-1, 1)], BF, m, True); q = o.modifiers.new('b', 'BEVEL'); q.width = min(sx, sy, sz) * .42; q.segments = 4; q = o.modifiers.new('s', 'SUBSURF'); q.levels = q.render_levels = 2; o.location = (x, y, z); o.rotation_euler = rot
+def bed(x, c, y0=.15):   # head at the wall, mattress top .60
+    m = plain('bl' + c, c, .9, .04, .06); box(x, 1.12, .44, .92, 1.95, .08, steel, .02); box(x, 1.12, .53, .88, 1.9, .14, sheet, .05); cush(x, 1.84, .68, .66, .36, .16, plain('pil', '#ffffff', .9), (.25, 0, 0)); box(x, .78, .585, .97, 1.22, .07, m, .03); box(x, 1.36, .615, .97, .16, .05, sheet, .02)
+    for y in (.14, 2.08): [tube([(x - .46, y, .05), (x - .46, y, .98), (x - .36, y, 1.05), (x + .36, y, 1.05), (x + .46, y, .98), (x + .46, y, .05)], .022, white, 10)]; [tube([(x + d, y, .45), (x + d, y, 1.04)], .012, white, 8) for d in (-.23, 0, .23)]
+for x, c in ((-4.55, '#f2a0a0'), (-2.5, '#f6c95a'), (0, '#6fa3d8'), (3.35, '#8fc98a'), (5.0, '#f2a0a0')): bed(x, c)
+# the heart machine beside the middle bed
+tube([(.86, 1.72, .05), (.86, 1.72, 1.35)], .022, steel, 10); [tube([(.86, 1.72, .05), (.86 + .22 * math.cos(a), 1.72 + .22 * math.sin(a), .03)], .018, steel, 8) for a in (.4, 2.5, 4.6)]; box(.86, 1.72, 1.50, .62, .18, .48, white, .04); box(.86, 1.622, 1.50, .50, .01, .36, scr, .002); [lathe([(0, 0), (.016, 0), (0, .01)], c, (.66 + .07 * i, 1.63, 1.285), 12, (math.pi / 2, 0, 0)) for i, c in enumerate((red, yl, blue))]; tube([(.60, 1.68, 1.4), (.45, 1.55, .9), (.34, 1.4, .70)], .008, ink, 6)
+# drawings, balloons, a teddy on a chair
+for i, (x, z, c) in enumerate(((-.35, 1.75, '#ffffff'), (.12, 1.92, '#fff3c0'), (-.32, 2.15, '#dff0ff'), (.15, 1.50, '#ffe0e0'))): box(x, Y1 - .012, z, .30, .01, .24, plain('dr%d' % i, c, .8), 0, (0, .06 * (-1) ** i, 0)); lathe([(0, 0), (.05, 0)], (yl, red, blue, yl)[i], (x - .04, Y1 - .022, z + .02), 20, (math.pi / 2, 0, 0)); box(x + .05, Y1 - .02, z - .05, .14, .006, .012, ink, 0); box(x - .05, Y1 - .02, z - .08, .10, .006, .012, (red, blue, yl, red)[i], 0)
+for x, z, c in ((-.62, 1.95, '#e8506a'), (-.80, 2.15, '#f2b93a'), (-.50, 2.28, '#5b9ad8')): lathe([(0, -.19), (.03, -.17), (.12, -.05), (.135, .05), (.09, .14), (0, .17)], plain('ba' + c, c, .25), (x, 1.85, z), 24); tube([(x, 1.85, z - .19), (-.5, 2.0, 1.05)], .004, ink, 5)
+box(-1.35, 1.1, .45, .44, .44, .05, oak, .01); [box(-1.35 + a, 1.1 + b, .22, .04, .04, .44, oak, .01) for a in (-.18, .18) for b in (-.18, .18)]; box(-1.35, 1.30, .76, .42, .04, .30, oak, .01); br = plain('tb', '#b9783f', .95, .1, .1); lathe([(0, 0), (.11, .03), (.13, .12), (.08, .22), (0, .24)], br, (-1.35, 1.08, .47), 20); lathe([(0, -.09), (.07, -.06), (.095, 0), (.07, .07), (0, .09)], br, (-1.35, 1.05, .78), 20); [lathe([(0, -.03), (.035, 0), (0, .03)], br, (-1.35 + q * .075, 1.06, .865), 12) for q in (-1, 1)]
+[lathe([(0, .0), (.26, 0), (.28, -.05), (0, -.06)], glow('cl', '#fff0d0', 1.6), (x, -.2, H), 36) for x in (-3, 0, 3)]
+sky('#8fc4f2', '#d3e9fb', '#fff0d6', '#fffaf0', 1.1, 2., .5, 3.); lf = leafmat('lf'); [bush([((x, 7, .9), 1.6)], .22, 1500, ['#6fae4e', '#93cc62', '#4f9444'], lf) for x in (-6, -3, .5, 4, 7.5)]
+SD = Vector((.42, .70, .58)).normalized(); sn = sun(tuple(SD), '#ffe3ae', 6.5, 1.5); [lamp((x, Y1 - .15, 1.85), (x * .8, -1.2, .4), '#fff0d2', 40, 1.2) for x, w in W]; lamp((0, -4.6, 2.8), (0, 1, .8), '#ffeccc', 190, 3.2); lamp((0, -.2, 2.9), (0, .4, 0), '#ffe9c4', 60, 2.5)
+finish(OUT, SC, SPP, CAMS[CAM], SD, sn, sat=1.06, exposure=1.02)

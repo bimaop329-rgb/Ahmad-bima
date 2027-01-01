@@ -1,11 +1,11 @@
 // scene 3: every morning. Kitchen, the red notebook, Mom, the pictures, the letter, the bus, the market, the mirror
-import { folk, wheel, mic, wallet, ring, seeded, T, S, pic, pose, cast, actor, gait, bowl, spoon, book, pen, inHand, put, PI, HAPPY, GRIT, TIRED, PROUD, ANGRY, SHOCK, AFRAID, SAD, CALM } from '/kit.js';
+import { K, folk, wheel, mic, wallet, ring, seeded, T, S, pic, pose, cast, actor, gait, bowl, spoon, book, pen, inHand, put, PI, HAPPY, GRIT, TIRED, PROUD, ANGRY, SHOCK, AFRAID, SAD, CALM } from '/kit.js';
 const TY = .15, mid = (w, a = 'wrist.L', b = 'wrist.R') => { const p = w.at_(a), q = w.at_(b); return p.map((x, i) => (x + q[i]) / 2); };
 // at the table, seen from the side: Max on the left (looks to +x), he on the right (looks to -x). Seat .44 high
 const LEFT = { at: [-1.22, 0, TY], ry: PI / 2, hip: [0, -.38, 0], sp: [.06, 0, 0], ch: [.06, 0, 0], LF: [.13, 0, .42], RF: [-.13, 0, .38] }, RIGHT = { at: [1.22, 0, TY], ry: -PI / 2, hip: [0, -.38, 0], sp: [.06, 0, 0], ch: [.08, 0, 0], LF: [.13, 0, .42], RF: [-.13, 0, .38] };
 // Mom's wedding ring, bent: on the hand that she holds over her mouth
 const bent = (M, k) => { const j = ['finger4-1.L', 'finger4-2.L'].map(n => M.at_(n)); put(ring(), [0, 1, 2].map(i => j[0][i] * .6 + j[1][i] * .4), [0, 0, 0], k || 1.75); ring().quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), new T.Vector3(j[1][0] - j[0][0], j[1][1] - j[0][1], j[1][2] - j[0][2]).normalize()); };
-const KIDS = [0, 1, 2, 3, 4, 5].flatMap(r => [-1.02, -.60, .60, 1.02].map(x => [x, .48, -(1.72 + .92 * r), 0])).filter(q => !(q[0] < 0 && q[2] > -2)), laugh = (a, f) => a.show(.9, f || (() => ({ mode: 'laugh' })));
+const KIDS = [0, 1, 2, 3, 4, 5].flatMap(r => [-1.02, -.60, .60, 1.02].map(x => [x, .48, -(1.72 + .92 * r), 0])).filter(q => !(q[0] < 0 && q[2] > -2)), laugh = (a, f) => a.show(K.t, f || (() => ({ mode: 'laugh' })));
 const TOWN = (() => { const r = seeded(7), o = []; for (let j = 0; j < 9; j++) for (let i = -8; i <= 8; i++) { const x = i * .60 + (j % 2) * .3 + r() * .12, z = -1.5 - j * .62 - r() * .12; if (Math.abs(x) < 2.35 + j * .16) o.push([x, 0, z, -x * .09]); } for (const [x, z] of [[-2.9, -.4], [-3.3, .25], [-2.5, -1.0], [2.9, -.5], [3.35, .2], [2.5, -1.05], [-3.0, .9], [3.1, .85]]) o.push([x, 0, z, -x * .30]); return o; })();
 const DRIVE = { at: [.66, 0, -.42], ry: 0, hip: [0, -.38, 0], sp: [.05, 0, 0], ch: [.05, 0, 0], LF: [.14, 0, .40], RF: [-.14, 0, .40] };
 const CHICK = { at: [0, 0, .2], ry: 0 };

@@ -133,3 +133,14 @@ CHAR_FRIEND_OTTO_v01,Friend at school: long and thin; blond quiff; green jumper,
 CHAR_FRIEND_IVY_v01,Friend at school: orange bun; denim jacket,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_IVY_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
 CHAR_FRIEND_KAI_v01,Friend at school: headphones; orange jacket,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_KAI_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
 CHAR_FRIEND_JO_v01,Friend at school: the small one; red woollen hat,character,v01,PROPOSED,studio/engine/people/cast/CHAR_FRIEND_JO_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 1 4 10
+CHAR_TOBI_BABY_v01,Tobi as a baby: short curls,character,v01,PROPOSED,studio/engine/people/cast/CHAR_TOBI_BABY_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 2 20
+CHAR_TOBI_WARD_v01,Tobi at six in hospital blue,character,v01,PROPOSED,studio/engine/people/cast/CHAR_TOBI_WARD_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 18
+CHAR_BAKER_v01,The baker: white hat and moustache,character,v01,PROPOSED,studio/engine/people/cast/CHAR_BAKER_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 7
+CHAR_TOBI_PAINT_v01,Tobi with paint over his head,character,v01,PROPOSED,studio/engine/people/cast/CHAR_TOBI_PAINT_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 9
+CHAR_TOBI_HOODFRONT_v01,Tobi with the hood over his face,character,v01,PROPOSED,studio/engine/people/cast/CHAR_TOBI_HOODFRONT_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scene 9
+ENV_FAIR_v01,The summer fair,environment,v01,PROPOSED,studio/sets3d/fair.py,made in Blender by own code,STAGE_PLATE_v01,cameras stage lift
+ENV_TENT_v01,The circus tent,environment,v01,PROPOSED,studio/sets3d/tent.py,made in Blender by own code,STAGE_PLATE_v01,cameras ring row front back
+ENV_STREET_v01,The street by the school,environment,v01,PROPOSED,studio/sets3d/street.py,made in Blender by own code,STAGE_PLATE_v01,cameras walk wall hedge stop
+ENV_BAKERY_v01,The bakery,environment,v01,PROPOSED,studio/sets3d/bakery.py,made in Blender by own code,STAGE_PLATE_v01,cameras in
+ENV_WARD_v01,The hospital room,environment,v01,PROPOSED,studio/sets3d/ward.py,made in Blender by own code,STAGE_PLATE_v01,cameras wide bed
+ENV_NURSERY_v01,The room of the baby,environment,v01,PROPOSED,studio/sets3d/nursery.py,made in Blender by own code,STAGE_PLATE_v01,cameras bed day; night

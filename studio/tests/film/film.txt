@@ -1,0 +1,243 @@
+# LAUGHED AT: the script with its shots. @nnn = here this picture begins. "@nnn 1.6" alone on a line = a picture without words, so many seconds. "= 1.2" = quiet, the picture stays. %clip folder a b = a finished piece of tests/opening or tests/fight
+# N narrator (Liam) Y Tobi (Will) M Max A Mom H man with the microphone B man in the crowd G Grave C child F friend at school L somebody in the tent
+## 1
+%clip opening 0 16.9
+## 2
+@201 1.5
+@202 N: Three months earlier. This is you.
+@203 1.9
+@204 N: You want to be strong. So every morning, before school, you train.
+@205 2.6
+@206 N: Well. You try.
+= .5
+@207 M: Ha! Are you lifting it, or are you hugging it?
+@212 N: And that is your big brother.
+@208 1.6
+@209 1.9
+@210 N: You think it was your anger. It wasn't.
+@211 2.6
+## 3
+@301 N: Every day of your life starts the same way. You walk into the kitchen. @302 Your big brother Max looks up. And he laughs at you.
+@303 M: Ha! Look at that face!
+@304 N: Then he writes something down. He has a red notebook, and he's had it for ten years. Every stupid thing you ever did is in there. With the date.
+@305 N: Mom is different. Mom never laughs at you. Not once, in sixteen years. @306 When something is funny, she puts a hand over her mouth @307 and leaves the room. You think she is the only one on your side.
+@308 2.4
+@309 2.2
+@317 N: Max is nineteen. He could be anywhere. Instead he took a job driving your school bus. You think he just didn't want to miss anything.
+@310 M: Good morning, everybody! Guess who called his teacher Mom again!
+@311 2.6
+@312 N: Even on Sundays. When you were nine, he put you in a chicken suit and left you in the middle of the market.
+@313 2.6
+@314 N: You don't want money. You don't want muscles. You want to walk into a room, one time, and hear people clap.
+@315 N: At night you even practice your face, for the day you win. @316 Nobody has ever seen that face. Nobody ever should.
+= .5
+## 4
+@401 N: Because the truth is, you are the weakest kid in school. You can't open a bottle of water. On the stairs, you stop halfway, @402 and pretend to enjoy the view.
+@403 N: Once a year, a doctor listens to your heart. He frowns. He always frowns. And every year, Max does the same thing.
+@416 M: Careful, doctor. Last time, he cried because of the lollipop.
+@404 2.3
+@405 N: Then the doctor listens a second time. And everything is fine. You just think, great. Now the doctor knows, too.
+@406 F: Ladies and gentlemen! My best friend will now lift the teacher's barbell!
+@407 N: A hundred and fifty kilos. Three hundred and twelve people. You pull. Nothing moves. You pull harder. @408 And your trousers rip. From the front to the back.
+= .8
+@409 N: Three hundred and twelve people laugh at you. @417 And the bar goes up.
+@410 1.3
+@411 2.4
+@412 Y: Did I do that?
+@413 N: Then somebody claps. Then all of them. It's the best sound you have ever heard. It lasts four seconds.
+@414 2.2
+@418 N: You wake up on the floor. Max is standing over you, white as paper, screaming at the whole school.
+@415 M: Stop clapping! Stop it!
+@419 N: Wow, you think. He can't even give me this.
+## 5
+@501 N: So you test it. @502 Rule one. When somebody laughs at you, you get one kilo stronger.
+@510 2.0
+@503 N: Rule two. When somebody claps, you lose one.
+Y: Mom, clap for me.
+@504 A: Do I have to?
+@505 2.4
+@506 N: Rule three. Every person counts once. Only the last thing they did. So Max can laugh all morning. He is still one kilo.
+@507 N: Rule four. You have to hear it. A video of you gets ninety million views, and you still can't open the pickles.
+@508 N: And rule five. At sunrise, it all goes back to zero.
+@509 N: Now do the math. The strongest men on Earth can lift about half a ton. You need six hundred people, and a banana.
+## 6
+@601 N: It turns out getting laughed at is a skill. @602 And you have trained for it your whole life.
+@603 2.2
+@604 1.8
+@605 N: You win a cow.
+@606 2.4
+@607 N: Then a circus calls. They put your name on a tent. The Human Disaster. @608 Six thousand people a night. And an elephant. Five tons.
+@609 2.0
+@610 2.2
+@611 1.6
+@612 N: The trick is to leave in time. You fall. They laugh. You lift. @613 And then you run, before they clap.
+@614 N: Every night, you run away from the only sound you ever wanted.
+@615 N: And every night, one person in that tent does not clap. Guess who.
+## 7
+@701 N: But there is a problem with being the funniest loser in the world. People start to like you.
+@702 N: You go to buy bread. They clap. @703 You can't carry the bread.
+@704 N: You get on the bus. They cheer. You can't get up the steps.
+@705 N: And on stage, the old jokes are dead. The first time you fell off a stage, six thousand people laughed. @706 The tenth time, four thousand. The twentieth time, somebody shouts, 
+@716 L: We love you!
+@707 N: Which is a terrible thing to hear @708 from under an elephant.
+@709 2.6
+@710 N: So you have to be worse. Louder. Dumber. Every night. @711 And the only person who still laughs at you like on the first day, is Max.
+## 8
+@801 N: Then a letter comes. From your own school. @802 One last show, in the hall where it all started. And this time, they want to see you jump.
+@803 1.8
+@804 M: You're not going.
+@805 Y: Say that again?
+@806 M: A tent has a back door. That hall has one door, and it's behind them. What if they like you?
+= .8
+@807 N: And there it is.
+@808 Y: That's what scares you? That somebody might like me?
+@809 1.6
+@810 Y: Every day, Max. Every single day you laughed at me. Did you ever say well done? Even once?
+@811 M: No.
+@812 N: He could explain it. You can see him almost do it. Then he puts the red notebook in his bag, and he walks to the door.
+@813 M: Don't skip breakfast.
+@814 N: That's it. Ten years, and that's all he says.
+@815 N: Mom almost says something, too. In this family, everybody almost says something.
+@816 2.2
+## 9
+@901 N: The first morning without Max is perfect. Nobody laughs at you. @902 You walk to school like a king. @908 Then you stop on the stairs. You know. For the view.
+@903 N: But strange things start to happen. On Monday, a bucket of paint falls on you, in front of ten builders.
+@904 2.2
+@905 N: On Tuesday, somebody has tied your bike to a goat. @906 On Wednesday, you are glued to the bus stop.
+@907 N: Every morning, before nine o'clock, about ten strangers get a really good laugh. You call it bad luck.
+## 10
+@1001 N: And then it's the day of the show. You walk out. @1002 You step on your own shoelace.
+@1003 1.4
+@1004 N: Your whole school is laughing at you. And you have never felt so light. @1005 So you jump.
+@1006 2.4
+@1007 N: The problem with jumping is the second half.
+@1008 1.3
+%clip opening 6.28 7.5
+@1009 N: Somebody has closed this hole before.
+%clip opening 13.45 50.66
+## 11
+%clip fight 0 10.2
+@1101 N: Nobody laughs. They have seen this a thousand times. It is usually over now.
+%clip fight 10.2 23.7
+@1102 N: One.
+%clip fight 23.7 25.6
+@1103 2.6
+@1104 2.4
+@1105 N: They are laughing at the weakest man who ever stood in here. And nobody tells them what that does.
+## 12
+@1201 N: So you stand up. He knocks you down. And they laugh.
+@1202 1.7
+@1203 N: You stand up. He knocks you down. And they laugh.
+@1204 1.7
+@1205 N: Forty thousand people think they are watching the same joke three times.
+@1206 1.9
+@1207 N: Only one man in here can count.
+## 13
+@1301 N: But strong is not enough. His strike is too fast to see.
+@1302 1.3
+@1303 N: Or is it? @1304 Before every strike, his left shoulder drops. @1305 Like a door that opens, before somebody comes through.
+@1306 2.2
+%clip fight 35.0 46.2
+@1307 N: He just doesn't know it.
+## 14
+@1401 1.5
+@1402 N: And then you hit him. With everything you have. And nothing happens.
+@1403 N: Because you're too good now. Half of them have laughed. The other half just stare. And every person only counts once.
+@1404 1.9
+@1405 N: You need the ones who haven't laughed yet. And nobody laughs at a man who fights well.
+@1406 N: So here is your choice. For the first time in your life, you look like a hero. And you have to ruin it.
+@1407 1.7
+## 15
+@1501 1.5
+@1502 2.6
+@1503 N: The other half wakes up. But it's not enough. @1504 Not for him.
+@1505 N: There is one thing left. You have practiced it every night. For the day you win.
+@1506 2.3
+@1507 C: Mommy? What is wrong with him?
+@1508 2.2
+@1509 G: Ha.
+@1510 1.6
+@1511 N: The only man in here, who never laughs.
+@1512 G: Ha! Ha ha ha!
+@1513 N: That is only one kilo more. But a man who really laughs, closes his eyes.
+## 16
+@1601 2.2
+@1602 1.5
+@1603 1.9
+@1604 2.2
+@1605 H: I... I don't have a word for this.
+@1606 N: You won. You. The kid who can't open a bottle of water.
+@1607 2.4
+## 17
+@1701 Y: No, no, no! Don't clap!
+@1702 2.4
+@1703 N: It's everything you ever dreamed of. @1704 And you can't feel your hands.
+@1705 2.2
+@1706 N: They think you are bowing. So they clap harder.
+@1707 2.0
+@1708 H: The champion is down! Who wants him?
+@1709 N: All five of them want to be the one who beats the man who beat Grave. And you can't even lift your head.
+@1710 1.8
+@1711 2.4
+## 18
+@1801 N: You know that hand.
+@1802 2.0
+@1803 H: It's you.
+@1804 1.9
+@1805 N: Nobody explains it to you. Mom doesn't either.
+@1806 A: We are going home. Hold my hand.
+@1807 N: And you hold on. The way you did the first time.
+@1808 2.0
+@1809 N: You were three months old. She was playing with you in your bed. You pulled a face, @1810 and she laughed. @1811 And you held her hand so tight that her wedding ring bent.
+@1812 2.0
+@1813 N: A baby who can bend gold isn't funny. What happens when he hugs somebody? @1814 So she found the one thing that made you soft again. She clapped.
+@1815 N: She clapped when you ate. She clapped you to sleep. No clowns. No guests. No funny uncle. For six years, she kept every laugh away from you. And she told nobody. Not even Max.
+@1816 N: She thought she was keeping you safe.
+= 1.0
+@1817 2.6
+## 19
+@1901 A: You jumped at school, and you fell. That's all.
+@1902 N: You want to believe her. It would be easier.
+@1903 2.4
+@1904 Y: Mom? I did the face.
+@1905 A: Which face?
+@1906 1.8
+@1907 2.4
+@1908 2.6
+@1909 N: Sixteen years. You have never heard that laugh. It sounds exactly like Max.
+@1910 N: One.
+@1911 2.0
+@1912 N: You don't ask. In this family, everybody almost says something.
+## 20
+@2001 N: Ten years, and he never let you look inside. So you look.
+@2002 N: Day one. Children's hospital. He is six. The doctor told Mom his heart won't get him to ten.
+= 1.0
+@2003 N: You remember that day. Your stupid brother put a bedpan on your head, and the whole room laughed at you. @2004 What you didn't see was the screen behind you.
+@2005 1.8
+@2006 N: Because a heart is a muscle, too.
+= .8
+@2007 N: Eleven beds. Eleven laughs. It beats right. Don't tell him.
+@2008 N: Day four. Mom came with soup. He ate it, and she clapped. And the line broke. @2009 I told her that clapping gives me a headache. She must never know.
+= .8
+@2010 N: Two people loved you. One made you strong. One made you weak. And they never told each other.
+@2011 N: Day thirty. The bus, nine. The classroom, twenty-eight. Safe. @2012 Sunday. No school today. Chicken suit. Two hundred. Safe.
+@2013 N: The doctor. Four laughs. He listened twice. Safe. @2014 Ten builders, one bucket. Safe. @2015 One goat. Safe.
+@2016 N: And a letter from a university, nine hundred kilometers away. Under it, he wrote three words. Who does breakfast?
+= 1.2
+@2017 N: Ten years. Three thousand six hundred mornings. He never wrote down your mistakes. He wrote down that you were still here.
+@2018 1.6
+@2019 Y: Why didn't you tell me?
+= .7
+@2020 M: Because you would have counted. Every morning. How many. Is it enough.
+= .8
+@2021 M: I counted, so you didn't have to.
+= 1.2
+@2022 N: You have no idea what to say to that. So you take the cereal bowl from his chair. With the milk. And you put it on your head.
+@2023 2.0
+@2024 M: Ha!
+@2025 N: Two.
+@2026 2.8
+@2027 2.6
+@2028 3.4
+@2029 2.2
+@2030 .8

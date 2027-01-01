@@ -1,5 +1,5 @@
 // scene 4: the weakest kid in school. Stairs, the doctor, the barbell in the hall: they laugh, it flies; they clap, he drops
-import { bits, folk, mic, barbell, seeded, smoke, hit, T, pic, pose, cast, actor, gait, put, inHand, mix, PI, cos, sin, HAPPY, GRIT, TIRED, PROUD, ANGRY, SHOCK, AFRAID, SAD, CALM } from '/kit.js';
+import { K, bits, folk, mic, barbell, seeded, smoke, hit, T, pic, pose, cast, actor, gait, put, inHand, mix, PI, cos, sin, HAPPY, GRIT, TIRED, PROUD, ANGRY, SHOCK, AFRAID, SAD, CALM } from '/kit.js';
 const STEP = i => [-1.75 + (i + .5) * .31, (i + 1) * .165], BLUE = { cold: .9 };
 // the school on the floor around the red circle, as in the teaser
 const C = [0, 0, -.5], RING = (() => { const r = seeded(4), o = []; for (let k = 0; k < 4; k++) { const n = 9 + k * 3; for (let i = 0; i < n; i++) { const a = mix(-.28, PI + .28, (i + (k % 2) * .5) / (n - .5)) + (r() - .5) * .05, R = 2.35 + k * .85; o.push([C[0] + R * cos(a) * 1.15, .01, C[2] - .2 - R * sin(a), Math.atan2(-cos(a) * 1.15, sin(a))]); } } return o.filter(q => Math.hypot(q[0] + 1.95, q[2] + .9) > .8); })();
@@ -12,9 +12,9 @@ const DO = { laugh: [{ hd: [-.22, 0, .12], ch: [-.14, 0, 0], sp: [-.06, 0, 0], L
   stare: [{ hd: [-.04, 0, .04], sp: [.08, 0, 0], L: [.18, .78, .34], R: [-.18, .78, .34], face: { wide: .4, brow: .6, lid: 0 } }, { hd: [.02, 0, -.06], sp: [.14, 0, 0], L: [.10, .90, .36], R: [-.10, .90, .36], lf: 'fist', rf: 'fist', face: { lid: .2, brow: .5 } }],
   shock: [{ hd: [-.10, 0, 0], ch: [-.10, 0, 0], L: [.17, 1.28, .22], R: [-.17, 1.28, .22], lf: 'open', rf: 'open', face: SHOCK }, { hd: [-.14, 0, .06], sp: [-.08, 0, 0], L: [.30, .74, .12], R: [-.07, 1.24, .28], rf: 'flat', face: SHOCK }],
   clap: [{ hd: [-.10, 0, .06], L: [.05, 1.12, .40], R: [-.05, 1.12, .40], lf: 'flat', rf: 'flat', face: HAPPY }, { hd: [-.16, 0, -.08], ch: [-.06, 0, 0], L: [.10, 1.22, .38], R: [-.10, 1.22, .38], lf: 'flat', rf: 'flat', face: { happy: 1, smile: 1, brow: .6 } }] };
-const school = m => { const k = folk('school', FREE, { seed: 12, sit: 1 }); k.show(.9, () => m); return k.g; };
+const school = m => { const k = folk('school', FREE, { seed: 12, sit: 1 }); k.show(K.t, () => m); return k.g; };
 // puts the friends into a picture. mode as for the school; off = names that stand somewhere else in this shot
-const friends = async (mode, off = '') => { const F = FR.filter(f => !off.includes(f.n)), W = await cast(...F.map(f => f.n)), L = DO[mode]; return W.map((w, i) => { const a = L[i % L.length]; return [w, { at: [F[i].x, 0, F[i].z], ry: F[i].ry, ...SIT, ...a }]; }); };
+const friends = async (mode, off = '') => { const F = FR.filter(f => !off.includes(f.n)), W = await cast(...F.map(f => f.n)), L = DO[mode]; return W.map((w, i) => { const a = L[i % L.length]; const dn = v => v && [v[0], v[1] - (v[1] > 1.05 ? .50 : .30), v[2] + .04]; return [w, { at: [F[i].x, 0, F[i].z], ry: F[i].ry, ...SIT, ...a, ...(a.L ? { L: dn(a.L) } : {}), ...(a.R ? { R: dn(a.R) } : {}), clap: mode === 'clap' ? 1 : 0 }]; }); };
 const SAMH = { at: [-1.55, 0, -.45], ry: .70, LF: [.15, 0, .06], RF: [-.15, 0, 0] }, B0 = [0, .31, -.05], g = (k, y = 0) => [k * .24, B0[1] + .046 + y, B0[2] + .02], PULL = { at: [0, 0, -.62], hip: [0, -.29, -.27], pel: [.45, 0, 0], sp: [.16, 0, 0], ch: [.1, 0, 0], L: () => g(1), R: () => g(-1), Lw: 1, Rw: 1, lf: 'hold', rf: 'hold', LF: [.2, 0, .1], RF: [-.2, 0, .1], sq: 1.05 };
 const hall = async (o, folk_, x = {}) => { const F = x.mode ? await friends(x.mode) : []; return pic('hall_new', o, [...folk_, ...F], { light: 'sun', focus: [0, .8, -.5], shadowSize: 7, ...x, sit: [...(x.sit || []), ...F.map((_, i) => folk_.length + i)] }); };
 export default {

@@ -1,0 +1,27 @@
+# ENV_NURSERY_v01: the baby's room, sixteen years ago, a memory: warm light, a little bed with low bars, a moon lamp, a mobile.
+#   python nursery.py <out folder> <scale 0..1> <samples> <bed> [day | night]     mattress top .56, the near side of the bed is a low rail
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from rooms import *
+OUT, SC, SPP, CAM = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; NIGHT = len(sys.argv) > 5 and sys.argv[5] == 'night'; s = reset()
+CAMS = dict(bed=((-.1, -2.35, 1.42), (.02, 1.0, .88), 40)); X, Y1, Y0, H = 2.5, 1.9, -3.2, 2.6
+wall = plain('wall', '#f8d9a8' if not NIGHT else '#8f9fd0', .85, .03, .05); white = plain('white', '#fbf8ee', .5, .03, .03); ink = plain('ink', '#3a3152', .6); red = plain('red', '#e0705a', .6); yl = plain('yl', '#f6c95a', .6); blue = plain('blue', '#7fb0d8', .7); oak = wood('oak', '#b07a45', '#cf9a5f', '#e6bd84', 0, .08); oakv = wood('oakv', '#b07a45', '#cf9a5f', '#e6bd84', 2, .08); brass = plain('brass', '#e0a848', .3)
+for i in range(32): box(-2.5 + i * .16, -.6, -.02, .156, 5.2, .04, wood('fl%d' % (i % 3), '#b07a48', '#c98f58', '#dca972', 1, .1), .003)
+WX, WW = 1.45, 1.1; box((-X + WX - WW / 2) / 2, Y1 + .06, H / 2, WX - WW / 2 + X, .12, H, wall, 0); box((X + WX + WW / 2) / 2, Y1 + .06, H / 2, X - WX - WW / 2, .12, H, wall, 0); box(WX, Y1 + .06, .5, WW, .12, 1.0, wall, 0); box(WX, Y1 + .06, 2.45, WW, .12, .3, wall, 0)
+[box(WX + q * WW / 2, Y1 - .01, 1.65, .07, .14, 1.35, white, .01) for q in (-1, 0, 1)]; [box(WX, Y1 - .01, z, WW + .1, .14, .07, white, .01) for z in (1.0, 1.7, 2.3)]
+for q in (-1, 1): n = 18; P = [(WX + q * (WW / 2 - .05) + q * .34 * i / n, Y1 - .13 + .03 * math.sin(i * 1.9), z) for z in (.5, 2.48) for i in range(n + 1)]; mesh(P, [(i, i + 1, n + 2 + i, n + 1 + i) for i in range(n)], plain('cu', '#f08f6a', .9), True)
+[box(q * (X + .05), -.6, H / 2, .1, 5.2, H, wall, 0) for q in (-1, 1)]; box(0, -.6, H + .05, 2 * X, 5.4, .1, white, 0); box(0, Y1 - .02, .07, 2 * X, .04, .14, white, .004)
+st = plain('st', '#fff3d0' if not NIGHT else '#b9c6ee', .8)
+for i in range(44): x, z = R.uniform(-2.4, 2.4), R.uniform(.5, 2.5); (abs(x - WX) > .95) and mesh([(x + (.045 if k % 2 else .02) * math.sin(TAU * k / 10), Y1 - .008, z + (.045 if k % 2 else .02) * math.cos(TAU * k / 10)) for k in range(10)], [tuple(range(10))], st)
+# the bed: 1.24 long along x, from y .55 to 1.25
+for x in (-.66, .66):
+    [box(x, y, .52, .06, .06, 1.04, oakv, .02) for y in (.55, 1.25)]; box(x, .90, 1.0, .06, .76, .07, oak, .02); [box(x, .66 + i * .12, .72, .025, .03, .55, oakv, .008) for i in range(5)]
+box(0, 1.25, 1.0, 1.30, .05, .06, oak, .02); [box(-.56 + i * .14, 1.25, .72, .03, .025, .55, oakv, .008) for i in range(9)]; box(0, .55, .60, 1.30, .05, .06, oak, .02); box(0, .55, .36, 1.30, .05, .06, oak, .02); [box(-.56 + i * .14, .55, .48, .03, .025, .22, oakv, .008) for i in range(9)]; box(0, .90, .36, 1.28, .68, .05, oak, .01); box(0, .90, .47, 1.24, .64, .18, plain('mat', '#fffaf0', .9), .06); box(.28, .90, .565, .66, .66, .05, blue, .02)
+# mobile, moon lamp on a chest, rocking chair, bear, rug
+tube([(-.66, 1.25, 1.0), (-.66, 1.25, 1.75), (-.5, 1.15, 1.92), (-.15, .95, 1.95)], .014, white, 10); [tube([(-.15, .95, 1.95), (-.15 + .28 * math.cos(a), .95 + .22 * math.sin(a), 1.90), (-.15 + .28 * math.cos(a), .95 + .22 * math.sin(a), 1.68)], .005, ink, 6) for a in np.linspace(0, TAU, 6)[:-1]]; [lathe([(0, -.05), (.05, 0), (0, .05)], (yl, red, blue, white, yl)[i], (-.15 + .28 * math.cos(a), .95 + .22 * math.sin(a), 1.65), 18) for i, a in enumerate(np.linspace(0, TAU, 6)[:-1])]
+box(-1.75, 1.58, .45, 1.0, .5, .90, white, .03); [box(-1.75, 1.32, z, .88, .02, .24, plain('dr', '#f3e6cc', .5), .01) for z in (.20, .46, .72)]; [lathe([(0, 0), (.02, .005), (.018, .03), (0, .035)], brass, (-1.75 + q * .25, 1.31, z), 12, (math.pi / 2, 0, 0)) for q in (-1, 1) for z in (.20, .46, .72)]
+lathe([(0, 0), (.07, 0), (.06, .03), (.02, .05), (0, .05)], oak, (-1.9, 1.55, .90), 20); mo = glow('moon', '#ffe9a8', 5 if NIGHT else 1.0); lathe([(0, -.13), (.08, -.10), (.13, 0), (.08, .10), (0, .13)], mo, (-1.9, 1.55, 1.08), 28); bulb((-1.75, 1.3, 1.1), '#ffd88a', 26 if NIGHT else 5, .15)
+br = plain('tb', '#b9783f', .95, .1, .1); lathe([(0, 0), (.10, .03), (.12, .11), (.07, .20), (0, .22)], br, (-1.5, 1.55, .90), 20); lathe([(0, -.08), (.065, -.055), (.088, 0), (.065, .065), (0, .08)], br, (-1.5, 1.52, 1.19), 20); [lathe([(0, -.03), (.033, 0), (0, .03)], br, (-1.5 + q * .07, 1.53, 1.27), 12) for q in (-1, 1)]
+lathe([(0, .012), (1.0, .012), (1.02, .006), (1.02, 0)], plain('rug', '#f3e0b8', .95, .02, .08), (0, -.45, 0), 60); lathe([(.66, .016), (.84, .016)], plain('rug2', '#e0886a', .95), (0, -.45, 0), 60)
+if NIGHT: sky('#0f1440', '#26306e', '#46508c', '#3a4488', .5, 2., .7, 3.); SD = Vector((.5, .75, .45)).normalized(); sn = sun(tuple(SD), '#a8b8ff', 1.6, 1.5); lamp((WX, Y1 - .15, 1.7), (-.2, -1, .4), '#93a6ff', 16, 1.0); lamp((0, -2.8, 2.4), (0, 1, .7), '#8f9ae8', 42, 2.6)
+else: sky('#7fb9f2', '#c6e4fb', '#fff2dd', '#fffaf0', 1., 2., .5, 3.); SD = Vector((.34, .74, .58)).normalized(); sn = sun(tuple(SD), '#ffdda0', 6.5, 1.5); lamp((WX, Y1 - .15, 1.7), (-.2, -1, .4), '#fff0d2', 46, 1.1); lamp((0, -2.8, 2.4), (0, 1, .7), '#ffe6c0', 105, 2.6)
+lf = leafmat('lf'); [bush([((WX + a, 6.5, b), 1.2)], .2, 1400, ['#4f9a3e', '#77bb50', '#3b7f35'] if not NIGHT else ['#1a2c50', '#243a62'], lf) for a, b in ((-1.3, .6), (.9, .9), (3, .7))]
+finish(OUT, SC, SPP, CAMS[CAM], SD, sn, sat=1.04, exposure=1.2)

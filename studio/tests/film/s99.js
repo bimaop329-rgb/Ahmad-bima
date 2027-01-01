@@ -1,0 +1,5 @@
+// proof pictures of the animals
+import { K, pic, cast } from '/kit.js'; import { cow, elephant, goat } from '/beasts.js';
+export default { 9901: async () => { const [B] = await cast('CHAR_TOBI_v12'); cow().set({ at: [-1.0, .62, 1.0 - 2], ry: .5, t: K.t }); goat().set({ at: [1.9, .62, -1], ry: -.6, t: K.t }); await pic('fair_stage', { zoom: 1.2, pan: [0, -.05] }, [[B, { at: [.6, .62, -1], ry: 0 }]], { light: 'sun', focus: [0, 1, -1], show: [cow().g, goat().g] }); },
+  9902: async () => { const [B, M, W, K9] = await cast('CHAR_TOBI_v12', 'CHAR_TOBI_BABY_v01', 'CHAR_TOBI_WARD_v01', 'CHAR_MAX_9_v02'); elephant().set({ at: [0, 0, 0], ry: .45, t: K.t }); await pic('tent_ring', { zoom: 1.0 }, [[B, { at: [1.9, 0, 1.2], ry: -.2 }], [M, { at: [-1.6, 0, 1.6] }], [W, { at: [-2.2, 0, 1.4] }], [K9, { at: [-2.9, 0, 1.2] }]], { focus: [0, 1, 0], shadowSize: 7, show: [elephant().g] }); },
+  9903: async () => { const [B, M] = await cast('CHAR_TOBI_v12', 'CHAR_BAKER_v01'); await pic('bakery', { zoom: 1.0 }, [[M, { at: [.2, 0, -1.65] }], [B, { at: [-.6, 0, .3], ry: .6 }]], {}); } };
