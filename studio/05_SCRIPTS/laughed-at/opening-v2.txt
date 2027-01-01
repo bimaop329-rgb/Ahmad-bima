@@ -13,7 +13,7 @@ N: You choose the wrong one.
 N: The only man in here... who never laughs.
 * He stands far away. Three frames later his fist is in front of your nose. Stones hang in the air. Black.
 
-# LATER IN THE FILM: the real fight (plan, no text yet)
+# LATER IN THE FILM: the real fight (OLD plan, replaced by fight-plan.txt, D-055)
 * Why he is the worst choice: you only get stronger when people laugh. In front of him nobody dares to laugh.
 * First fight, somebody else: big and loud. The crowd laughs at you, you grow, you win with one push.
 * You win, so people clap. Clapping takes everything away. You cannot even close your hand.

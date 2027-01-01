@@ -13,7 +13,7 @@ Updated 1 Jan 2027.
 
 **Newest (D-050 to D-054):** we make the film scene by scene: a scene is rendered, the owner likes it, then the next, at the end all are joined. **Scene 1, the opening (47 s), is `tests/opening/`**, text `05_SCRIPTS/laughed-at/opening-v3.txt`: school laughs, floor breaks, black space (no portal), arena with a living crowd, board with six fighters, "I choose Grave", grand entrance, one strike, black. Waits for the owner's word (P-030). Each fighter has an own look (`engine/people/gear.js`). The voices of narrator and host are stand-ins (Liam, Brian), no power counter in it yet (P-026).
 
-**Next after a yes:** scene 2. The fight comes later in the film (plan at the end of `05_SCRIPTS/laughed-at/opening-v2.txt`): he wins the first fight, people clap, his power goes, the scary one steps in, Mom saves him. The end of the old script (the ring of 38 tons, scenes 10 to 13) still has to be changed to fit that. `06_STORYBOARDS/laughed-at/scene-01.md` belongs to the old scene 1.
+**Next after a yes:** scene 2. The fight comes later in the film (D-055, beats in `05_SCRIPTS/laughed-at/fight-plan.txt`, P-031): they laugh because he looks weak, he learns from Grave, wins, they clap, Mom brings him home. The end of the old script (the ring of 38 tons, scenes 10 to 13) still has to be changed to fit that. `06_STORYBOARDS/laughed-at/scene-01.md` belongs to the old scene 1.
 
 **Waiting for the owner:** how the power is shown (P-026: six ideas in `06_STORYBOARDS/laughed-at/counter/`; refused so far: weight plates, notebook page, growing arm), the calmer movement (P-028: `tests/moves/` and the newer `tests/moves2/`, rules in `00_BIBLE/study-toi.md`), the narrator, the finished looks (P-025). Dad stays out of the script (D-039).
 

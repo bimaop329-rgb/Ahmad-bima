@@ -1,4 +1,4 @@
-# Opening, version 3: a real film scene of 47 seconds (D-050 to D-054), our words (PROPOSED). Replaces the 14 seconds of opening-v2.txt; the plan for the real fight stands there and still holds.
+# Opening, version 3: a real film scene of 47 seconds (D-050 to D-054), our words (PROPOSED). Replaces the 14 seconds of opening-v2.txt; the plan for the real fight is in fight-plan.txt.
 # N narrator, Y you, H the man with the microphone. All times: tests/opening/cues.json
 * School hall, morning. You alone in the middle, everybody laughs and points.
 N: Your whole school is laughing at you.

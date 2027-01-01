@@ -57,6 +57,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-052 | The crowd lives: it must never stand still | "the crowd, they are just standing still. Create the crowd, craft it well" | 1 Jan 2027 |
 | D-053 | Choosing a fighter: a list of fighters with a picture of each face and a name, he says "I choose" and a name, the wrong one, and then the fighter has a grand entrance | "there should be like a list of fighters, then like their little like picture, of their face there. Then he now chooses the wrong one. Then maybe the fighter should have a name. Then I say I choose so one, and then the fighter has a grand entrance, something that will excite the viewers" | 1 Jan 2027 |
 | D-054 | Every fighter has a style and a character of his own, not only the strongest one; no normal people in T-shirts | "these other characters, they look just normal [...] them too, they should have like a style, like a character" | 1 Jan 2027 |
+| D-055 | The fight: nobody claps, they laugh at him because he looks too weak and do not know that it makes him strong; he learns moves from Grave, fights back and WINS; then Mom saves him and brings him back. Replaces the part of D-049 that says the fighter is not beaten | "maybe laughing at him, oh, he's too weak, but they don't know that he's getting strong [...] he starts learning some moves, then he starts fighting back, and from there he wins the fight [...] then the mother goes and save him and bring him back" | 1 Jan 2027 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -90,6 +91,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-028 | Calmer movement after TOI: one pose, one change | `00_BIBLE/study-toi.md`, movement tests `tests/moves/` and `tests/moves2/` |
 | P-029 | The opening in our words and as a test film; the host, the fighter and the school hall | `05_SCRIPTS/laughed-at/opening-v2.txt`, `tests/laughed-01/`; how the fight ends (Mom steps in, he bows to her) |
 | P-030 | The opening as a film scene of 47 s: text, the names and looks of the six fighters (Boulder, Viper, Mammoth, Spark, Hammer, Grave), the board, the entrance, the sound. Replaces the 14 s of P-029 | `05_SCRIPTS/laughed-at/opening-v3.txt`, `tests/opening/` |
+| P-031 | The fight in nine beats: he must look weak to stay strong, Grave laughs for the first time, his own strike beats him | `05_SCRIPTS/laughed-at/fight-plan.txt` |
 
 ## Studio's own working choices (small, can be changed freely)
 | ID | Choice | Why |
