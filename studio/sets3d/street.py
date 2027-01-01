@@ -1,4 +1,4 @@
-# ENV_STREET_v01: the way to school. One pavement along x; walk = the whole street with the school, wall = new house with a scaffold (the bucket), hedge = the goat, stop = the bus stop
+# ENV_SCHOOLSTREET_v01: the way to school. One pavement along x; walk = the whole street with the school, wall = new house with a scaffold (the bucket), hedge = the goat, stop = the bus stop
 #   python street.py <out folder> <scale 0..1> <samples> <walk | wall | hedge | stop>
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from rooms import *
 OUT, SC, SPP, CAM = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; s = reset()
