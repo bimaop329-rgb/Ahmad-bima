@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><rect width="1000" height="1000" fill="#ff5a2c"/><g fill="#ff7040"><path d="M500 500 L1400 500 L1369 733 Z"/><path d="M500 500 L1279 950 L1136 1137 Z"/><path d="M500 500 L950 1279 L733 1369 Z"/><path d="M500 500 L500 1400 L267 1369 Z"/><path d="M500 500 L50 1279 L-137 1136 Z"/><path d="M500 500 L-279 950 L-369 733 Z"/><path d="M500 500 L-400 500 L-369 267 Z"/><path d="M500 500 L-279 50 L-136 -137 Z"/><path d="M500 500 L50 -279 L267 -369 Z"/><path d="M500 500 L500 -400 L733 -369 Z"/><path d="M500 500 L950 -279 L1137 -136 Z"/><path d="M500 500 L1279 50 L1369 267 Z"/></g><g fill="#fff" stroke="#fff" stroke-width="74"><g transform="rotate(-9 500 520)" stroke-linejoin="round" stroke-linecap="round">
+<g id="s"><path d="M285 360 L715 360 L715 690 C715 790 690 850 640 900 L360 900 C310 850 285 790 285 690 Z"/><path d="M165 205 L255 130 L745 130 L835 205 L835 330 L755 390 L245 390 L165 330 Z"/></g></g></g>
+<g transform="rotate(-9 500 520)" stroke="#140e14" stroke-width="24" stroke-linejoin="round" stroke-linecap="round">
+<clipPath id="c"><path d="M285 360 L715 360 L715 690 C715 790 690 850 640 900 L360 900 C310 850 285 790 285 690 Z"/></clipPath>
+<path d="M285 360 L715 360 L715 690 C715 790 690 850 640 900 L360 900 C310 850 285 790 285 690 Z" fill="#d5deea"/>
+<g clip-path="url(#c)"><path d="M640 350 H730 V920 H590 C640 830 645 760 640 690 Z" fill="#9fb0c6" stroke="none"/><path d="M270 745 Q500 825 730 745 M290 825 Q500 900 710 825" fill="none" stroke-width="20"/></g>
+<path d="M285 360 L715 360 L715 690 C715 790 690 850 640 900 L360 900 C310 850 285 790 285 690 Z" fill="none"/>
+<path d="M165 205 L255 130 L745 130 L835 205 L835 330 L755 390 L245 390 L165 330 Z" fill="#d5deea"/>
+<path d="M680 142 L738 142 L823 212 L823 323 L750 378 L680 378 Z" fill="#9fb0c6" stroke="none"/><path d="M210 232 L270 178 L310 178" fill="none" stroke="#ffffff" stroke-width="26"/>
+<path d="M345 135 V385 M675 135 V385" fill="none" stroke-width="18"/>
+<path d="M510 135 L482 195 L530 235 L497 295" fill="none" stroke-width="16"/>
+<circle cx="398" cy="515" r="98" fill="#fff"/><circle cx="606" cy="515" r="98" fill="#fff"/><g stroke="none" fill="#140e14"><circle cx="424" cy="538" r="41"/><circle cx="580" cy="538" r="41"/></g><g stroke="none" fill="#fff"><circle cx="438" cy="523" r="14"/><circle cx="594" cy="523" r="14"/></g>
+<ellipse cx="502" cy="672" rx="42" ry="48" fill="#8d1f2c" stroke-width="18"/></g></svg>
