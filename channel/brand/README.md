@@ -1,10 +1,11 @@
-# Oopsbolt (new channel name, was Faceless Facts)
-Logo: `logo-a.png` (chosen). `logo-b.png` is the other idea. Made by `make_logo.py`.
-Banner: `banner.jpg`, 2560 x 1440, made by `make_banner.sh`. Keep names and faces inside the middle 1546 x 423, phones show only that.
-Line: Why things go wrong
+# Oopsbolt (channel name, was Faceless Facts)
+The channel is about everything, not one niche: food, history, space, animals, the body, inventions. Never build the look, line or About text on one video (the owner said so about the first bridge banner).
+Line: Everything has a strange story
+Logo: `logo.png`. Banner: `banner.jpg`, 2560 x 1440. Both made by `make_banner.sh`. Keep the name inside the middle 1546 x 423, phones show only that.
+Old bolt logo ideas: `logo-a`, `logo-b` (`make_logo.py`).
 
 ## About text
-Why do things go wrong? 🔩
-Oopsbolt tells true stories about bridges, buildings and machines that went "oops", and the clever fix that saved the day.
-Short cartoons. Easy to understand. No boring stuff.
-New videos every week. Subscribe before something else breaks!
+Everything has a strange story. 👀
+Food, history, space, animals, inventions, even your own body. We find the weird true story behind it and turn it into a fun cartoon.
+Easy to understand. Never boring.
+Subscribe and learn something strange today!
