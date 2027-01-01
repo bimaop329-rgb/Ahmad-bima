@@ -11,7 +11,9 @@ Updated 1 Jan 2027.
 | New characters (D-034 to D-036): Tobi v10 in a black hoodie, Max, Mom, Dad with a mustache; real black barbell in the yard | made and sent, see `tests/cast2/`, `tests/maxpick/`, `tests/yard/` |
 | ElevenLabs | key saved in the environment `ahmad-bima`, speech works |
 
-**How we work now (D-042):** no renders. Scene by scene through the script: shot plan with the owner's pictures and `00_BIBLE/movement-guide.md`, the owner says yes, then the next step. Scene 1 is planned: `06_STORYBOARDS/laughed-at/scene-01.md`.
+**Newest (D-045 to D-049):** the opening is new: school, portal, dark arena, he chooses the one fighter who never laughs, one strike, black. The fight comes later (plan in the same file): he wins the first fight, people clap, his power goes, the scary one steps in, Mom saves him. Text `05_SCRIPTS/laughed-at/opening-v2.txt`, made as a test film of 14 s in `tests/laughed-01/` (waits for the owner, P-029). It replaces scene 1 "Don't clap"; the end of the old script (the ring of 38 tons, scenes 10 to 13) still has to be changed to fit, after the owner's yes. Sound is minimal now.
+
+**How we work now (D-042):** no renders except that test. Scene by scene through the script: shot plan with the owner's pictures and `00_BIBLE/movement-guide.md`, the owner says yes, then the next step. Scene 1 is planned: `06_STORYBOARDS/laughed-at/scene-01.md`.
 
 **Waiting for the owner:** yes or no on the plan for scene 1 (P-027), how the power is shown (P-026: six ideas in `06_STORYBOARDS/laughed-at/counter/`; refused so far: weight plates, notebook page, growing arm), the calmer movement (P-028: `tests/moves/` and the newer `tests/moves2/`, rules in `00_BIBLE/study-toi.md`), the narrator, the finished looks (P-025). Dad stays out of the script (D-039).
 

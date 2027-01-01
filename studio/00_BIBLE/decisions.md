@@ -47,6 +47,11 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | D-042 | No scene is rendered yet. We go step by step through the script with the owner's pictures | "dont render any scene yet we will start step by step folowing the scripts with the reference image i sent to you" | 1 Jan 2027 |
 | D-043 | The notebook page and the growing arm are not wanted either; more ideas are needed for how the power is shown | "i dont like the idea brain storm more ideas" | 1 Jan 2027 |
 | D-044 | TOI's way of moving is studied and used for our channel (the method, with our own characters and stories) | "study his animation and movement everything and we will use it for my channel" | 1 Jan 2027 |
+| D-045 | New opening of Laughed At: laughter makes him so strong that he enters another world with a fighting arena; the man with the microphone lets him choose a fighter, a very big muscular man (not a barbell, not Goku); people clap only when he wins, then all his power goes, another fighter comes and his mother saves him | "instead of barbell by his strenth increasing he enters another world which has a arena of fighting and he fights a fighter he choses", "people will only clap when he wins the fight then all his power will go and another fighter comes but the mother saves him" | 1 Jan 2027 |
+| D-046 | Sound is minimal and natural: voice in front, quiet room, only the real sounds the story needs. This wins over `study-sound.md` where they differ | "the background sound is too much and its like a cartoon bro make it minimal" | 1 Jan 2027 |
+| D-047 | The first ten seconds may be rendered as a test; other scenes still wait (D-042) | "lets create first 10 sec of the script and see as a test" | 1 Jan 2027 |
+| D-048 | The arena is the first one, the dark violet hall with the ring of light | "i prefer the first arena you made", "the arena can be dark" | 1 Jan 2027 |
+| D-049 | The opening is only a sneak peek, the fight comes later. The fighter looks scary and wears no shirt. He is not beaten: he lets you be, or Mom comes and saves you. The movement of fights follows the owner's recording of 1 Jan 2027. The owner would like Goku; the studio made an own fighter with that weight (`CHAR_RIVAL_v01`), because Goku belongs to others | "i thought the figth scene will come later just a sneak peak at first", "fighter should look scary and should not make s shirt", "he wont defeat goku goku will just let him be or the body will come ad save him" | 1 Jan 2027 |
 | D-010 | Decisions live in files, with proposed and approved kept apart | "distinguish proposed ideas from approved decisions" | 31 Dec 2026 |
 
 ## PROPOSED, waiting for the owner
@@ -78,6 +83,7 @@ Newest facts win. Never delete a row: mark it REPLACED and add a new one.
 | P-026 | How the power is shown, six new ideas after D-040 and D-043: line of his heart (our pick), what you can lift right now, his three hairs, jar of laughs, faces of everybody who laughed, battery | `06_STORYBOARDS/laughed-at/counter/counter-ideas.jpg`, drawn over a still |
 | P-027 | Shot plan for scene 1 of Laughed At | `06_STORYBOARDS/laughed-at/scene-01.md` |
 | P-028 | Calmer movement after TOI: one pose, one change | `00_BIBLE/study-toi.md`, movement tests `tests/moves/` and `tests/moves2/` |
+| P-029 | The opening in our words and as a test film; the host, the fighter and the school hall | `05_SCRIPTS/laughed-at/opening-v2.txt`, `tests/laughed-01/`; how the fight ends (Mom steps in, he bows to her) |
 
 ## Studio's own working choices (small, can be changed freely)
 | ID | Choice | Why |

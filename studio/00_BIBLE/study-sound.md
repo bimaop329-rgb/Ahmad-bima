@@ -1,5 +1,7 @@
 # How the reference channels sound, and how ours is made
 
+**Newest rule (D-046, 1 Jan 2027), stronger than everything below:** minimal and natural. Voice in front, a quiet real room, at most two or three real sounds in a scene. No whoosh, creak, boing or laugh made in code. People who laugh: real-sounding voices (`tests/laughed-01/fx.py`), about 14 dB under the narrator. Example: `tests/laughed-01/sound.py`.
+
 The owner, 31 Dec 2026: "i dont like the sound as before study the other channels sounds and voice thats the one we will use". Measured on five recordings the owner sent (three of Mikoif, one Goku video, one French video). Numbers are measured, not guessed.
 
 | What | Reference channels | Our first sound (not liked) | Our new sound (`tests/undo/`) |

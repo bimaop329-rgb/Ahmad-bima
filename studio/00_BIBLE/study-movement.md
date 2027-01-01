@@ -29,3 +29,13 @@ const max = actor({ at: [0, 0, 1], ry: 0 }, [
 max(t)      // the pose at time t, for shot(); time in the list = when the new pose has arrived
 ```
 `d` = how long the move takes, `a` = wind-up, `k` = size of the wind-up, `z` = bounce. Run `cling(person, pose)` after posing when hands hold something heavy. `camera(start, moves)` is the locked camera. `gait()` is a walk or run whose feet stay where they land.
+
+
+## Fights (the owner's recording of 1 Jan 2027, 97 s, 1 to 2 frames looked at a second; example: the last shot of `tests/laughed-01/`)
+1. The dangerous one does nothing. He stands, heavy and quiet, for 1.5 to 2 s before every strike.
+2. The strike itself takes 3 to 4 frames over the whole width of the picture. No wind-up in the air, he is suddenly there.
+3. Flat speed lines lie behind him, where he came from, for 4 to 5 frames. Never in front.
+4. The floor shows the weight: dust in a low roll, broken slabs at the feet, small stones that rise fast and then nearly stop in the air.
+5. Then the picture holds for 2 to 3 s. Only stones, dust and a small tremble move. Closer pictures of the same held pose (face, feet, fist) follow.
+6. One strike, one answer. No exchange of fast punches.
+7. A star of light appears only where two bodies meet, for 2 frames.

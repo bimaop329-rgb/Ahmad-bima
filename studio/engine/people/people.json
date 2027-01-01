@@ -1747,5 +1747,111 @@
     "plaster": 1
    }
   }
+ },
+ "CHAR_HOST_v01": {
+  "muscle": 0.42,
+  "weight": 0.52,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.72,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#d98a2b",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "quiff",
+   "hands": 1.36,
+   "toon": {
+    "top": "#7b3fc4",
+    "trousers": "#35285e",
+    "shoe": "#2a2140",
+    "fine": 1,
+    "v2": 1,
+    "open": 1,
+    "button": "#ffd76a",
+    "under": "#ffffff",
+    "head": 1.25
+   },
+   "marks": {
+    "brow": 1.2
+   },
+   "size": 1.04
+  }
+ },
+ "CHAR_RIVAL_v01": {
+  "muscle": 0.42,
+  "weight": 0.52,
+  "height": 0.4,
+  "ideal": 0.8,
+  "gender": 1,
+  "age": 0.72,
+  "race": {
+   "caucasian": 1
+  },
+  "head": [
+   1,
+   1,
+   1
+  ],
+  "shape": {
+   "neck/neck-scale-vert-incr": 0.8,
+   "torso/torso-scale-horiz-decr": 0.7
+  },
+  "wear": {
+   "outfit": "male_casualsuit06",
+   "shoes": "shoes03"
+  },
+  "look": {
+   "ball": 0.182,
+   "skin": "#ffffff",
+   "hair": "#7c1229",
+   "shoe": "#ece7ee",
+   "line": 0.0085,
+   "style": "mane",
+   "hands": 1.55,
+   "toon": {
+    "top": "#ffffff",
+    "trousers": "#2c2748",
+    "shoe": "#1f1a33",
+    "fine": 1,
+    "v2": 1,
+    "jeans": 1,
+    "sneaker": 1,
+    "tee": 1,
+    "bare": 1,
+    "wrap": "#3b2f58",
+    "muscle": 1.5,
+    "head": 1.18,
+    "sole": "#57507a",
+    "wide": 1.12,
+    "arm": 1.8,
+    "vee": 1,
+    "neck": 1.75,
+    "leg": 1.34
+   },
+   "marks": {
+    "brow": 1.9,
+    "scar": 1
+   },
+   "size": 1.62
+  }
  }
 }
