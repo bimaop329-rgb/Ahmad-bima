@@ -1,4 +1,6 @@
 # Where we are (long videos). Read this first in a new chat, keep it current
+
+**NOW (1 Jan 2027, 22:45 UTC): the owner is looking at the pictures of the whole film. Do NOT render the video until the owner gives the go-ahead** ("I'm still looking at the images, bro, till I give you the go ahead to start the video"). Ready for that moment: pictures and movement in `tests/film/s*.js`, times in `timeline.json`, voices (`voice.py`, a few changed lines still to be spoken again, then `timeline.py`), sound of the whole film `tests/film/sound.py`, `clipvoice.py` then `tests/opening/sound.py` and `tests/fight/sound.py`. Places are still being rendered sharp.
 Updated 1 Jan 2027.
 
 **Now:** "What If You Got STRONGER Every Time Someone LAUGHED at You?" The ONE script is `05_SCRIPTS/laughed-at/script.txt` (20 scenes, about 12 min). **Before any scene read `05_SCRIPTS/laughed-at/checklist.md`**: every wish of the owner with its scene, the rules of his power, the open questions, the clues, the state of each place.
