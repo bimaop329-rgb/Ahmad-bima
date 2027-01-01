@@ -22,4 +22,4 @@ if __name__ == '__main__':
     if a.what == 'voices':
         for v in json.loads(call('/v1/voices'))['voices']: print(v['voice_id'], v['name'], {k: x for k, x in (v.get('labels') or {}).items()}, v.get('preview_url'))
     elif a.what == 'say': say(a.rest[0], a.rest[1], a.rest[2], a.model, a.stability, a.style, a.speed)
-    else: n = sum(len(m[1]) + 1 for l in open(a.rest[0]) if (m := re.match(r'[NYMKC]: *(.+)', l))); print(n, 'characters, about', n, 'credits for one full take with the best model')
+    else: n = sum(len(m[1]) + 1 for l in open(a.rest[0]) if (m := re.match(r'[NYMKCA]: *(.+)', l))); print(n, 'characters, about', n, 'credits for one full take with the best model')
