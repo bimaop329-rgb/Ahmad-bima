@@ -14,7 +14,7 @@ for (const x of [330, 2230]) { c.fillStyle = '#c8b38a'; c.strokeStyle = I; c.lin
 band(0, 62, '#b07a45'); c.lineWidth = 5; for (let x = 20; x < W; x += 74) { c.beginPath(); c.moveTo(x, y0(x) + 4); c.lineTo(x, y0(x) + 58); c.stroke(); } band(62, 92, '#8fa3b8');
 const put = (who, x, k, o, s = 7, r = 0) => sticker(s, g => { g.translate(x, y0(x) + 4); g.rotate(tilt(x) + r); g.scale(k, k); person(g, who, o); });
 // people only seen on computers and TV
-[[75, 0, 'shout', 'open', -.08], [335, 1, 'teeth', 'squint', .05], [2215, 4, 'grin', 'happy', -.05], [2455, 8, 'shout', 'wide', .08]].forEach(([x, n, mouth, eyes, r], i) => put(LONDONER(n), x, 335, { hip: [0, .03], lean: r, tilt: -r, feet: { L: [-.16, 0, 0], R: [.16, i % 2 ? -.07 : 0, 0] }, arms: { L: [-.29, -.84, 1], R: [.29, -.86, -1] }, hands: 'open', face: { eyes, mouth, up: 1 } }, 6, r * .6));
+[[62, 0, 'shout', 'open', -.08], [312, 1, 'teeth', 'squint', .05], [2215, 4, 'grin', 'happy', -.05], [2455, 8, 'shout', 'wide', .08]].forEach(([x, n, mouth, eyes, r], i) => put(LONDONER(n), x, 335, { hip: [0, .03], lean: r, tilt: -r, feet: { L: [-.16, 0, 0], R: [.16, i % 2 ? -.07 : 0, 0] }, arms: { L: [-.29, -.84, 1], R: [.29, -.86, -1] }, hands: 'open', face: { eyes, mouth, up: 1 } }, 6, r * .6));
 // heroes, inside the phone part
 put(ENGINEER, 625, 385, { hip: [0, .035], lean: -.06, tilt: .07, feet: { L: [-.16, 0, 0], R: [.16, 0, 0] }, arms: { L: [-.125, -.475, 1], R: [.125, -.475, -1] }, hands: 'grip', prop: q => soup(q, 0, -.49, .35, .7, .4), hat: .03, hatRot: .06, face: { eyes: 'wide', look: [.8, 0], mouth: 'teeth', up: 1.2 } });
 sticker(7, g => { const x = 1948; g.translate(x, y0(x) + 4); g.rotate(-.07); g.scale(225, 225); penguin(g, { step: .6, flap: .2, look: -1 }); });
