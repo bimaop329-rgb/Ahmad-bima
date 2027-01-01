@@ -2,7 +2,7 @@
 import * as T from 'three'; import { SUN, cel3, inker, cleaner, flat2d } from './ink.js'; import { TOON } from './people/toonbody.js'; import { place } from './rig2d.js'; import { loadPerson } from './people/people.js';
 export { T, cel3, SUN, loadPerson, inker };
 await new FontFace('Poppins', 'url(/engine/Poppins-Bold.ttf)', { weight: '700' }).load().then(f => document.fonts.add(f));
-export const W = 1920, H = 1080, canvas = document.getElementById('c'), out = canvas.getContext('2d'), SS = 1.5;
+export const W = 1920, H = 1080, canvas = document.getElementById('c'), out = canvas.getContext('2d'), SS = globalThis.TALL ? 16 / 9 : 1.5;
 export const R = new T.WebGLRenderer({ alpha: true, preserveDrawingBuffer: true, premultipliedAlpha: true }); R.setSize(W * SS, H * SS, false); R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap;
 export const S = new T.Scene(), cam = new T.PerspectiveCamera(30, W / H, .1, 200), key = new T.DirectionalLight('#fff', 1); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.normalBias = .02; key.shadow.bias = -.0005; S.add(key, key.target); const INK = inker(W * SS, H * SS, 1); INK.mat.uniforms.lw.value = 2.5; let CLEAN = null, INK2;
 // the clean look (stick-men films): sharp soft-lit rooms, thick lines only on people, no grain, no dark corners, no blur
