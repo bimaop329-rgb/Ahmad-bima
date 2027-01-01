@@ -100,6 +100,14 @@ VIO = ['#b48cf0', '#9a6be0', '#d6b8ff']; GR1 = ['#6fbf4a', '#4f9f3f', '#8fd45c']
 FG = ['#2f7d34', '#46993a', '#66b445']; bush([((-5.4, -.42, .28), .42), ((-6.2, -.35, .3), .48), ((-7.1, -.4, .3), .5)], .11, 2300, FG, L, core=hedge); bush([((-1.15, 2.6, .35), .5), ((-1.1, 3.6, .3), .45), ((-1.2, 5.9, .45), .6)], .11, 2200, FG, L, core=hedge)
 for (cx, cy, cz, r) in ((-5.4, -.42, .28, .42), (-6.2, -.35, .3, .48), (-1.15, 2.6, .35, .5), (-1.1, 3.6, .3, .45)): p, d = shell((cx, cy, cz), r * 1.04, 420); k = (d[:, 2] > -.1); flowers(p[k][:110], d[k][:110], .05, ['#fff4fb', '#ffc4dd', '#ff86b7'] if cx < -3 else VIO, LF)
 t = np.linspace(0, 1, 60); vine = np.stack([HX1 + .08 + .1 * np.sin(t * 9), .1 + .06 * np.cos(t * 11), .1 + 2.75 * t], 1); tube(vine, .022, bark, 7); pv = np.repeat(vine, 26, 0) + G.normal(size=(1560, 3)) * [.13, .11, .06]; nv = pv - np.repeat(vine, 26, 0) + [0, -.05, 0]; leaves(pv, nv, .085, FG, L); flowers(pv[::7] + nv[::7] * .3, nv[::7] + [0, -.08, 0], .055, ['#ff5f9e', '#ff9cc4', '#ffe0ee'], LF); pr = np.stack([G.uniform(HX1 - 2.4, HX1 + .3, 900), G.normal(0, .08, 900) - .02, 2.86 + G.normal(0, .09, 900)], 1); nr = np.tile([0, -1., .3], (900, 1)); leaves(pr, nr, .085, FG, L); flowers(pr[::6] + [0, -.08, 0], nr[::6] + G.normal(size=(150, 3)) * .3, .055, ['#ff5f9e', '#ff9cc4', '#ffe0ee'], LF)
+# ---- the flower bed he falls into, behind the barbell
+BED = (1.85, 1.62, .78, .40); soil = plain('soil', '#6b4128', .95, .1, .2); _ring = [(BED[0] + BED[2] * 1.06 * math.cos(TAU * i / 40), BED[1] + BED[3] * 1.10 * math.sin(TAU * i / 40)) for i in range(40)]
+mesh([(x, y, .035) for x, y in _ring] + [(BED[0], BED[1], .09)], [(i, (i + 1) % 40, 40) for i in range(40)], soil, True)
+for i in range(22): a = TAU * i / 22; rock(BED[0] + BED[2] * 1.14 * math.cos(a), BED[1] + BED[3] * 1.22 * math.sin(a), .03, .062, fst, i + 60, .7)
+_q = G.random((150, 2)); _r = np.sqrt(_q[:, 0]) * .96; _P = np.stack([BED[0] + BED[2] * _r * np.cos(TAU * _q[:, 1]), BED[1] + BED[3] * _r * np.sin(TAU * _q[:, 1]), np.full(150, .08)], 1)
+_L = np.repeat(_P, 14, 0) + G.normal(size=(2100, 3)) * [.05, .05, .045] + [0, 0, .05]; leaves(_L, np.tile([0, -.3, 1.], (2100, 1)) + G.normal(size=(2100, 3)) * .5, .075, FG, L)
+_H = _P + np.stack([np.zeros(150), np.zeros(150), .12 + .12 * G.random(150)], 1)
+for k, c in enumerate((VIO, ['#ff5f9e', '#ff9cc4', '#ffe0ee'], ['#ffb03a', '#ffd76a'], ['#ffffff', '#fff4fb'])): flowers(_H[k::4], np.tile([0, -.55, .8], (len(_H[k::4]), 1)) + G.normal(size=(len(_H[k::4]), 3)) * .3, .062, c, LF)
 # ---- the big tree, with a swing
 TX, TY = 4.3, 2.4; tips = []
 def branch(p, d, l, r, k):
