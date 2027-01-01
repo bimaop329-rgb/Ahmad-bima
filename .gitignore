@@ -12,3 +12,4 @@ studio/tests/**/*.mp4
 # keys: never in the repository
 .env
 .env.*
+system/dashboard.html

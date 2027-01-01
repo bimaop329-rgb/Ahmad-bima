@@ -27,3 +27,6 @@ Lessons: VoiceDesign does not obey "deep" (it gave about 200 Hz), so measure it.
 ### The narrator now: energetic
 `energetic-reference.mp3` is the voice itself (made up, no real person). `qwen_story.py` reads any text in it with the model Base: give it the reference and its exact words, 2 takes of every part, keep the take that is closest to the reference and has every word right.
 Then `videos/wobbly-bridge/join_voice.py`: pace about 190 words a minute, no pause over about 0.4 s except on purpose, beat words about 0.95 s apart, even loudness, a little warmth. Measured beside the owner's favourite viral Short (roof): pace 189 and 204, pitch 207 and 194 Hz, same ups and downs.
+
+### For every new video (1 Jan 2027)
+`say.py parts.json` reads the script in the narrator's voice and checks the words; `join.py voice-plan.json audio/vo.wav` sets pace, pauses, slow beat words and the clear sound. Tested: the same takes give exactly the sound of the bridge Short. `qwen_story.py` and `qwen_finish.py` are the older steps they come from.

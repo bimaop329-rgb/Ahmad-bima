@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Oopsbolt studio board</title>
+<meta name="claude:search" content="Progress board of a small cartoon studio. It shows every Short and long film as a card with a twelve-step progress bar, what comes next, open questions for the owner and the latest lessons. A production tracker or dashboard to read.">
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#1d1a24;--dim:#655f70;--line:#ddd6c8;--go:#1f6f5c;--sun:#ffc928;--off:#e4ddcf;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17151d;--card:#211e29;--ink:#f3efe6;--dim:#aaa3b6;--line:#37323f;--go:#58c2a5;--sun:#ffd24d;--off:#3a3544;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#17151d;--card:#211e29;--ink:#f3efe6;--dim:#aaa3b6;--line:#37323f;--go:#58c2a5;--sun:#ffd24d;--off:#3a3544;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 ui-rounded,"SF Pro Rounded","Nunito",system-ui,sans-serif;overflow-x:clip}
+.top{display:block;width:100%;height:clamp(110px,19vw,250px);object-fit:cover}main{max-width:1040px;margin:0 auto;padding:26px 22px 70px}h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 6px;letter-spacing:-.02em}header p{margin:0;color:var(--dim)}
+h2{font-size:21px;margin:40px 0 12px}h3{font-size:19px;line-height:1.25;margin:6px 0 14px;text-wrap:balance}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}article.waiting{border:2px solid var(--sun)}article p{margin:6px 0 0}.k{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--dim);margin:0}.k em{font-style:normal;font-weight:600;color:var(--ink)}
+.bar{display:flex;gap:3px;align-items:flex-end}.bar i{flex:1;height:9px;border-radius:3px;background:var(--off)}.bar .gate{height:15px}.bar .on{background:var(--go)}.bar .now{background:var(--sun)}.s{font-size:14px;color:var(--dim)}
+.key{font-size:14px;color:var(--dim);margin:14px 0 0}ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}li{padding:13px 0;border-bottom:1px solid var(--line)}li p{margin:0;max-width:70ch}small{display:block;font-size:14px;color:var(--dim);margin-top:3px;max-width:75ch}
+</style></head><body><img class="top" alt="The Oopsbolt banner: cartoon characters playing on the big name" src="{{BANNER}}"><main>
+<header><h1>Oopsbolt studio</h1><p>Shorts and long videos in one place. State of {{DATE}}.</p></header>
+{{VIDEOS}}
+<p class="key">Green: done. Yellow: now. The tall steps are the ones where nothing goes on without your yes.</p>
+<section><h2>Questions for you</h2><ul>{{QUESTIONS}}</ul></section>
+<section><h2>What we learned last</h2><ul>{{LESSONS}}</ul></section>
+</main></body></html>

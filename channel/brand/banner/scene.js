@@ -1,7 +1,7 @@
 // Oopsbolt banner (2560 x 1440, painted at double size) and logo. Stills 0, 1, 2 are three parts of the banner, 3 is the logo.
 // On computers only the strip y 508 to 932 is seen, on phones only its middle 1546: faces and name stay inside. No place or line from one single video.
 import { out, hash, strokes, clouds, crown } from '/engine/short/core.js';
-import { KING, CHEF, PIRATE, CAVEMAN, SCIENTIST, VIKING, PHARAOH, ASTRO, GRANDMA, GIRL } from '/cast2.js';
+import { KING, CHEF, PIRATE, CAVEMAN, SCIENTIST, VIKING, PHARAOH, ASTRO, GRANDMA, GIRL } from '/engine/short/cast2.js';
 import { person, HEAD, hand } from '/engine/short/hero.js';
 const W = 2560, H = 1440, SS = 2, I = '#140e14'; await document.fonts.load('700 200px Poppins');
 const EYE = HEAD.y + .004, sheet = (w, h) => { const k = document.createElement('canvas'); k.width = w; k.height = h; return [k, k.getContext('2d')]; };

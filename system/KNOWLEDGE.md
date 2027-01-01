@@ -1,0 +1,77 @@
+# Knowledge base
+What exists and where. Look here before you build or study anything. Statuses: **APPROVED** by the owner, **DEVELOPING**, **IDEA** (not chosen), **REPLACED**.
+
+## The channel
+Oopsbolt. Line: "Everything has a strange story". Logo, banner, About text: `channel/brand/` (the owner loves them, 1 Jan 2027). Shorts: true strange stories told as cartoons. Long videos: "What if" stories with one hero.
+
+## Ideas for Shorts
+| Idea | Object, failures, hidden answer, kitchen picture | Status |
+|---|---|---|
+| The First Zipper Kept Opening by Itself | zipper; little hooks jam; the one called "security" pops open and comes off before washing; teeth with tiny cups; a stack of spoons | DEVELOPING: 11 s made, `videos/zipper/`. Check facts (Sundback, Judson) before the script |
+| Heat Melted Everything He Made. Then Heat Saved It | lump of rubber; goods melt in summer; mailbags melt too and he goes to prison for debts; rubber with sulfur on a hot stove; raw egg gets firm | IDEA |
+| This Train Was So Fast, Tunnels Went BOOM | nose of a Japanese bullet train; the arm on the roof screams; tunnels still boom; a kingfisher's beak; cork into a bottle | IDEA |
+| They Invented the Can and Forgot the Opener | tin can; hammer and chisel, bayonets; an opener so dangerous that the shop opens it; a small wheel that rolls round the edge; pizza cutter | IDEA |
+| They Built a Footbridge That Couldn't Handle Feet | bridge; soup | MADE, `videos/wobbly-bridge/`, ready to post |
+| Scene 1 of "Laughed At" as an upright Short | the owner's wish (D-062) | waits for the film; `TALL=1` |
+| Six true stories: lost suitcase, the 7-day week, airplane food, London's smell, lifts, the object nobody invented | `channel/long-form-plan.md` (on hold as long videos, so their stories are free) | IDEA, ask the owner |
+
+## Ideas for long videos
+All in `studio/04_STORY_IDEAS/ideas.md` (IDEA_001 to IDEA_016). DEVELOPING: IDEA_012 "Laughed At". Short tests made: IDEA_010 sumo, IDEA_011 One Undo a Day, IDEA_007 night train. The others are IDEA. What gets clicked at the reference channel (`study-toi.md`): a family secret that makes you strong, secretly the strongest, choosing a power with a number, understanding what others cannot, a city where something normal is forbidden.
+
+## Scripts
+| Script | Where | Status |
+|---|---|---|
+| Laughed At (20 scenes, about 15.5 min) | `studio/05_SCRIPTS/laughed-at/script.txt` with `wishes.md` | APPROVED, later wishes built in, pictures wait for the owner |
+| Night train, sumo, One Undo a Day | `studio/04_STORY_IDEAS/IDEA_*.md` | tests |
+| Bridge, elevator rope, fries, wrinkly fingers, washing clothes | `videos/<name>/script.json` | made |
+| Why He Cut the Rope, 15 parts | `videos/cut-the-rope/script.md` | REPLACED by `videos/elevator-rope/` |
+
+## People
+| Who | Where | Use |
+|---|---|---|
+| Hero Tobi `CHAR_TOBI_v12` | `studio/engine/people/`, sheets in `01_CHARACTERS/CHAR_TOBI/` | long, APPROVED |
+| Max, Mom, Dad, the six fighters, host, friends, crowds | `people.json`, `gear.js` (costumes), register `studio/assets.csv` | long |
+| King, chef, pirate, caveman, scientist, viking, pharaoh, astronaut, grandma, girl | `studio/engine/short/cast2.js` | Shorts and brand, loved by the owner |
+| Engineer, 12 Londoners, Otis, axe man, Victorians, penguin, hen | `studio/engine/short/cast.js` | Shorts |
+| How to draw a new one | `studio/engine/short/hero.js`: coat, sleeve, leg, boot, hat, beard, cloth painters `wool denim linen knit plaid stripe leather brocade` | Shorts |
+
+## Places
+Long, in Blender (`studio/sets3d/`, read its README): house (bedroom, kitchen), yard, school hall, stairs, street, bus, market, bath, bakery, doctor, fair, circus tent, nursery, hospital ward, arena; breaking floors `floorbreak.py`, `stonebreak.py`; tools `kit.py`, `rooms.py`, light `finish.py`, `calm.py`. Older live sets: `studio/02_ENVIRONMENTS/library.md`.
+Shorts: painters in `short/core.js` (`blocks` stone, `boards` wood, `age` cracks, `clouds`, `crown` trees), ready sky, ground and five lights in `short/stage.js` (`day golden grey night lamp`), the bridge and London in `videos/wobbly-bridge/film2/world.js`, lift shaft in `videos/elevator-rope/film/`.
+
+## Voices and sound
+Narrator `6-new-energetic`: `channel/voices/` (`say.py` reads any text, `join.py` joins and clears; the sound of the bridge Short comes out the same, sample for sample). All old voices stay saved there.
+Real sounds, CC0, with sources: `studio/sounds/real/` (90 files: crowds, cheers, gasps, laughs, doors, steps, water, animals, hits) and `videos/wobbly-bridge/audio/laughs/`. Made sounds and light music: `studio/engine/soundkit.py`. Whole mix of a film: `studio/tests/film/sound.py`.
+
+## Movement, effects, camera
+| Need | Use |
+|---|---|
+| pose and change, lips, eyes | long `studio/engine/acting.js` (`actor`, `lips`, `mouth`), Shorts `pose()` in `stage.js` |
+| real human movement | `studio/engine/mocap/` |
+| living crowds | `stadium.js`, `audience.js`, `fans.js`; Shorts `crowd()` in `core.js` |
+| hits, spikes, dust, stones | `impact.js`, `smoke.js`; Shorts `dustIn()` |
+| people inside Blender places | `plate.js` |
+| camera of a Short | `shot()` and `film()` in `stage.js`: swing in, creep, swing out, blur |
+| the power watch | `watch.js` |
+| things held in a fist or on an open hand (long) | `grip()`, `palm()` in `studio/tests/film/kit.js` |
+| a realistic elephant | `studio/sets3d/elephant.py`, `studio/tests/film/beasts.js` |
+
+## References (method only, never their people, drawings, jokes or scripts)
+| Reference | Teaches | Our study |
+|---|---|---|
+| TOI, speed video and others | pose, hold, one change a shot; camera still; titles and thumbnails | `study-toi.md` |
+| Miko / Mikoif: impostor, curse, strength | human movement, crowds, rich places, humans with a stick-man hero | `study-movement.md`, `visual-style.md` |
+| Two stick-man videos (Goku, choose your speed) | stories with a rule, a counter and a limit | `study-stickman.md` |
+| The owner's fight recording | white effects, real contact, breaking floor | `study-movement.md`, rules 8 to 16 |
+| Eight pictures with the "visual quality upgrade" | light, surfaces, depth, measured | `visual-spec.md` |
+| HazesClips, airport roof Short | story with a rival, growing danger, one flying camera | below |
+| Paper-armour Short | flat people in a painted 3D place, whip pans, parts that fly together | `videos/wobbly-bridge/README.md` |
+| Fly Clips, nine Shorts | the six story rules | `channel/shorts-guide.md` |
+
+**What the roof Short does** (studied 31 Dec 2026): a strange first line; a proud rival while everybody laughs at the hero; you see the danger grow step by step; one simple picture for the science; the camera flies from a face to the whole city; the first insult comes back as the last line. Mechanical stories with a person got millions of views, plain "how it works" videos 1,000 to 2,000. Voice measured: 204 words a minute, 194 Hz.
+
+## Best examples of our own work
+Shorts: `videos/wobbly-bridge/` (everything), brand pictures `channel/brand/banner/`. Long: `studio/tests/film/` (pictures), `studio/tests/opening/` (film scene with sound), `studio/tests/fight/` (fight). **Do not build on** `videos/portal-test/`, `videos/style-test/`, `videos/wobbly-bridge/film/` (old look).
+
+## Skills
+`original-animated-universe-studio`: the owner's rulebook for long stories. The other 15 in `.claude/skills/` are styles of a free kit (MIT); use one only when the owner asks for that style.
