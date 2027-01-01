@@ -1,26 +1,32 @@
-# Faceless YouTube channel
+# Oopsbolt: cartoon Shorts and long "What if" films
 
-**New chat? Read `studio/STATUS.md` first (long videos): what is done, what the owner decided, what is next. Do not ask the owner for what stands there. Update it when something changes.**
+**Every chat starts with `system/README.md`** (one page: how we work, who does what, where everything is). Then `python3 system/studio.py status`.
 
-Videos are made with the skills in `animation-skills/` (third-party, MIT), linked into `.claude/skills/`.
+| You make | Read next |
+|---|---|
+| A long video | `studio/STATUS.md` (newest state, what the owner decided, what is next), the film's `wishes.md` and `checklist.md` beside its script, `studio/README.md` |
+| A Short | `channel/shorts-guide.md` step by step, `channel/shorts-log.csv`, `system/PIPELINE.md` ("A Short, step by step") |
+| Both | `system/RULES.md`, last rows of `system/LESSONS.md`; before showing anything `system/QUALITY.md` |
 
-## Cloud sessions
-- Run `./setup-cloud.sh` once per new container, not `animation-skills/kit/setup.sh` (its download hosts are blocked).
-- Before rendering: `export HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium GL=swiftshader`
-- Put each video in `videos/<name>/`. Commit its source; rendered mp4s are gitignored, so send them to the user.
-- Never set `ctx.filter = 'blur(..)'` around a whole scene in stick-figure shots: there is no GPU, and it takes 12 s a frame. Use `blurLayer(ctx, px, c => {...})` from `web/lib.js` (our addition to the kit).
-- `make.sh` counts scenes by lines containing `SHOTS.push` in `web/shots.js`. Scenes added through a helper need that text in a comment on their line, or they are silently not rendered. Check that `seg/` holds every shot.
-- `videos/grandma-hands` is the quality bar for new videos: cartoon cast (`web/toon.js`) on real 3D sets rendered once in Blender (`sets3d/sets.py`, plates in `web/plates/`, no need to re-render unless a set changes).
-- Blender for sets: `python3 -m venv <scratch>/bl && <scratch>/bl/bin/pip install bpy==5.2.6` (about 400 MB, keep it out of the repo). CPU only: 0.5 to 5 min a plate, so preview at scale 0.3 first.
-- Never show a single bare 3D finger on its own: show neighbouring fingers or a whole hand.
-- Final sound: use `alimiter` at 192 kHz plus `lowpass=f=15000` (see `videos/crispy-fries/youtube.md`). A plain limiter leaves crunch sounds peaking above 0 dBFS after AAC, which distorts.
-- Long-form story videos live in `studio/`: read `studio/README.md` and `studio/00_BIBLE/decisions.md` first. Build on `studio/engine/`, never on the old tests `videos/portal-test/` and `videos/style-test/` (the second was rejected as too colourful and childish).
-- Long-form videos are "What if" videos in the look of `studio/tests/night-train/` (the owner: "this is the exact animation i want"): `studio/engine/stage3.js` + `people/` for cel-shaded 3D humans, a flat stick-man hero, ink lines. `film.js` is the older, softer look. New people: see `studio/engine/people/README.md`.
-- Two kinds of long video (the owner, 31 Dec 2026): humans plus the stick-man hero, or stick men only. For the second kind read `studio/00_BIBLE/study-stickman.md` first; best example `studio/tests/undo/`. Look (the owner: everything like the reference channels, never "filmed with a old camera"): `LOOK.clean = 1`, hero `CHAR_TOBI_v08` (three hair strands, black T-shirt; see `00_BIBLE/protagonist.md`), cartoon bodies `people/toonbody.js`, movement `engine/life.js`; rules at the top of `00_BIBLE/visual-style.md`. Sound in both: `studio/00_BIBLE/study-sound.md` (the owner rejected the old, nearly empty sound; stock voices only).
-- Movement comes from real recordings in `studio/engine/mocap/` (read its README) for everybody, the hero too; `moves.js` only adds smoke, hits and gestures. Newest and best example: `studio/tests/sumo/` (hands that touch, faces, whip pans, `smoke.js`, audience `fans.js`, one `cues.json` for picture and sound); outdoors: `studio/tests/station/`. A cut every 1 to 2 s, every action on its word. Thumbnails: `studio/tests/thumb/`. The owner works on an iPad.
-- For any long-form story work use the skill `original-animated-universe-studio` (the owner's rulebook). Only the owner's own words make something APPROVED. Run `python3 studio/check.py` before committing changes in `studio/`.
-- Newest movement rule (the owner, 31 Dec 2026: "drastically improve movement"): read `studio/00_BIBLE/study-movement.md`. Hold a pose, snap the whole body to the next on the word (`engine/acting.js`), camera still. Best example: `studio/tests/barbell/` (crowd: `engine/audience.js`). This wins over the older movement lines above for stick-men videos.
-- Newest visual standard (the owner's "VISUAL QUALITY UPGRADE" document, 31 Dec 2026): read `studio/00_BIBLE/visual-spec.md`. Places are built and rendered in Blender (`studio/sets3d/`, `kit.py` + one file a place, 4 to 5 min a camera on CPU), flat outlined people are drawn inside them live (`studio/engine/plate.js`: depth, shadows on the place, wind). Proof: `studio/tests/yard/`; hero `CHAR_TOBI_v09`, model sheet `studio/tests/sheet/`. The owner approved the style and Tobi v09 (D-030, D-031). Newest clothes: `CHAR_TOBI_v12`, black hoodie after the owner's outfit guide with cords and hood that swing (D-063), jeans, red trainers, no stars; family in `studio/tests/cast2/`; weights are real black barbells (D-036); the weight bar `counter.js` was refused (D-040). Movement: the owner's `studio/00_BIBLE/movement-guide.md` is the rule (D-041), with `study-toi.md` (D-044): one pose a shot, one change, `actor(.., { calm: 1 })`, examples `studio/tests/moves/` and, newer, `studio/tests/moves2/` (shot tricks). Way of working (D-050): one scene at a time, rendered, liked by the owner, then the next, joined at the end. Newest example for everything: `studio/tests/opening/` (film scene of 47 s, one `cues.json` for picture and sound; living crowd `engine/stadium.js`, two lights of one place with `mate` in `plate.js`, costumes `engine/people/gear.js`: every side character needs a strong own style, D-054), places `sets3d/schoolhall.py` and `arena.py`, scary fighter `CHAR_RIVAL_v01` (bare chest, `glare` eyes), fight rules at the end of `study-movement.md`. Who talks moves his mouth: `lips()` in `acting.js`, not the narrator (D-062). Upright version of a wide film for Shorts: `TALL=1 node studio/engine/render.js ...`, with `window.cropAt(t)` in the scene saying where to look. Things that break are built in Blender, not drawn (`sets3d/floorbreak.py`). Newest for fights: `studio/tests/fight/` with `engine/impact.js` (white effects, `flash` = black and white after effect, only on Grave's first blow) and `sets3d/stonebreak.py`; rules 8 to 14 at the end of `study-movement.md` (D-065 to D-067: emotion in every shot, who is hit looks hurt, real contact). Sound is minimal and natural (D-046): no whooshes, no cartoon noises. The film is ONE script, `studio/05_SCRIPTS/laughed-at/script.txt`, 20 scenes; read `wishes.md` (every wish of the owner in one list, check each picture against it) and `checklist.md` beside it before any scene (every wish of the owner, the rules, the open questions). Change in the script ONLY what the owner says, show own ideas as proposals first (D-058). The owner sent reference pictures for most scenes (`pictures.txt`, D-032); the finished family looks (P-025) wait for a yes. Still plates only: use `cam({ zoom, pan })`, not `move`.
-- Newest way of working (D-070, 1 Jan 2027): first a finished picture of every shot of the whole film, in `studio/tests/film/`, then the animation. Show a scene's pictures only when its places are rendered sharp.
+## The ten rules that must never break
+1. Only the owner's own words approve. Gates: idea, script, first 15 s (Short) or pictures of the whole film (long). **No film is rendered before the owner says to start the video.**
+2. Do not ask the owner for what stands in these files. Change in a script only what the owner says.
+3. A wish the owner said once is written down the same hour: `wishes.md` of the film, or `system/RULES.md` when it counts for everything.
+4. Approved and old things are kept: never delete an idea, a voice or a decision. Conflicts go to `system/OPEN.md`, never chosen silently.
+5. Look at pictures large before sending. Hands hold, nobody inside furniture, everybody has legs, the hero is clear.
+6. The voice is clear and full, people's sounds are real recordings, the rest is quiet.
+7. No arrows, nothing unnecessary, not over-animated. Own characters and stories only.
+8. Free tools only. Nothing that needs a computer: the owner works on an iPad. Simple, short English.
+9. Reuse first (`system/KNOWLEDGE.md`). Do not analyse a reference again that a study already measured.
+10. This repository is public: no keys, no private things, no other people's pictures.
 
-- **Shorts:** follow `channel/shorts-guide.md` (the owner's rules) step by step for every Short: 5 ideas, wait; script with its check, wait for the OK; first 15 s, show; then finish and add a row to `channel/shorts-log.csv`.
+## Specialists
+Nine in `.claude/agents/`: creative-director, scriptwriter, storyboard-artist, animator-3d, vfx-artist, cinematographer, sound-designer, quality-control, production-manager. Normally the chat itself reads the file and works as that specialist. Start one as a separate helper only for work that stands on its own (quality-control is the best case); every helper costs the owner's usage.
+
+## Container
+- Once: `./setup-cloud.sh`. Before rendering: `export HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium GL=swiftshader NODE_PATH=$PWD/animation-skills/kit/node_modules`
+- mp4 and wav are not in the repository: send them to the owner. More technique: `system/RULES.md` part T.
+- Before every commit: `python3 studio/check.py` and `python3 system/studio.py check`. Both chats push to the same branch: fetch, rebase, push, never by force.
+
+## Long videos: newest technical state
+Places are rendered in Blender (`studio/sets3d/`), flat outlined people are drawn live inside them (`studio/engine/plate.js`). Pictures of the film: `studio/tests/film/`. Best film scene with sound: `studio/tests/opening/`. Fights: `studio/tests/fight/`, `engine/impact.js`. Movement: `studio/00_BIBLE/movement-guide.md`, `study-toi.md`, `engine/acting.js` (`{ calm: 1 }`, `lips()`). Hero `CHAR_TOBI_v12`. Real human movement: `studio/engine/mocap/`. Crowds: `engine/stadium.js`, `engine/audience.js`. Costumes: `engine/people/gear.js`. Never build on `videos/portal-test/` or `videos/style-test/`. The longer old version of this file with its history: `system/archive/CLAUDE-before-2027-01-01.md`.

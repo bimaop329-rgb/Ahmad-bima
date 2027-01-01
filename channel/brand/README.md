@@ -11,4 +11,4 @@ Easy to understand. Never boring.
 Subscribe and learn something strange today!
 
 ## The look
-The name is big and a mixed cast plays on it: sitting, hanging, sliding off. Ten characters in `banner/cast2.js` (king, chef, pirate, caveman, scientist, viking, pharaoh, astronaut, grandma, girl), none from a single video; they can be used in Shorts too. The logo is the caveman looking out of a yellow O. No penguin (the owner asked to remove it).
+The name is big and a mixed cast plays on it: sitting, hanging, sliding off. Ten characters in `studio/engine/short/cast2.js` (king, chef, pirate, caveman, scientist, viking, pharaoh, astronaut, grandma, girl), none from a single video; they can be used in Shorts too. The logo is the caveman looking out of a yellow O. No penguin (the owner asked to remove it).

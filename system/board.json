@@ -1,0 +1,23 @@
+{
+ "stages": ["idea", "script", "storyboard", "breakdown", "assets", "places", "animation", "effects", "sound", "render", "qc", "final"],
+ "gates": {
+  "short": {"idea": "the owner picks an idea", "script": "the owner says yes to the script", "animation": "the owner has seen the first 15 seconds", "final": "the owner has posted it"},
+  "long": {"idea": "the owner picks the idea", "script": "the owner says yes to the script", "assets": "the owner says yes to the main characters", "places": "the owner says 'start the video' after seeing the pictures of the whole film", "final": "the owner has posted it"}
+ },
+ "productions": [
+  {"id": "wobbly-bridge", "format": "short", "title": "They Built a Footbridge That Couldn't Handle Feet", "folder": "videos/wobbly-bridge", "stage": "final", "state": "waiting", "next": "Post it. Two days later: views and the other numbers",
+   "approvals": {"idea": ["i want the bridge script", "2027-01-01"], "script": ["i want the bridge script", "2027-01-01"], "animation": ["Bro, I think everything is good. It's only that the laugh is somehow", "2027-01-01"]}},
+  {"id": "laughed-at", "format": "long", "title": "What If You Got STRONGER Every Time Someone LAUGHED at You?", "folder": "studio/tests/film", "stage": "places", "state": "working", "next": "All your picture wishes are built in. You get the new pictures from the long-video chat, then you say: start the video",
+   "approvals": {"idea": ["keep it like that", "2026-12-31"], "script": ["No problem, bro. [...] This is okay", "2027-01-01"], "assets": ["yes the hoodie is good", "2027-01-01"]}},
+  {"id": "zipper", "format": "short", "title": "The First Zipper Kept Opening by Itself", "folder": "videos/zipper", "stage": "script", "state": "on_hold", "next": "11 second try-out made. Full script only if the owner picks it",
+   "approvals": {}},
+  {"id": "opening-short", "format": "short", "title": "Scene 1 of Laughed At as an upright Short", "folder": "studio/tests/opening", "stage": "idea", "state": "on_hold", "next": "After the film: render with TALL=1",
+   "approvals": {"idea": ["I would like to post this like maybe as a short", "2027-01-01"]}},
+  {"id": "elevator-rope", "format": "short", "title": "Why He Cut His Own Elevator Rope", "folder": "videos/elevator-rope", "stage": "final", "state": "done", "next": "Finished 31 Dec, old look. The owner wanted better quality afterwards. Not known whether it was posted",
+   "approvals": {}},
+  {"id": "crispy-fries", "format": "short", "title": "Crispy fries", "folder": "videos/crispy-fries", "stage": "final", "state": "done", "next": "Posted. No numbers in the log",
+   "approvals": {}},
+  {"id": "washing-clothes", "format": "short", "title": "Wrinkly fingers from washing", "folder": "videos/washing-clothes", "stage": "final", "state": "done", "next": "Posted. No numbers in the log",
+   "approvals": {"final": ["i have posted the video", "2026-12-29"]}}
+ ]
+}

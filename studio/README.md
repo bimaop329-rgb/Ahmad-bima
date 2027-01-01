@@ -1,5 +1,5 @@
 # The studio
-Home of the long-form animated story channel: one recurring boy, a new complete story in every video. **Start here.**
+Home of the long-form animated story channel: one recurring boy, a new complete story in every video. **Start here.** (Shared rules of both chats: `system/README.md`.)
 
 | Looking for | Go to |
 |---|---|

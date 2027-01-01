@@ -1,0 +1,26 @@
+# What we learned (newest at the bottom; add rows, never delete)
+Read the last rows before starting. Columns: where it happened, what was weak and who saw it, what fixed it, what we do from now on.
+
+| Date | Video | Weak | Fix | From now on |
+|---|---|---|---|---|
+| 31 Dec | style test (long) | too colourful, childish (owner) | new look after the references | A13 |
+| 31 Dec | sumo (long) | too many sounds and effects at once (owner) | calmer mix | A42, effects only on the biggest hits |
+| 31 Dec | One Undo a Day | "as if it was filmed with a old camera", floating movement (owner) | no grain, pose and hold | A11, A30 |
+| 31 Dec | elevator Short | flat, movement and quality not liked (owner) | new people with cloth, painted 3D world, `engine/short/` | S4 |
+| 1 Jan | opening (long) | still crowd, cartoon portal, fighters like normal people (owner) | `stadium.js`, black space, costumes | A17, D-051, L5 |
+| 1 Jan | fight | thin lines and stars, bent wrist, surprised face, too fast (owner) | white effects, `land()`, pain, holds | L7, A31, A33 |
+| 1 Jan | bridge Short | arrows and extra items (owner) | taken out | A14 |
+| 1 Jan | bridge Short | "left, right" too fast (owner) | 0.95 s apart | S5, `beats` in the voice plan |
+| 1 Jan | bridge Short | the voice is the problem (owner and a viewer) | new made-up narrator | S6 |
+| 1 Jan | bridge Short | the laugh sounds like a radio (owner) | real CC0 recordings | A41 |
+| 1 Jan | bridge Short | the voice sounds like a radio (owner) | missing highs built, no smear, light squeeze | A40, `join.py`, highs test in `check_short.py` |
+| 1 Jan | bridge thumbnail | too crowded (owner) | one giant face, four words | S7 |
+| 1 Jan | banner | built on one video, one niche, weak quality (owner) | ten characters of every kind, painted at double size | A50 |
+| 1 Jan | Laughed At pictures | red plates came back after a correction (owner) | one list of all wishes, `wishes.md` | A8, L9 |
+| 1 Jan | Laughed At pictures | floating bowl, banana, microphone; people inside chair, table, floor; no legs; face black; pink hero; cartoony elephant (owner) | `grip()` and `palm()` in `studio/tests/film/kit.js`, legs on crowds, a real elephant mesh, water instead of paint | A15, A16, section 2 and 3 of `QUALITY.md` |
+| 1 Jan | Laughed At | video render started before the owner had finished looking (owner stopped it) | render stopped | L8, GATE "pictures" in `studio.py` |
+| 1 Jan | check_short.py | the first limit let the old radio voice pass (own test) | limit set between the good (-18 dB) and the bad voice (-41 dB) | test a check with a known bad video, too |
+
+## Goals for the next videos
+- Next Short: a place the camera really flies through from outside to inside, and better hands on things (A15).
+- Next long film: see `OPEN.md`, "Laughed At".
