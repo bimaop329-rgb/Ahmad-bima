@@ -11,4 +11,4 @@ All voices stay saved here. `current` is the narrator of every Short so far: nev
 
 Goal for the sound (the owner's example of 2027-01-01): warm and low, about 125 Hz, lively pitch, a clear pause before the big word.
 Always run `words.py` on a new recording: at high speed the first "S" of a line can disappear.
-mp3 samples are not in the repository; `example.json` makes them again.
+Samples to listen to are in `samples/`; `example.json` makes them again.
