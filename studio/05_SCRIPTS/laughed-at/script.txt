@@ -35,7 +35,7 @@ N: Then he writes something down. He has a red notebook, and he's had it for ten
 N: Mom is different. Mom never laughs at you. Not once, in sixteen years. When something is funny, she puts a hand over her mouth and leaves the room. You think she is the only one on your side.
 * Birthday pictures on the wall. You and a cake. Never a guest, never a clown.
 * In the bin behind Max: an opened letter with a university stamp. Two seconds, nobody mentions it.
-N: Max is nineteen. He could be anywhere. Instead he took a job driving your school bus. You think he just didn't want to miss anything.
+N: Max is nineteen. He could be anywhere. Instead he took a job on your school bus. You think he just didn't want to miss anything.
 M: Good morning, everybody! Guess who called his teacher Mom again!
 * The whole bus laughs. In the mirror, Max counts heads and writes.
 N: Even on Sundays. When you were nine, he put you in a chicken suit and left you in the middle of the market.
@@ -84,7 +84,7 @@ N: Now do the math. The strongest men on Earth can lift about half a ton. You ne
 N: It turns out getting laughed at is a skill. And you have trained for it your whole life.
 * You bow to the crowd and fall off the back of the stage. The crowd roars. The cow looks down. The ground is leaving.
 N: You win a cow.
-* Breakfast. The cow is at the table. Max looks at it, writes it down.
+* Breakfast. The cow stands outside the house and looks in through the kitchen window. Max looks at it, writes it down.
 N: Then a circus calls. They put your name on a tent. The Human Disaster. Six thousand people a night. And an elephant. Five tons.
 * The elephant sits on you. The tent howls. Pause. Slowly, the elephant goes up. Close-up: its face.
 = 1.2
@@ -124,7 +124,7 @@ M: Don't skip breakfast.
 N: That's it. Ten years, and that's all he says.
 * Mom stands in the hall. She is not looking at you. She is looking at the letter, at the words SCHOOL HALL. She opens her mouth. And closes it.
 N: Mom almost says something, too. In this family, everybody almost says something.
-* The door closes. Four chairs. One cow.
+* The door closes. Four chairs. Outside the window, one cow.
 = 1.2
 
 # 9. Very bad luck

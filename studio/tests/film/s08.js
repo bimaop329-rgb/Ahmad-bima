@@ -2,7 +2,7 @@
 import { K, on, letter, envelope, book, bag, bowl, put, inHand, T, pic, cast, gait, cl, PI, cos, sin, HAPPY, GRIT, TIRED, PROUD, ANGRY, SHOCK, AFRAID, SAD, CALM } from '/kit.js'; import { cow } from '/beasts.js';
 const TY = .15, LEFT = { at: [-1.22, 0, TY], ry: PI / 2, hip: [0, -.38, 0], sp: [.06, 0, 0], ch: [.06, 0, 0], LF: [.13, 0, .42], RF: [-.13, 0, .38] }, RIGHT = { ...LEFT, at: [1.22, 0, TY], ry: -PI / 2 };
 // standing at the table, hands on it
-const UPL = { at: [-1.30, 0, .02], ry: PI / 2, sp: [.16, 0, 0], ch: [.12, 0, 0], L: [.24, .80, .40], R: [-.24, .80, .40], lf: 'flat', rf: 'flat', LF: [.14, 0, .1], RF: [-.14, 0, -.12] }, UPR = { ...UPL, at: [1.30, 0, .02], ry: -PI / 2 }, MOO = (o = {}) => cow().set({ at: [0, 0, -1.05], ry: 0, t: K.t, head: [.25, 0, 0], k: .95, ...o }), B_ = 'CHAR_TOBI_v12', X_ = 'CHAR_MAX_v05';
+const UPL = { at: [-1.30, 0, .02], ry: PI / 2, sp: [.16, 0, 0], ch: [.12, 0, 0], L: [.24, .80, .40], R: [-.24, .80, .40], lf: 'flat', rf: 'flat', LF: [.14, 0, .1], RF: [-.14, 0, -.12] }, UPR = { ...UPL, at: [1.30, 0, .02], ry: -PI / 2 }, MOO = (o = {}) => cow().set({ at: [0, .18, -4.2], ry: 0, t: K.t, head: [.15, 0, 0], k: .95, ...o }), B_ = 'CHAR_TOBI_v12', X_ = 'CHAR_MAX_v05';
 const two = (x, b, o = {}, cam = { zoom: 1.02 }) => cast(X_, B_).then(([X, B]) => pic('kit_table', cam, [[X, x], [B, b]], { sit: [0, 1], cut: 0, ...o, show: [MOO(o.cow), ...(o.show || [])] }));
 const onL = { zoom: 1.62, pan: [-.125, .06] }, onR = { zoom: 1.62, pan: [.125, .06] }, read = W => { const a = W.at_('wrist.L'), b = W.at_('wrist.R'); return a.map((v, i) => (v + b[i]) / 2); };
 export default {

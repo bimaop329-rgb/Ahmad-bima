@@ -144,3 +144,4 @@ ENV_SCHOOLSTREET_v01,The street by the school,environment,v01,PROPOSED,studio/se
 ENV_BAKERY_v01,The bakery,environment,v01,PROPOSED,studio/sets3d/bakery.py,made in Blender by own code,STAGE_PLATE_v01,cameras in
 ENV_WARD_v01,The hospital room,environment,v01,PROPOSED,studio/sets3d/ward.py,made in Blender by own code,STAGE_PLATE_v01,cameras wide bed
 ENV_NURSERY_v01,The room of the baby,environment,v01,PROPOSED,studio/sets3d/nursery.py,made in Blender by own code,STAGE_PLATE_v01,cameras bed day; night
+CHAR_DRIVER_v01,The bus driver: dark blue cap and grey moustache,character,v01,PROPOSED,studio/engine/people/cast/CHAR_DRIVER_v01.bin.gz,own code on a CC0 skeleton,RIG_PEOPLE3D_v01,scenes 3 7 20

@@ -23,7 +23,7 @@
 @305 N: Mom is different. Mom never laughs at you. Not once, in sixteen years. @306 When something is funny, she puts a hand over her mouth @307 and leaves the room. You think she is the only one on your side.
 @308 2.4
 @309 2.2
-@317 N: Max is nineteen. He could be anywhere. Instead he took a job driving your school bus. You think he just didn't want to miss anything.
+@317 N: Max is nineteen. He could be anywhere. Instead he took a job on your school bus. You think he just didn't want to miss anything.
 @310 M: Good morning, everybody! Guess who called his teacher Mom again!
 @311 2.6
 @312 N: Even on Sundays. When you were nine, he put you in a chicken suit and left you in the middle of the market.

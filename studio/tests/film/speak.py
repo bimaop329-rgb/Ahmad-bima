@@ -14,7 +14,9 @@ class Talk:
     def ref(s, voice, speed=1.0, shift=0):
         k = (voice, speed, shift)
         if k not in s.refs:
-            a = s.kokoro(voice, REF, speed)
+            if voice.endswith('.mp3'):   # the channel's own narrator (made up, see channel/voices/README.md)
+                import subprocess; a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', voice, '-f', 'f32le', '-ac', '1', '-ar', '24000', '-'], capture_output=True, check=True).stdout, np.float32)
+            else: a = s.kokoro(voice, REF, speed)
             if shift: a = np.interp(np.arange(0, len(a) - 1, 2 ** (shift / 12)), np.arange(len(a)), a).astype(np.float32)
             s.refs[k] = s.enc.run(None, {'audio_values': a[None]})
         return s.refs[k]
