@@ -26,3 +26,6 @@
 - Sound: `sound.py 53.0` writes `audio/mix.wav`. Nothing but the voice sounds between 48.3 and 50.4. (`film/sound.py` belongs to the old look.)
 - Render in parts: `node ../../studio/engine/render.js film2 clip out.mp4 <start> <end>`; cut on whole frames (n / 30).
 - True: opened June 2000, closed after two days, the nickname, the sideways push of walking people, dampers, a test with 2,000 people. Made up: the one engineer (he stands for a team), his soup, the penguin, the banner.
+
+## New narrator (2027-01-01)
+The owner chose the voice "energetic" (see `channel/voices/README.md`). `join_voice.py` builds `audio/vo.wav` from the takes, `warp.py` makes `film2/warp.json`, which moves the pictures and all sounds to the new recording without touching the scene. `audio/vo-old-voice.words.json` holds the old word times the pictures were made for. No arrows and no extra items: the owner's wish.
