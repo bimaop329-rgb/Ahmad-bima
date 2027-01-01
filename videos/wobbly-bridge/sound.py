@@ -20,12 +20,15 @@ def splat(d=.45): q = tt(d); return filt(n(d), 1300)[:len(q)] * np.exp(-q * 13) 
 def slosh(d=.4): q = tt(d); return fade(filt(n(d), [350, 1500], 'band')[:len(q)] * (1 + .8 * np.sin(2 * np.pi * (9 + 12 * q) * q)), .08, .2)
 def squawk(d=.2): q = tt(d); return fade(signal.sawtooth(2 * np.pi * np.cumsum(430 + 190 * np.sin(np.pi * q / d)) / SR) * (.6 + .4 * np.sin(2 * np.pi * 60 * q)), .02, .08) * .4
 def gull(d=.5): q = tt(d); return fade(np.sin(2 * np.pi * np.cumsum(1500 - 700 * q / d + 200 * np.sin(2 * np.pi * 7 * q)) / SR), .06, .25)
-def laugh(d=.5, f=190): q = tt(d); return fade(filt(signal.sawtooth(2 * np.pi * np.cumsum(f * (1.25 - .5 * q / d)) / SR) * np.clip(np.sin(2 * np.pi * 5.6 * q), 0, 1) ** 1.5, [350, 2200], 'band'), .02, .12)
+def laugh(f, a, b, hp=90):        # real people (CC0 recordings, see README): one piece of a recording, all at one loudness
+    import subprocess; x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'audio/laughs/{f}.mp3', '-af', f'highpass=f={hp},equalizer=f=220:t=q:w=.8:g=3', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout, np.float32).astype(float)[int(a * SR):int(b * SR)]
+    return fade(x / np.sqrt(np.mean(x ** 2)) * .1, .04, .35)
 def spring(d=.9): q = tt(d); return np.sin(2 * np.pi * np.cumsum(190 + 70 * np.sin(2 * np.pi * 13 * q) * np.exp(-q * 4)) / SR) * np.exp(-q * 5)
 def ding(f=1560, d=1.1): q = tt(d); return sum(a * np.sin(2 * np.pi * f * h * q) * np.exp(-q * z) for h, a, z in [(1, .8, 5), (2.01, .25, 9), (3.02, .1, 14)])
 def steps(t0, t1, g, r=8.5):
     t = t0
     while t < t1: A(t, wood(210 + 90 * _r.random(), .09), g * (.6 + .6 * _r.random())); t += (.7 + .6 * _r.random()) / r
+LG = .4
 # times below are picture times; I() gives the moment in the new recording (see warp.py)
 WT = np.array(json.load(open('film2/warp.json'))); I = lambda t: float(np.interp(t, WT, np.arange(len(WT)) / 50)); L = lambda a, d: I(a + d) - I(a)
 m = Mix(D); m.vo('audio/vo.wav'); A = lambda t, x, g: m.fx(x, I(t), g); W = lambda t, d=.32, g=.09: A(t, fade(whoosh(d), .05, .08), g)
@@ -47,7 +50,7 @@ for i in range(4): A(14.95 + i * .28, ding(1250 + 90 * i, .25), .035)
 A(16.32, creak(.9, 100), .15); A(16.55, slosh(.4), .12); A(16.85, splat(.5), .4); A(16.95, gull(.35), .014)
 W(17.3); steps(17.5, 18.7, .09, 16); A(17.5, fade(murmur(L(17.5, 1.2)), .05, .2), .1); A(18.5, fade(whoosh(.26), .1, .02), .16); A(18.78, thud(48, .9), .55); A(18.78, clank(300, .9), .3); A(19.3, clank(620, .5), .24); A(19.3, thud(90, .3), .2)
 W(19.78)
-for i in range(13): A(19.95 + i * .19, laugh(.45 + .2 * _r.random(), 130 + 150 * _r.random()), .075)
+ld = L(19.95, 2.45); A(19.95, laugh('group', .3, .3 + ld), LG); A(20.35, laugh('man', .3, 2.45), LG * .55); A(21.15, laugh('woman', .05, 1.9), LG * .45)     # the whole crowd, one man and one woman nearer
 A(21.52, fade(whoosh(.2), .05, .03), .1); A(21.68, wood(150, .25), .16)
 # he checks everything
 W(22.56); A(22.95, clank(820, .5), .13); A(23.2, clank(900, .5), .1); W(23.38); A(23.62, creak(.6, 170), .1); A(23.9, creak(.4, 210), .07); W(24.5)

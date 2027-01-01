@@ -29,3 +29,6 @@
 
 ## New narrator (2027-01-01)
 The owner chose the voice "energetic" (see `channel/voices/README.md`). `join_voice.py` builds `audio/vo.wav` from the takes, `warp.py` makes `film2/warp.json`, which moves the pictures and all sounds to the new recording without touching the scene. `audio/vo-old-voice.words.json` holds the old word times the pictures were made for. No arrows and no extra items: the owner's wish.
+
+## Laughs
+The owner heard the computer-made laugh as "playing from a radio". Use real recordings for human sounds. `audio/laughs/` holds three, all CC0 (public domain) from Freesound through the FSD50K set: `group` (403058, wrc4all), `man` (119459, Eneasz), `woman` (235103, Reitanna). They sit about 12 dB under the voice.
