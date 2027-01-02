@@ -31,3 +31,5 @@ Running scene code, test pictures of each pose and place, new IDs in `studio/ass
 - Only the owner's own words approve. Approved stays approved. Cannot go on without them? Write the question in the hand-over and do the rest.
 - Say what you did, what you looked at and what you did not check. Never claim a picture, sound or render that was not made.
 - Finish with your lines in `handover.md`: ready, where, decided, risky, do not break. Your answer to whoever called you: at most 15 lines.
+
+Fixed by the owner (2 Jan 2027): never change the style (drawn flat people with ink lines). Nothing is made before the owner has seen the full script and said yes.

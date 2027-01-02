@@ -1,0 +1,43 @@
+// This Skyscraper Kept Dropping Its Windows: the first 10 seconds, in the look of the bridge Short. Times come from words.json.
+import { S, add, box, mat, tex, Fig, Card, crowd, dustIn, hash, at, io, Q } from '/engine/short/core.js';
+import { LONDONER } from '/engine/short/cast.js';
+import { light, sky, shot, pose, fade, breath, film } from '/engine/short/stage.js';
+import { BOSS, WORKER } from '/cast.js';
+light('day'); sky('day', { seed: 11 }); const W = await import('/world.js'), G = .15;
+const w = (x, n = 1) => { let k = 0; for (const q of Q.words) if (q.w.toLowerCase().replace(/[^a-z0-9]/g, '') === x && ++k === n) return q.s; throw Error('no word ' + x); };
+const T2 = w('the') - .06, T3 = w('then') - .06, CR = w('crash'), T5 = w('every') - .06, END = Q.words.at(-1).e + .5;
+// ---- people
+const boss = new Fig(S, BOSS, 1.95), men = [0, 1].map(n => new Fig(S, WORKER(n), 1.9)), P = [1, 2, 4, 6].map(n => new Fig(S, LONDONER(n), 1.84)), dust = dustIn(S, 18), [pane, pane2] = W.falling(2), sh = W.shards(110, 1.15);
+const hide = () => { for (const f of [boss, ...men, ...P]) f.m.visible = false; pane.visible = pane2.visible = false; sh(-1); dust(-1); set([]); };
+const OH = n => ({ eyes: 'wide', mouth: ['o', 'teeth', 'shout'][n % 3], up: 1.2 }), HAPPY = n => ({ eyes: ['open', 'happy', 'open'][n % 3], mouth: ['smile', 'grin', 'smile'][n % 3], up: .4 });
+const runP = s => n => ({ lean: .2, hem: -.05, feet: { L: [s > 0 ? -.2 : .12, s > 0 ? -.13 : 0, s > 0 ? .6 : 0], R: [s > 0 ? .14 : -.16, s > 0 ? 0 : -.12, s > 0 ? 0 : .6] }, arms: { L: [-.24, -.94, 1], R: [.28, -.9, -1] }, hands: 'open', face: OH(n) });
+const set = crowd(12, [runP(1), runP(-1), n => ({ arms: n % 3 === 0 ? { L: [-.05, -.62, 1], R: [.05, -.62, -1] } : { L: [-.15, -.43, 1], R: [.15, -.43, -1] }, hands: n % 3 === 0 ? 'flat' : 'fist', face: HAPPY(n) }), n => ({ hip: [0, .03], lean: -.1, feet: { L: [-.13, 0, 0], R: [.13, 0, 0] }, arms: { L: [-.24, -.9, 1], R: [.25, -.93, -1] }, hands: 'open', face: OH(n) })], 1.82, LONDONER);
+// ---- cars stand and drive in the street
+const cars = [W.car(-12, 7.4, '#e07a2a'), W.car(9, 12.6, '#3f9a94', -1), W.car(24, 7.4, '#e8c23a')]; const drive = t => { cars[0].position.x = -14 + t * 2.2; cars[1].position.x = 15 - t * 2.6; cars[2].position.x = 21 + t * 2; };
+const base = k => W.setWindows(k, (i, j) => hash(i * 3.7 + j * 11.3) > .965 && j > 1 ? 1 : k === 'loose' && i === 12 && j === 1 ? 1 : 0);
+// ================= 1. a window is already falling, straight down to the people
+const PX = 2.2, fy = t => 44 - 8.2 * t - 2.55 * t * t; const RUN = [...Array(26)].map((_, i) => { const a = hash(i + 3) * 6.28, r = .5 + hash(i + 40) * 3.4; return [PX + Math.cos(a) * r, -7.6 + Math.sin(a) * r * .8, a, 2.2 + hash(i + 70) * 1.8]; });
+const hook = t => { base('a'); const y = fy(t); pane.visible = true; pane.position.set(PX + .25 * Math.sin(t * 2), y, W.TZ + 2.6 + t * .5); pane.rotation.set(-.95 + t * 1.15, .35 + t * .8, .25 + t * .55); set(RUN.map(([x, z, a, v], i) => { const k = Math.max(0, t - .25 - hash(i) * .35) * v; return { p: [x + Math.cos(a) * k, G + Math.abs(Math.sin(t * 11 + i)) * .1, z + Math.sin(a) * k + k * .25], n: i, k: Math.floor(t * 8 + i * .5) % 2, f: Math.cos(a) > 0 ? 1 : -1, s: 1.15 }; })); };
+const hookCam = t => { const y = fy(t), k = io(clamp(t / 2.4)); return [PX + 2.5 - .6 * k, y + 5.2 - 1.2 * k, W.TZ + 7.4, 60, PX - .1, y - 5.5, W.TZ + 4.1]; };
+// ================= 2. the proud boss
+const FANS = [...Array(14)].map((_, i) => [(i < 7 ? -1 : 1) * (1.35 + (i % 7) * .62 + hash(i) * .2), -2.2 - (i % 3) * .75, i * 5 % 12]), fans = (t, k = 2) => set(FANS.map(([x, z, n], i) => ({ p: [x, G + Math.abs(Math.sin(t * 6 + i)) * (k === 2 ? .035 : .12), z], n, k, r: breath(t, i) * 4 })));
+const proud = (t, T0) => { const k = pose(t, T0 + .2, .3), u = pose(t, w('says') - .05, .24), b = breath(t); boss.set([0, G, 0], { hip: [.012 * Math.sin(t * 2.6), b * 1.5], lean: -.05 * k, tilt: .05 * k - .09 * u, hem: .012 * Math.sin(t * 2.6), feet: { L: [-.1, 0, 0], R: [.1, 0, 0] }, arms: { L: [lerp(lerp(-.15, -.32, k), -.09, u), lerp(lerp(-.44, -.80, k), -.56, u), 1], R: [lerp(.15, .33, k), lerp(-.44, -.84, k) - .02 * Math.sin(t * 5), -1] }, hands: { L: u > .5 ? 'flat' : 'open', R: 'open' }, face: { eyes: u > .5 ? 'happy' : 'open', look: [0, -.4], mouth: u > .5 ? 'grin' : 'smile', up: .7 + .5 * u } }); };
+// ================= 3. wind: coat, leaves, papers; the window above him gets loose
+const bits = [...Array(46)].map((_, i) => { const m = add(S, box(i % 3 ? .13 : .26, .012, i % 3 ? .09 : .34), mat({ color: i % 3 ? ['#d98a2a', '#b9481f', '#e2b53a'][i % 2 + (i % 5 ? 0 : 1)] : '#fbf6ea' }), [0, -9, 0]); return m; }), blow = (t, T0, k = 1) => bits.forEach((m, i) => { const u = ((t - T0) * (.55 + hash(i) * .5) + hash(i + 20) * 1.3) - .25; m.visible = k > 0 && u > 0 && u < 1.35; m.position.set(-7 + u * 12, G + .5 + hash(i + 60) * 5 + Math.sin(u * 7 + i) * .35, -4 + hash(i + 90) * 5.5); m.rotation.set(t * 7 + i, t * 5 + i * 2, t * 4); });
+const LX = W.paneAt(12, 1)[0], LY = W.paneAt(12, 1)[1]; const loose = t => { base('loose'); blow(t, T3); const u = clamp((t - T3) / (CR - T3)), wob = Math.sin(t * 46) * .035 * clamp(u * 3), out = easeIn(clamp((u - .58) / .42)); pane.visible = true; pane.position.set(LX + wob, LY - out * .5, W.TZ + .22 + out * 1.5); pane.rotation.set(out * .85 + wob * .6, 0, wob * 1.4);
+  const q = clamp(u * 4), g = Math.sin(t * 17) * .02 * q; boss.set([LX - .25, G, -4.6], { hip: [.05 * q, .01], lean: .1 * q + g, tilt: .1 * q, hem: -.11 * q + g * 2, feet: { L: [-.13, 0, 0], R: [.1, 0, 0] }, arms: { L: [-.16, -.46, 1], R: [lerp(.16, .06, q), lerp(-.44, -1.0, q), -1] }, hands: { L: 'fist', R: 'flat' }, face: { eyes: u > .62 ? 'wide' : 'squint', look: [.1, -1], mouth: u > .62 ? 'o' : 'wavy', up: u > .62 ? 1.3 : .2 } }); };
+// ================= 4. crash, right behind him
+const hitT = CR + .06; const crash = t => { base('loose'); const u = t - hitT, o = pose(t, hitT + .05, .2), h = fade(t, hitT, 7); if (u < 0) { pane.visible = true; pane.position.set(.95, G + .9 - u * 26, -1.9); pane.rotation.set(1.2, .3, .5); } sh(u, [.95, G + .2, -1.9], 1.05); dust(u - .02, .95, G, -1.9, .55); fans(t, u > .08 ? 3 : 2);
+  boss.set([-.25, G, 0], { hip: [0, .05 * h], lean: -.06 * o, tilt: .05 * o, hem: -.05 * h, fright: o, feet: { L: [-.13, 0, 0], R: [.13, -.02 * o, 0] }, arms: { L: [lerp(-.15, -.2, o), lerp(-.44, -.74, o), 1], R: [lerp(.15, .2, o), lerp(-.44, -.74, o), -1] }, hands: 'open', face: { eyes: 'wide', look: [u > .45 ? .9 : 0, .1], mouth: u > .05 ? 'teeth' : 'smile', up: 1.3 } }, .5); boss.m.position.y += .16 * Math.sin(clamp(u / .32) * Math.PI); };
+// ================= 5. five hundred pounds: two strong men can hardly hold one
+const heavy = t => { base('a'); fans(t, 2); const u = t - T5, k = Math.sin(t * 24) * .008, sw = Math.sin(t * 3.1), d = pose(t, w('500') - .04, .3), y = G + 1.72 - .42 * d + k * 1.5; pane.visible = true; pane.position.set(sw * .07, y, .3); pane.rotation.set(-.06, 0, Math.PI / 2 + sw * .05 + k); pane.scale.setScalar(.72);
+  men.forEach((m, i) => { const s = i ? 1 : -1, b = .03 + .10 * d; m.set([s * 1.52 + sw * .07, G, .42], { hip: [-s * .05, b + k], lean: s * (.10 + .05 * d), tilt: -s * .06 + k, feet: { L: [-.17, 0, 0], R: [.17, 0, 0] }, arms: { L: [-s * .05 - .19, -.62 + b * .3 + .05 * d, s], R: [-s * .05 + .19 - (i ? .1 : 0), -.62 + b * .3 + .05 * d, s] }, hands: 'grip', face: { eyes: (t * 1.3 + i * .5) % 1 > .5 || d > .5 ? 'squint' : 'wide', mouth: 'teeth', up: .2, brow: .2 } }, .3); });
+  boss.set([0, G, -1.5], { hip: [0, breath(t)], tilt: .08 * sw, arms: { L: [-.06, -.80, 1], R: [.06, -.80, -1] }, hands: 'flat', face: { eyes: 'wide', look: [sw * .6, .5], mouth: 'wavy', up: 1.1 } }); };
+const clean = f => (t, h) => { f(t, h); drive(t); if (f !== loose) blow(0, 99, 0); pane.scale.setScalar(f === heavy ? .72 : 1); };
+await film([
+  { s: 0, act: clean(hook), cam: hookCam, z: 22 },
+  { s: T2, act: clean(t => { base('a'); proud(t, T2); fans(t); }), cam: shot(T2, T3, [.35, .95, 4.1], [0, 1.72, 0], { from: 'u', to: 'l', fov: 50, creep: .1 }), z: 14 },
+  { s: T3, act: clean(loose), cam: shot(T3, CR, [LX - 2.0, .95, 1.6], [LX - .15, 4.7, -9], { from: 'l', to: 'd', fov: 60, creep: .09 }), z: 18, sh: t => .02 * clamp((t - T3) * 2) },
+  { s: CR, act: clean(crash), cam: shot(CR, T5, [.2, 1.35, 4.5], [.1, 1.35, 0], { from: 'd', to: 'l', fov: 50, creep: .05 }), z: 14, sh: t => fade(t, hitT, 6) * .16 },
+  { s: T5, act: clean(heavy), cam: shot(T5, END, [0, 1.25, 4.9], [0, 1.22, 0], { from: 'l', to: null, fov: 52, creep: .09 }), z: 14, sh: t => fade(t, w('500') + .18, 8) * .05 } ], { before: hide });
+window.LEN = END;
