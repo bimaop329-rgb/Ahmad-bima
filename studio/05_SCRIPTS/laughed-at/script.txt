@@ -144,7 +144,7 @@ N: Your whole school is laughing at you. And you have never felt so light. So yo
 * You fly up, past the lamps, to the hole you made in the ceiling. For one second you look down at all of them. You are happy.
 = 0.8
 N: The problem with jumping is the second half.
-* You land in the red circle. The boards crack. For a split second your eyes light up violet. Then the floor breaks, and there is no ground under it.
+* You land in the red circle. The boards crack. For a split second an angry face with violet eyes blinks on yours, like a lamp. Then the floor breaks, and there is no ground under it.
 N: And something inside you... wakes up.
 * Black. The ring of light. The stone. The lamps. The roar. Very fast, the pictures from the teaser.
 H: Choose... your fighter!
@@ -171,7 +171,7 @@ B: That's the challenger? He's too weak!
 B: Ha!
 N: One.
 * His neighbor. The row. The block. It runs around the arena like a wave.
-* Close: your hand in the dust. It closes around a stone. The stone turns into sand.
+* Close: your hand in the dust. It closes around a stone. The stone turns into sand. And the face is back: dark, with violet eyes. It blinks twice, and stays. From here on you fight with this face.
 N: They are laughing at the weakest man who ever stood in here. And nobody tells them what that does.
 
 # 12. They don't know
@@ -206,7 +206,7 @@ N: Because you're too good now. Half of them have laughed. The other half just s
 N: You need the ones who haven't laughed yet. And nobody laughs at a man who fights well.
 = 1.0
 N: So here is your choice. For the first time in your life, you look like a hero. And you have to ruin it.
-* You leap and hit his chin. You take a run at him. And you step on your own shoelace.
+* You leap and hit his chin. You take a run at him. You let the violet eyes go out. And you step on your own shoelace.
 
 # 15. The face
 * You fall. You roll. You sit up, and everything turns. You get up and box the wrong way, dizzy, with your back to him. The whole hall howls.
@@ -231,7 +231,7 @@ N: That is only one kilo more. But a man who really laughs, closes his eyes.
 = 1.2
 H: Unbelievable! Grave is down! A thousand wins, and it ends tonight! Ladies and gentlemen, we have a new champion!
 N: You won. You. The kid who can't open a bottle of water.
-* You close your eyes. And you hear it. One pair of hands.
+* You smile, with the violet eyes still burning. And you hear it. One pair of hands. The face blinks. More hands. It goes out, and your own worried eyes are back.
 
 # 17. The best sound in the world
 Y: No, no, no! Don't clap!

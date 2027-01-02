@@ -38,7 +38,7 @@ So in the arena: 40,000 people = 40 tons at most. In scene 14 only half have lau
 | | The viewer sees | Scene | Our answer (never in the film) |
 |---|---|---|---|
 | Q1 | 1000 wins, 0 losses, 1 draw | 10, 16 | the draw was Mom, and she stopped the fight on purpose: she runs the arena and trains the fighters (the owner, 2 Jan 2027: she is too strong for a real draw). Never said in the film |
-| Q2 | His eyes light up violet for a moment when he lands, just before the floor breaks; Mom's eyes do the same in the last picture | 10, 20 | his power woke up and opened the way himself, he has it from her (the owner, 2 Jan 2027: "because he's the son, his power activated"). Nobody ever repaired the floor |
+| Q2 | The angry face with violet eyes blinks on him when he lands and falls; Mom has the same face in the last picture | 10, 20 | his power woke up and opened the way himself, he has it from her (the owner, 2 Jan 2027: "because he's the son, his power activated"). Nobody ever repaired the floor |
 | Q3 | Mom stares at the words SCHOOL HALL | 8 | she is afraid of what happens to him when a whole school laughs at once |
 | Q4 | The host knows her; the whole arena goes silent | 18 | she left as the best and never came back |
 | Q5 | Bruised knuckles | 19 | she had to fight her way in |
