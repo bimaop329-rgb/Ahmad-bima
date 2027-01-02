@@ -17,3 +17,7 @@ An invented story, drawn and animated for Oopsbolt.
 **Pinned comment:** Did he miss... or not? 🍭 Say "Oops" if you saw it coming!
 
 **Thumbnail:** `thumbnail.jpg` (made by `thumbnail.py`)
+
+**Length:** 62 s. **Script:** `script.md`. Invented: everything.
+
+**How it was put together:** the scenes were rendered one by one (`render.js clip` with exact frames) and joined; sound `film/sound.py 62.3`, then +4 dB and a limiter: -15.9 LUFS, peak -1 dBFS.
