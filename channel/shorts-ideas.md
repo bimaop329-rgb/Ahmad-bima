@@ -38,3 +38,16 @@ What they share: one picture that explains the whole story, a title that leaves 
 | D | space | He Locked Himself Out of His Own Spaceship | the key floats away; pushing throws him farther off | a shaken can of cola is his rocket | he flies home and forgot his friend outside |
 | E | spooky and funny | The Monster Under His Bed Asked Him for Help | lamp goes out; the door does not hold | the thing on the stairs is grandma, coming for kisses | now both have lipstick everywhere |
 | F | sport | The Worst Goalkeeper in the World Reached the Final | lets in everything; jumps the wrong way every time | he ties his shoe and the ball hits his bottom | he celebrates and throws the ball into his own goal |
+
+## Round 3: clever tricks from the past (2 Jan 2027, nothing chosen yet)
+
+The owner refused script 1 of `stickman-scripts.md` (the pot fridge): "No, I don't want any Nigerian story. Just a normal story. Think of stories of the past, stories that are trending, and use it." The script stays saved, it is not made.
+Big on YouTube now in this kind: How Mine Salting Worked 9.4 M (1 month), Just an Old Mirror 1.8 M (2 days), This Painting Fooled an Entire Palace 771 K (18 hours), Why This Palace Has 953 Windows 1 M (2 days).
+
+| # | Title | Losing twice | Hidden answer | Oops (invented) | Real or not |
+|---|---|---|---|---|---|
+| 1 (my pick) | This Robot Beat Napoleon at Chess in 1809 | they open every door: only gears; Napoleon cheats and it notices | a small chess master sits inside on a sliding seat | the robot sneezes | Real: the Turk, a hidden player, two games lost by Napoleon. What it did when he cheated differs by source |
+| 2 | The King Said: Take Only What You Can Carry | no food; the king says all the men must die | the women carry out their husbands | the last one carries the king's own general | Chronicle of the 1170s about Weinsberg, 1140; perhaps embellished |
+| 3 | He Sold the Eiffel Tower. Twice | nobody believes him; the buyer gets suspicious | he asks for a bribe, so he looks like a real official | the third buyer is a policeman | Real: Victor Lustig, 1925; who told the police differs by source |
+| 4 | He Stopped an Army With Balloons | a real plane flies over; a cow leans on a tank | inflatable tanks and loudspeakers | the tank flies away | Real: the Ghost Army, 1944, 1,100 men |
+| 5 | He Put Guards Around Potatoes So People Would Steal Them | nobody wants them; they call them poison | the guards go home at night on purpose | the guards steal them too | A legend told about Parmentier; say "the story goes" |
