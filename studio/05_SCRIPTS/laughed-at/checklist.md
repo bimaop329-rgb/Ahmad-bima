@@ -40,9 +40,9 @@ So in the arena: 40,000 people = 40 tons at most. In scene 14 only half have lau
 | Q1 | 1000 wins, 0 losses, 1 draw | 10, 16 | the draw was Mom, before he was born |
 | Q2 | Newer boards in the red circle: "Somebody has closed this hole before" | 4, 10 | Mom closed it |
 | Q3 | Mom stares at the words SCHOOL HALL | 8 | she knows what is under it |
-| Q4 | The host knows her, Grave bows | 18 | she left as the best and never came back |
+| Q4 | The host knows her; the whole arena goes silent | 18 | she left as the best and never came back |
 | Q5 | Bruised knuckles | 19 | she had to fight her way in |
-| Q6 | The empty card, and Grave smiles | 20 | kept for another video |
+| Q6 | Mom sits in her own corner of the arena and watches Spark train | 20 | not explained, kept for another video |
 
 ## What the film does answer
 | Clue | Scene | Answer |
@@ -52,7 +52,7 @@ So in the arena: 40,000 people = 40 tons at most. In scene 14 only half have lau
 | No clowns, no guests in the birthday pictures | 3 | 18 |
 | Blue lips, the doctor who listens twice, Max who shouts "stop clapping" | 4 | 20 |
 | The letter in the bin | 3 | 20 |
-| The red notebook, the red corner behind the hedge | 2, 9 | 20 |
+| Max looks at his phone after every laugh; somebody small behind the hedge | 2, 9 | 20 |
 | The face nobody has seen | 3 | 15, 19 |
 | The open shoelace | 10 | 14 |
 | "The only man in here who never laughs" | 10 | 15 |
@@ -84,3 +84,6 @@ The old lines of scenes 2 to 8 and of the notebook are back word for word. Still
 | 11 to 17 | arena (ready) | |
 | 18 | arena, baby's room | |
 | 19, 20 | his room, hospital ward, arena | |
+
+## Numbers on the watch (checked 2 Jan 2027)
+One person who laughs is one kilo. School 312. Arena 12,000, 13,000, 15,000, 18,000, 20,000 while they start to laugh, 40,000 when all laugh, 40,001 with Grave. Then they clap: it falls to 0. Scene 19: 1. Last morning: 2.

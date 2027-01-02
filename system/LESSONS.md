@@ -20,6 +20,10 @@ Read the last rows before starting. Columns: where it happened, what was weak an
 | 1 Jan | Laughed At pictures | floating bowl, banana, microphone; people inside chair, table, floor; no legs; face black; pink hero; cartoony elephant (owner) | `grip()` and `palm()` in `studio/tests/film/kit.js`, legs on crowds, a real elephant mesh, water instead of paint | A15, A16, section 2 and 3 of `QUALITY.md` |
 | 1 Jan | Laughed At | video render started before the owner had finished looking (owner stopped it) | render stopped | L8, GATE "pictures" in `studio.py` |
 | 1 Jan | check_short.py | the first limit let the old radio voice pass (own test) | limit set between the good (-18 dB) and the bad voice (-41 dB) | test a check with a known bad video, too |
+| 2 Jan | Laughed At pictures | sad and worried people looked calm or angry (owner: "make sure that your face expressions are accurate") | sad eyes, brows and mouths drawn again in `hero.js` | Put the spoken line beside each picture and name the feeling |
+| 2 Jan | Laughed At pictures | the fist that wins the fight stopped short of the body; fists hung like paws (own check) | target taken from the posed body, `guard` turns fists like a boxer | Look at each blow at the moment of contact, not at the picture after it |
+| 2 Jan | Laughed At pictures | the watch said 312 while 40,000 people laughed (own check) | numbers follow the rule "one person, one kilo" | Numbers stand in `checklist.md` of the film |
+
 
 ## Goals for the next videos
 - Next Short: a place the camera really flies through from outside to inside, and better hands on things (A15).

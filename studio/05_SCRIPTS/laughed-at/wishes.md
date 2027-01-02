@@ -60,10 +60,10 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 ## Newest wishes (1 Jan 2027, evening): NOT FINISHED, start here
 | # | Wish | State |
 |---|---|---|
-| 39 | Scene 13: the NARRATOR says that the left shoulder drops. The picture then shows not Grave but the HERO: hurt, getting up, his feet firm on the ground | not in script.txt yet, the fight clip still shows Grave; first pictures `tests/film/s12.js` (1203, the feet, is framed too close) |
-| 40 | A WATCH like an Apple Watch on his wrist: heart rate, and it works out his power: "strength level increased to ...". Seen when they laugh (up) and when they clap (down) | own design made, `engine/watch.js`, pictures 1201, 1202, 1204; not seen by the owner; not in script.txt. Open: where he has it from (our proposal: he wears it from scene 2 on) |
-| 41 | At school it is not his brother who laughs at him, it is his FRIENDS | pictures of scene 4 changed (a friend has the microphone); script.txt still says Max. Proposal: "My best friend will now lift the teacher's barbell!"; Max comes in only for "Stop clapping!" |
-| 42 | The people who sit: they "look weird", "look the same". Better design, better animation | eight friends `CHAR_FRIEND_*` sit in the front of the school hall. To fix: hands too high (they cover the eyes), Kai's hair looks like a hat. Then the rest of the school and the arena crowd |
+| 39 | Scene 13: the NARRATOR says that the left shoulder drops. The picture then shows not Grave but the HERO: hurt, getting up, his feet firm on the ground | done: 1303 to 1305, the narrator says it, the picture shows the hero, hurt, his feet firm, getting up |
+| 40 | A WATCH like an Apple Watch on his wrist: heart rate, and it works out his power: "strength level increased to ...". Seen when they laugh (up) and when they clap (down) | done: `engine/watch.js`, he wears it from scene 2 on. One person who laughs = one kilo: 312 at school, 12,000 to 20,000 in the fight, 40,000 when the whole arena laughs, 40,001 with Grave; clapping takes it down to 0; at the end 1 and 2 |
+| 41 | At school it is not his brother who laughs at him, it is his FRIENDS | done: scene 4, 406 to 419; a friend has the microphone; Max only shouts "Stop clapping!" |
+| 42 | The people who sit: they "look weird", "look the same". Better design, better animation | done: eight designed friends in front, the others move too; arena crowd with faces, hats and legs |
 
 ## Wishes on the pictures (1 Jan 2027, night). ORDER: no video before the owner gives the go-ahead (D-072)
 | # | Wish | State |
@@ -94,7 +94,7 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 66 | 1502: his face is not black under the hood | no hood any more, he is dizzy |
 | 67 | Grave may laugh, because he lost | kept |
 | 68 | The other fighters come in with an animation, attacking with their powers, then Mammoth, the strongest, and he blocks it | scene 17, 1712 to 1719 |
-| 69 | Questions, plot twists, like a film. Small own ideas are allowed, few. The script stays | own: 1718/1719 (they clap for his block, and that takes his last strength), the ring on the empty card in 2029 |
+| 69 | Questions, plot twists, like a film. Small own ideas are allowed, few. The script stays | own: 1718/1719 (they clap for his block, and that takes his last strength) |
 | 70 | One long video a week | plan |
 | 71 | The end: not Grave but Mom in the arena, scary, powerful, a cliffhanger like in films | scene 20, 2028 and 2032 to 2036 |
 | 72 | Nobody bows to her (first: she blocks their attack; newer, see 77: nobody attacks her) | 2034 |
@@ -104,6 +104,7 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 76 | The pages "Day 30" and "Sunday" were not understood | 2011, 2012, 2027: real scenes, a heart that fills with every laugh |
 | 77 | No attack at the end and no "Who touched my son?": in scene 18 she saves him in her normal state; the cliffhanger is her sitting in the arena, aura farming, while Flash trains at high speed behind her and she oversees him | 2028, 2032, 2034, 2035 |
 | 78 | Mom sits at the side, in a corner of the arena, not in the middle | 2028 to 2034: a bench at the wall, place edge_broken |
+| 79 | Face expressions must be accurate (2 Jan 2027) | checked picture by picture beside its line; sad and worried eyes, brows and mouths drawn again in `engine/people/hero.js`; Max in 415 and 418 is afraid, not angry |
 
 ## Still open, waits for the owner
 The narrator's voice; the calmer way of moving.
