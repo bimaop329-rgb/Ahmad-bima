@@ -5,11 +5,10 @@ Solved points move to `RULES.md` or `studio/00_BIBLE/decisions.md` with the owne
 | ID | Question | What we do until then |
 |---|---|---|
 | O-1 | Do long videos and Shorts go on the same channel, Oopsbolt? On 31 Dec it was a separate channel; on 1 Jan "this is also for my long form content too" | one system, files kept apart; brand fits both |
-| O-2 | Is the name on YouTube really **Oopsbolt**? One message said "Opus" | brand says Oopsbolt, the owner loved it |
 | O-3 | Who reads the long videos? "Energetic" like the Shorts, or an own narrator? | energetic is used in the Shorts; the film's voices are free ones |
 | O-4 | Must every long video have another planet or world? (D-003 says yes, later ideas are not all like that, Q-001) | treated as "often, not always" |
 | O-5 | May the six true stories of the old long plan become Shorts? | kept as IDEA |
-| O-6 | Which Shorts are posted? We only know it of washing clothes and the fries | board says "made" for the others |
+| O-6 | Which Shorts are posted? We know it of washing clothes, the fries and the bridge (1 Jan, youtube.com/shorts/efvAMhz6Q3k, channel name Oopsbolt confirmed there) | board says "made" for the others |
 
 ## 2. Instructions that disagree, and how we read them
 | Instructions | Reading (the newer one) | Sure? |
