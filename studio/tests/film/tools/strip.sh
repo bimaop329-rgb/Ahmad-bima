@@ -1,0 +1,2 @@
+# strip.sh <fps> <cols> <width> <piece...> -> cmp/strip.jpg : a contact sheet of finished pieces
+S=/tmp/claude-0/s/738666624199/scratchpad; f=$1 c=$2 w=$3; shift 3; rm -f $S/cmp/st_*; for p in $@; do ffmpeg -v error -y -i $S/ren/$p.mp4 -vf "fps=$f,scale=$w:-1,drawtext=fontfile=/home/user/Ahmad-bima/studio/engine/Poppins-Bold.ttf:text='$p %{pts\:flt}':fontsize=15:fontcolor=white:box=1:boxcolor=black@.6:x=4:y=4" $S/cmp/st_${p}_%03d.jpg; done; montage $(ls $S/cmp/st_*) -tile ${c}x -geometry +3+3 $S/cmp/strip.jpg; identify -format "%wx%h\n" $S/cmp/strip.jpg

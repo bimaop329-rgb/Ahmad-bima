@@ -156,6 +156,7 @@ steps(S(1308) + .6, S(1308) + 1.4, .5, -17); steps(S(1309) + .5, S(1309) + 1.2, 
 stone(S(1311) + 1.27, -20, 4, 82, .6, .5, .3); crowd('awe', S(1311) + 1.6, E(1311), -16, up=.1, copies=1, seed=3); stone(S(1312) + 1.45, -5, 26, 83, 1.2); crowd('awe', S(1312) + 1.7, E(1313), -16, up=.1, copies=1, seed=5)
 blow(S(1314) + 1.3, .8, -3, 84); stone(S(1314) + 1.36, -15, 10, 85, .8, .6); snd(S(1314) + 1.4, 'rubble', -13, a=1.6, d=1.0, lp=3600, fout=.5); hearts(S(1315), E(1315), 130, -18); blow(S(1316) + .75, .25, -9, 86, 1.1, .8); blow(S(1316) + 1.30, .35, -8, 87, 1.1, .8, .1); blow(S(1316) + 2.15, 1, -1, 88); stone(S(1316) + 2.2, -12, 14, 89, 1.0, .7); crowd('awe', S(1316) + 2.5, E(1317), -14, up=.1, copies=2); crowd('cheer', S(1317) + .9, E(1317) + .3, -17, up=.5, down=.4)
 # the long fight: he is lifted up, thrown, lands; runs, slides, kicks; catches the fist; throws Grave on his back
+crowd('murmur', S(1318), S(1325) + 1.2, -23, up=.4, down=.3, lp=2600); [snd(S(1322) + d, 'rustle', -15, d=.3, st=-3, lp=3600, fout=.15) for d in (.1, .6)]
 blow(S(1318) + .85, .3, -12, 101, .8, .8); snd(S(1318) + .88, 'rustle', -7, d=.45, st=-3, lp=4200, fout=.2); snd(S(1318) + 1.3, 'gasp_m', -11, d=.45, st=3, where='arena'); crowd('awe', S(1318) + 1.1, E(1318), -16, up=.2, copies=1)
 snd(S(1319) + .5, 'rustle', -12, d=.5, st=-4, lp=3000, fout=.3); stone(S(1319) + 1.07, -12, 9, 102, .8, .7); thud(S(1319) + 1.07, -7, 64, 12, .6, 2000); snd(S(1319) + 1.15, 'rubble', -11, a=1.6, d=1.1, lp=4200, fout=.6); crowd('awe', S(1319) + 1.25, E(1319), -14, up=.1, copies=2, seed=4)
 snd(S(1320) + .15, 'exhale', -12, a=1.2, d=.6, st=2, where='arena'); snd(S(1320) + .55, 'rustle', -18, d=.35, lp=4000, fout=.15); hearts(S(1320), E(1320), 138, -17)
@@ -181,7 +182,7 @@ hearts(S(1704), E(1706), 64, -8, .8); hearts(S(1719), E(1710) - .2, 54, -10, .9)
 # the five come in, each with the sound of his own power
 blow(S(1712) + .62, .7, -4, 110, .4, 1.3); stone(S(1712) + .64, -5, 26, 111, 1.2, 1.2)
 snd(S(1713) + .05, 'rubble', -15, a=3.6, d=.55, st=5, lp=6000, fout=.2); [snd(S(1713) + d, 'rip', -11 - 2 * i, a=1.0, d=.28, st=6, hp=900, where='arena', fout=.12) for i, d in enumerate((.63, .80))]; stone(S(1713) + .66, -16, 7, 112, .6, .4)
-[zap(S(1714) + .17 * i, -9 - (i == 0) * 2, .26, 113 + i, .15) for i in range(4)]; zap(S(1714) + .72, -16, 1.1, 118, .2)
+[zap(S(1714) + .17 * i, -5 - (i == 0) * 2, .26, 113 + i, .15) for i in range(4)]; zap(S(1714) + .72, -12, 1.1, 118, .2)
 thud(S(1715) + .84, -2, 40, 5, .6, 1400); blow(S(1715) + .84, 1, -4, 119, .5, 1.3); stone(S(1715) + .88, -3, 34, 120, 1.5); snd(S(1715) + .84, 'temple', -14, a=.35, d=.7, st=4, fout=.5)
 [(thud(S(1716) + t, -6 + i, 36, 6, .4, 900), stone(S(1716) + t + .02, -17 + i, 5, 121 + i, .6, .6)) for i, t in enumerate((.02, 1.36, 1.66, 1.92, 2.16))]
 [thud(S(1717) + t, -5, 38, 7, .4, 900) for t in (.02, .26, .50)]; blow(S(1717) + .95, 1, 0, 130, 1, 1.3); stone(S(1717) + 1.0, -6, 26, 131, 1.2); snd(S(1717) + 1.0, 'rubble', -8, a=1.6, d=1.5, lp=4200, fout=.6); crowd('awe', S(1717) + 1.2, E(1717), -13, up=.1, copies=2)
@@ -203,13 +204,13 @@ snd(W(2016, 'letter') - .1, 'rustle', -18, d=.8, st=3, fout=.3)
 clink(W(2022, 'take') + .5, -25, 2400); POUR = W(2022, 'put') + .95; snd(POUR, 'pour', -7, a=.4, d=2.0, st=-2, fout=.8); [clink(POUR + .2 + .11 * i + .05 * rng.random(), -31 - i, 3200 + 300 * rng.random()) for i in range(7)]; thud(POUR + .1, -22, 150, 30, .6, 2600); [snd(S(2023) + .35 + .55 * i, 'splash2', -27, d=.12, st=6) for i in range(3)]
 snd(W(2024, 'ha') - .05, 'm2', -6); snd(S(2025) + .1, 'm7', -12, d=1.7, fout=.6); hearts(S(2027) + .2, E(2027), 72, -19)
 # the last picture: the empty arena at night. Fire, a deep quiet hum round her, his feet and his lightning that come past, a breath, and her eyes
-bed(S(2028), E(2035), 45, 300, -24, 9); loop(S(2028), E(2035), 'fire', -25, lp=4200); hum(S(2028) + .2, E(2035), -19)
+bed(S(2028), E(2035), 45, 300, -24, 9); loop(S(2028), E(2035), 'fire', -25, lp=4200); hum(S(2028) + .2, E(2035), -24)
 for a, b, x0 in ((S(2028), E(2028), 1.2), (S(2032), E(2032), 2.2)):   # one round a second: loudest when he is near (the angle of s20b.js)
     for k in range(9):
         t = a + ((math.pi / 2 - x0) / (2 * math.pi) + k)
-        if a + .1 < t < b: zap(t - .12, -15 if a > S(2028) else -18, .34, k + int(a), .4); steps(t - .2, t + .2, .12, -19, 'run_wood')
-zap(S(2034), -21, .3, 31, .2); snd(S(2034) + .05, 'rubble', -19, a=1.6, d=.5, lp=3400, fout=.3); [snd(S(2034) + d, 'exhale', -12, a=1.2, d=.55, st=3, where='arena', fout=.2) for d in (.45, 1.15, 1.85)]; snd(S(2034) + 2.25, 'rustle', -19, d=.5, lp=3600, fout=.25)
-zap(S(2034) + 2.85, -9, .5, 32, .1); steps(S(2034) + 2.9, S(2034) + 3.6, .12, -16, 'run_wood'); zap(S(2034) + 3.75, -19, .3, 33, .4); thud(S(2035) + 1.5, -6, 48, 5, .25, 700)
+        if a + .1 < t < b: zap(t - .12, -7 if a > S(2028) else -10, .34, k + int(a), .4); steps(t - .2, t + .2, .12, -13, 'run_wood')
+zap(S(2034), -14, .3, 31, .2); snd(S(2034) + .05, 'rubble', -19, a=1.6, d=.5, lp=3400, fout=.3); [snd(S(2034) + d, 'exhale', -7, a=1.2, d=.55, st=3, where='arena', fout=.2) for d in (.45, 1.15, 1.85)]; snd(S(2034) + 2.25, 'rustle', -19, d=.5, lp=3600, fout=.25)
+zap(S(2034) + 2.85, -4, .5, 32, .1); steps(S(2034) + 2.9, S(2034) + 3.6, .12, -16, 'run_wood'); zap(S(2034) + 3.75, -12, .3, 33, .4); thud(S(2035) + 1.5, -6, 48, 5, .25, 700)
 # ---------------------------------------------------------------- music: soft low strings that stay on one note, a few piano notes. Only where the story is quiet
 NOTE = lambda s: 440 * 2 ** (({'C': -9, 'D': -7, 'E': -5, 'F': -4, 'G': -2, 'A': 0, 'B': 2}[s[0]] + s.count('#') - s.count('b') + 12 * (int(s[-1]) - 4)) / 12)
 def strings(a, b, notes, db, up=1.6, down=1.8, bright=900):
