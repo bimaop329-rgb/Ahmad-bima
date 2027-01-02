@@ -30,3 +30,15 @@ Then `videos/wobbly-bridge/join_voice.py`: pace about 190 words a minute, no pau
 
 ### For every new video (1 Jan 2027)
 `say.py parts.json` reads the script in the narrator's voice and checks the words; `join.py voice-plan.json audio/vo.wav` sets pace, pauses, slow beat words and the clear sound. Tested: the same takes give exactly the sound of the bridge Short. `qwen_story.py` and `qwen_finish.py` are the older steps they come from.
+
+### Long videos: four own voices to choose from (2 Jan 2027)
+`long-1.mp3` to `long-4.mp3`: made up with the model VoiceDesign after the qualities measured in `studio/00_BIBLE/study-sound.md` (no real person). The owner has not chosen yet. The Shorts narrator stays "energetic".
+
+| File | Description in `studio/tests/film/tools/voice_design.py`, seed | Middle pitch, movement, fall at the end, pace |
+|---|---|---|
+| `long-1` | b, 5 | 114 Hz, 3.6 half tones, -8.1, 198 words a minute (closest) |
+| `long-2` | a, 21 | 128 Hz, 3.5, -2.5, 158 |
+| `long-3` | b, 21 | 139 Hz, 3.8, -5.3, 145 |
+| `long-4` | c, 5 | 95 Hz, 2.4, -4.6, 113 |
+
+The tone was made crisper with `voice_eq.py`; `voice_measure.py` gives the numbers. Read by `speak.py`, voice 1 rises to 136 to 149 Hz: bring it back to about 115 before it goes into the film.
