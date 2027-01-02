@@ -122,6 +122,9 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 93 | Sent a second fight video: "Look at the moves. Maybe this can be his final move" (or part of it). "The other character will not just stand though [...] He will block, the grave will also block, he will do other things, grave will also try and fight". "Study it very, very well" | open |
 | 94 | "Just make it more interesting, bro. Make the camera shots better. Make the movements of the characters better. But that fight was good. It's just a little bit better." So: the sequence of the fight stays, camera and movement get better | open |
 | 95 | The end of the fight: "he just punches him, and he goes. No. [...] Actually defeat him and Grave should lose. Like a sore loser, like a normal loser." Grave never vanishes into the tunnel: he is beaten, lies there, and everybody sees it | built: 1611 to 1613, and he sits beaten in the pictures after it |
+| 96 | "Don't forget the voice": the narrator AND the characters must be very clear (2 Jan) | open |
+| 97 | Good sound effects, in the whole film (2 Jan) | open |
+| 98 | Hospital, where the baby's heart is looked after and the brother stands there: the small people ("looks like a baby and it has a beard") are wrong, make them big; his FATHER stands there instead (2 Jan) | open |
 | 89 | Keep looking for other faults as well | open |
 
 ## Still open, waits for the owner

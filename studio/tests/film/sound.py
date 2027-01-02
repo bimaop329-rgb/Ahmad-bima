@@ -266,16 +266,28 @@ def theme(at, db, n=99):
 strings(S(2001) + .5, E(2003), 'F3 C4', -21, 2.5, 2); theme(S(2002) + .6, -19, 16); strings(S(2004), E(2006) + .3, 'D3 A3 F4', -18); strings(S(2007), E(2009), 'Bb2 F3 D4', -20, 2, 2); strings(S(2010) - .3, E(2010) + .5, 'D3 A3 F4', -17); theme(S(2010), -17, 12); strings(S(2011), E(2015), 'F3 C4 A4', -21, 1.5, 1.5); phrase(S(2011) + .3, 'F4 - C5 - A4 - C5 - ' * 3, .55, -20)
 strings(S(2016), E(2016) + .3, 'Bb2 F3', -20, 2, 2); strings(S(2017), E(2018) + .6, 'F2 C3 A3 F4', -15, 2, 2.5); theme(S(2017) + .1, -14, 17); strings(S(2020), E(2021) + .8, 'D3 A3 F4', -17, 2, 2.5); phrase(S(2020) + .5, 'D3+A4 - - - F4 - - - Bb2+G4 - - - A4 - - - F3+C5', .60, -16); strings(S(2026), E(2027) + .5, 'F3 C4 A4', -18, 1.2, 1.5); phrase(S(2026) + .2, 'F3+A4 - C5 - F5 - - - C5', .58, -15); doom(S(2028), S(2035) + 1.5, E(2035), -7)
 # ---------------------------------------------------------------- voices
+# every voice clear (the owner, 2 Jan 2027: "the narrator and the characters should be very clear"): less mud at 300 Hz, more of what makes words easy to hear (2 to 5 kHz), a little air, and quiet word ends lifted towards the loud ones
+def clear(x, hp):
+    x = filt(x, 'hp', hp); x = x - .22 * filt(x, 'bp', [210, 400], 1) + .42 * filt(x, 'bp', [2100, 5200], 1) + .28 * filt(x, 'hp', 7500, 1)
+    e = np.sqrt(sg.fftconvolve(x ** 2, np.hanning(2400) / 1200, 'same').clip(1e-9)); top = np.percentile(e, 92); gain = np.clip((top / np.maximum(e, top * .12)) ** .35, 1, 1.9) * np.clip((e / (top * .06)) ** 1.0, 0, 1); x = x * np.convolve(gain, np.ones(480) / 480, 'same'); return nv(x)
 nv = lambda x: x / np.sqrt(np.mean(x[np.abs(x) > .02 * np.abs(x).max() * 2] ** 2)); missing = []
 WHO = dict(N=(1.0, 0, 70, None), Y=(.97, .6, 90, None), M=(.97, .7, 85, None), A=(.95, .7, 100, None), H=(.98, 1, 140, 'arena'), B=(1.0, 1, 110, 'arena'), F=(1, 1, 130, 'hall'), G=(1.05, 1, 55, 'arena'), C=(.9, 1, 150, 'arena'), L=(.95, 1, 140, 'tent'))
 for l in D['lines']:
     f = f"{H}audio/{l['id']}.wav"
     if not os.path.exists(f): missing.append(l['id']); continue
-    x, s = sf.read(f); x = x if x.ndim == 1 else x.mean(1); x = x if s == SR else sg.resample_poly(x, SR, s); g, wet, hp, w = WHO[l['who']]; x = filt(nv(x), 'hp', hp); q = ROOM[w or place(at_shot(l['s'])['n'])] if l['who'] != 'N' else None; y = hall(x, q[0], q[1], q[2] * wet) if q and wet else x; put(voice, y, l['t0'], VO * g)
+    x, s = sf.read(f); x = x if x.ndim == 1 else x.mean(1); x = x if s == SR else sg.resample_poly(x, SR, s); g, wet, hp, w = WHO[l['who']]; x = clear(nv(x), hp); q = ROOM[w or place(at_shot(l['s'])['n'])] if l['who'] != 'N' else None; y = hall(x, q[0], q[1], q[2] * wet * .6) if q and wet else x; put(voice, y, l['t0'], VO * g)
 missing and print('not spoken yet:', missing)
 # what lies under a voice goes a little down while it speaks
 e = np.abs(voice).max(1); n = int(.02 * SR); e = np.maximum.reduceat(e, np.arange(0, N, n)); e = sg.lfilter([.18], [1, -.82], np.minimum(1, e / .12)); e = np.maximum(e, np.concatenate([e[4:], np.zeros(4)])); duck = np.interp(np.arange(N), np.arange(len(e)) * n, e).astype(F4)[:, None]
-mix = voice + people * (1 - .50 * duck) + things * (1 - .22 * duck) + beds + tune * (1 - .28 * duck)
+mix = voice + people * (1 - .62 * duck) + things * (1 - .40 * duck) + beds * (1 - .30 * duck) + tune * (1 - .42 * duck)
+_sos = sg.butter(2, [500, 5000], 'bp', fs=SR, output='sos'); WANT = 13.; rest = mix - voice; down = np.zeros(N, F4); _bad = []
+# every line has to be easy to understand: voice against all the rest, 500 to 5000 Hz. Where it is less than WANT dB the rest goes down further for that line, softly
+def _over(l): i, j = int(l['s'] * SR), int(l['e'] * SR); return 20 * np.log10(rms(sg.sosfilt(_sos, voice[i:j].mean(1))) / max(rms(sg.sosfilt(_sos, rest[i:j].mean(1))), 1e-7))
+for l in D['lines']:
+    d = WANT - _over(l)
+    if d > 0: i, j = int((l['s'] - .05) * SR), int((l['e'] + .05) * SR); down[i:j] = np.maximum(down[i:j], d)
+down = sg.fftconvolve(down, np.hanning(int(.3 * SR)) / np.hanning(int(.3 * SR)).sum(), 'same'); rest *= (10 ** (-down / 20))[:, None].astype(F4); mix = voice + rest
+print('voice over the rest, the ten worst lines now (dB):', sorted((round(float(_over(l)), 1), l['id'], l['who']) for l in D['lines'])[:10])
 for c in D['clips']:   # the finished pieces bring their own sound
     f = f"{H}../{c['clip']}/audio/mix.wav"; x, s = sf.read(f, start=int(c['a'] * SR), stop=int(c['b'] * SR)); i = int(c['s'] * SR); k = {'opening': 1.0, 'fight': 1.0}[c['clip']]; x = fade(x, .01, .02); mix[i:i + len(x)] = mix[i:i + len(x)] * np.minimum(1, np.linspace(1, 0, len(x)) * 12 - 11).clip(0, 1)[:, None] + x * k
 mix *= np.interp(np.arange(N) / SR, [0, D['end'] - .5, D['end']], [1, 1, 0])[:, None]

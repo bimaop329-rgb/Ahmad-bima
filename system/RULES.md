@@ -66,6 +66,12 @@ One list for both chats, made on 1 Jan 2027 from every instruction we have. In b
 - L9. Every film has one script, one `wishes.md` with every wish, one `checklist.md`. Each picture is checked against the wishes.
 - L10. Thumbnail: hero very big, strong face, glossy, one impossible thing, a very short sign. (D-017, D-026)
 - L11. Breakfast without Dad, Max without hair in a shirt, the watch counts the power: rules of one film stand in its own `wishes.md`, not here.
+- L12. People who laugh move like real people: a breath, a burst, bent over, out of breath, hands that do something, everybody at an own moment. Laughing sounds are clean recordings of young teenagers. (`engine/laugh.js`, `sounds/laughs.py`; 2 Jan 2027)
+- L13. Whoever turns round turns his body, not only the head. (2 Jan 2027; `kit.js` does it for every far look)
+- L14. The camera does not cut fast: a picture with words stays at least 2 s, a second camera only in long sentences. Fights may be quicker. (2 Jan 2027)
+- L15. Fainting and waking up are seen through the person's own eyes. (2 Jan 2027)
+- L16. In a fight the camera flies: close on faces and fists, round the fighters, as in anime and films, never one flat side view. A punch sounds like a real punch: body and low boom, no click. Do not overdo it. (`F_()`, `sounds/punch.py`, `00_BIBLE/study-punches.md`; 2 Jan 2027)
+- L17. A beaten opponent really loses on the screen, and we see it in his face and body. Nobody is punched once and then gone. (2 Jan 2027)
 
 ## T. Technique that cost us time once
 - T1. New container: `./setup-cloud.sh` (not `animation-skills/kit/setup.sh`). Before rendering: `export HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium GL=swiftshader NODE_PATH=$PWD/animation-skills/kit/node_modules`.

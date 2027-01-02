@@ -7,7 +7,7 @@
  "productions": [
   {"id": "wobbly-bridge", "format": "short", "title": "They Built a Footbridge That Couldn't Handle Feet", "folder": "videos/wobbly-bridge", "stage": "final", "state": "waiting", "next": "Posted 1 Jan. 1,360 views after 9 hours, 66.4% stayed. On 3 Jan: a picture of the retention curve",
    "approvals": {"idea": ["i want the bridge script", "2027-01-01"], "script": ["i want the bridge script", "2027-01-01"], "animation": ["Bro, I think everything is good. It's only that the laugh is somehow", "2027-01-01"]}},
-  {"id": "laughed-at", "format": "long", "title": "What If You Got STRONGER Every Time Someone LAUGHED at You?", "folder": "studio/tests/film", "stage": "final", "state": "waiting", "next": "your word on the whole film",
+  {"id": "laughed-at", "format": "long", "title": "What If You Got STRONGER Every Time Someone LAUGHED at You?", "folder": "studio/tests/film", "stage": "final", "state": "working", "next": "second round after the owner's words: new fight, laughing, builders, sounds are built; then the owner picks the narrator, then the whole film is drawn once more",
    "approvals": {"idea": ["keep it like that", "2026-12-31"], "script": ["No problem, bro. [...] This is okay", "2027-01-01"], "assets": ["yes the hoodie is good", "2027-01-01"], "places": ["So now cross-check everything and make sure that everything is right, and then tell me that everything is right, then we start building the video.", "2027-01-02"]}},
   {"id": "zipper", "format": "short", "title": "The First Zipper Kept Opening by Itself", "folder": "videos/zipper", "stage": "script", "state": "on_hold", "next": "11 second try-out made. Full script only if the owner picks it",
    "approvals": {}},
