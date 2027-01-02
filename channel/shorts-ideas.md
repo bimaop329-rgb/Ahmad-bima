@@ -51,3 +51,10 @@ Big on YouTube now in this kind: How Mine Salting Worked 9.4 M (1 month), Just a
 | 3 | He Sold the Eiffel Tower. Twice | nobody believes him; the buyer gets suspicious | he asks for a bribe, so he looks like a real official | the third buyer is a policeman | Real: Victor Lustig, 1925; who told the police differs by source |
 | 4 | He Stopped an Army With Balloons | a real plane flies over; a cow leans on a tank | inflatable tanks and loudspeakers | the tank flies away | Real: the Ghost Army, 1944, 1,100 men |
 | 5 | He Put Guards Around Potatoes So People Would Steal Them | nobody wants them; they call them poison | the guards go home at night on purpose | the guards steal them too | A legend told about Parmentier; say "the story goes" |
+
+**After round 3 the owner said: no "oops" any more, only when he asks.** The oops columns above are kept as history and are not used. New endings for round 3:
+1. Robot: Napoleon walks away beaten, the lid opens, a tiny man climbs out and asks for a sandwich: "The smartest machine in the world... was hungry."
+2. Castle: the king laughs and keeps his word: he had said "anything".
+3. Eiffel Tower: the buyer is too ashamed to tell anyone, so he comes back and sells it again.
+4. Balloons: a whole army turns around, and the winners let the air out and pack their tanks in a bag.
+5. Potatoes: everybody eats potatoes, and he never had to ask once.

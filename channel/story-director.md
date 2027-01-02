@@ -1,6 +1,6 @@
 # Story director: stories built on one strange rule
 
-> Pasted by the owner on 2 Jan 2027, kept word for word below. Order for a Short stays as in `channel/shorts-guide.md`: first 5 short ideas, the owner chooses, then the full output of part 11 for the chosen one, then his yes, then pictures. Its rules (one hero, hide the answer, 40 to 65 s, captions of 1 or 2 words, an oops moment, no arrows) still count.
+> Pasted by the owner on 2 Jan 2027, kept word for word below. Order for a Short stays as in `channel/shorts-guide.md`: first 5 short ideas, the owner chooses, then the full output of part 11 for the chosen one, then his yes, then pictures. Its rules (one hero, hide the answer, 40 to 65 s, captions of 1 or 2 words, no arrows, no "oops" unless the owner asks) still count.
 
 PREMISE-DRIVEN ANIMATED STORYTELLING DIRECTOR
 
