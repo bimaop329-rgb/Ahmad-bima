@@ -2,7 +2,9 @@
 
 **Shared system for both chats since 1 Jan 2027: start at `system/README.md`** (rules, pipeline, nine specialists, quality sheet, board). This file stays the newest state of the long videos.
 
-**NEWEST (1 Jan 2027, midnight): new ending with Mom in the arena, calm, with her aura, Spark training behind her on a bench at the side (`tests/film/s20b.js`, D-074, D-075, wishes 71 to 78), sent to the owner as pictures. Still WAITING for the go-ahead for the video.**
+**NEWEST (2 Jan 2027, 00:45 UTC): the owner asked to cross-check everything and THEN START THE VIDEO. Checked and told to the owner; the video is being made.** Order: changed lines spoken (`voice.py`), `timeline.py`, all scenes drawn as pieces (`tests/film/tools/rs2.sh`, times from `seg.py`; every piece that exists is skipped), opening and fight clips drawn again (`guard` fists), `tests/film/sound.py` (new: long fight, five fighters, ending), join, `engine/qc.py`, send as mp4. About 15:45.
+
+**BEFORE (1 Jan 2027, midnight): new ending with Mom in the arena, calm, with her aura, Spark training behind her on a bench at the side (`tests/film/s20b.js`, D-074, D-075, wishes 71 to 78), sent to the owner as pictures. Still WAITING for the go-ahead for the video.**
 
 **BEFORE (1 Jan 2027, night): all points of the owner's big picture feedback are built (wishes 43 to 70 in `05_SCRIPTS/laughed-at/wishes.md`):** longer fight (`tests/film/s13.js` 1318 to 1328), the five fighters enter with their powers and he blocks Mammoth (`s17.js` 1712 to 1720), realistic elephant, things really held (`grip()`, `palm()`), legs on both crowds, water instead of paint. script.txt and `film.txt` are up to date (929.6 s). Next: new picture book to the owner, then WAIT for the go-ahead.
 

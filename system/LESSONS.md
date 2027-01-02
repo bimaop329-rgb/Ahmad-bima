@@ -23,6 +23,7 @@ Read the last rows before starting. Columns: where it happened, what was weak an
 | 2 Jan | Laughed At pictures | sad and worried people looked calm or angry (owner: "make sure that your face expressions are accurate") | sad eyes, brows and mouths drawn again in `hero.js` | Put the spoken line beside each picture and name the feeling |
 | 2 Jan | Laughed At pictures | the fist that wins the fight stopped short of the body; fists hung like paws (own check) | target taken from the posed body, `guard` turns fists like a boxer | Look at each blow at the moment of contact, not at the picture after it |
 | 2 Jan | Laughed At pictures | the watch said 312 while 40,000 people laughed (own check) | numbers follow the rule "one person, one kilo" | Numbers stand in `checklist.md` of the film |
+| 2 Jan 2027 | Laughed At: one frame took 1.5 to 7 seconds, the film would have taken a day | Measure each drawing pass first (`gl.finish` + `readPixels` after it). The background is now looked up once and kept while the camera stands (`plate.js`), only people in view are drawn, their light is worked out at the mesh points, and the inside picture is 1.25x instead of 1.5x (no visible difference): about 0.3 s a frame with four browsers (`tests/film/tools/work.sh`) |  |  |
 
 
 ## Goals for the next videos

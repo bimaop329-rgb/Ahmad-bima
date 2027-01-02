@@ -94,6 +94,7 @@ Y: Mom, clap for me.
 @809 1.6
 @810 Y: Every day, Max. Every single day you laughed at me. Did you ever say well done? Even once?
 @811 M: No.
+= .7
 @812 N: He could explain it. You can see him almost do it. Then he puts his phone in his bag, and he walks to the door.
 @813 M: Don't skip breakfast.
 @814 N: That's it. Ten years, and that's all he says.
@@ -120,6 +121,7 @@ Y: Mom, clap for me.
 @1101 N: Nobody laughs. They have seen this a thousand times. It is usually over now.
 %clip fight 10.2 23.7
 @1102 N: One.
+= .5
 %clip fight 23.7 25.6
 @1103 2.6
 @1104 2.4
@@ -239,6 +241,7 @@ Y: Mom, clap for me.
 @1908 2.6
 @1909 N: Sixteen years. You have never heard that laugh. It sounds exactly like Max.
 @1910 N: One.
+= .9
 @1911 2.0
 @1912 N: You don't ask. In this family, everybody almost says something.
 ## 20
@@ -268,7 +271,9 @@ Y: Mom, clap for me.
 @2022 N: You have no idea what to say to that. So you take the cereal bowl from his chair. With the milk. And you put it on your head.
 @2023 2.0
 @2024 M: Ha!
+= .5
 @2025 N: Two.
+= .9
 @2026 2.8
 @2027 2.6
 @2028 3.6
