@@ -30,8 +30,9 @@ export const pose = (q, w = {}) => { const seed = typeof w === 'number' ? w : w.
   if (clap) { const h = K.still ? .3 : Math.abs(sin(K.t * 11.5 + seed * 2.1)); p.lHand = [.035 + .17 * h, p.lHand[1], p.lHand[2]]; p.rHand = [-.035 - .17 * h, p.rHand[1], p.rHand[2]]; }
   return p; };
 // the camera stands still; a long sentence gets a second, closer picture of the one it is about. o.cut = [time, { zoom, pan }], or 0 for none; o.main = number of the person
-const box_ = z => Math.max(0, .572 - .5 / z), lim = c => ({ ...c, pan: (c.pan || [0, 0]).map(v => cl(v, -box_(c.zoom || 1), box_(c.zoom || 1))) });
-const closer = (s, cam, w, k = 1.38) => { const c = s.cam(cam), z = Math.min(2.35, (cam.zoom || 1) * k), q = scr(w.at_('head').map((v, i) => i === 1 ? v + .08 : v), c), P = cam.pan || [0, 0], x = (q[0] / W - .5) / (cam.zoom || 1) + P[0], y = (.5 - q[1] / H) / (cam.zoom || 1) + P[1]; return lim({ zoom: z, pan: [x, y - .12 / z] }); };
+const box_ = z => Math.max(0, .572 - .5 / z), lim = c => ({ ...c, pan: (c.pan || [0, 0]).map((v, i) => { const b = box_(c.zoom || 1) * (i ? 1 : W / H); return cl(v, -b, b); }) });
+const PRO = new T.PerspectiveCamera(), closer = (s, cam, w, k = 1.38) => { const c = s.cam(cam), z0 = cam.zoom || 1, z = Math.min(2.35, z0 * k), P = cam.pan || [0, 0], h = w.at_('head'); PRO.fov = c.fov; PRO.aspect = W / H; PRO.position.set(...c.at); PRO.up.set(0, 1, 0); PRO.lookAt(...c.look); PRO.updateProjectionMatrix(); PRO.updateMatrixWorld(); const q = new T.Vector3(h[0], h[1] + .08, h[2]).project(PRO), x = P[0] + q.x / 2 * W / H / z0, y = P[1] + q.y / 2 / z0;   // pan counts in heights of the whole picture
+  return lim({ zoom: z, pan: [mix(P[0], x, .8), y - .12 / z] }); };
 // shadows under the feet; the fighters are bigger than their model
 const feet_ = (w, p) => { const z = /RIVAL/.test(w.cid) ? 1.62 : /BOULDER|VIPER|MAMMOTH|SPARK|HAMMER/.test(w.cid) ? 1.5 : 1; return ['foot.L', 'foot.R'].map(b => { const q = w.at_(b).map((v, i) => p.at[i] + (v - p.at[i]) * z); return [q[0], q[1] - .05 * z, q[2], .17 * z]; }); };
 let lastCut = {};
