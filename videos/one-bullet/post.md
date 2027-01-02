@@ -4,7 +4,6 @@
 
 **Description:**
 One kid. One bullet. Four outlaws. And he missed... or did he? 🍭
-Watch the water tower. 👀
 
 What would YOU do with only one bullet? Tell me below 👇
 
@@ -20,4 +19,4 @@ An invented story, drawn and animated for Oopsbolt.
 
 **Length:** 65 s (new voice B). **Script:** `script.md`. Invented: everything.
 
-**How it was put together:** the scenes were rendered one by one (`render.js clip` with exact frames) and joined; sound `film/sound.py 65.2`, then +4 dB and a limiter: -15.9 LUFS, peak -1 dBFS.
+**How it was put together:** the scenes were rendered one by one (`render.js clip` with exact frames) and joined; sound `film/sound.py 65.2`, then +4 dB and a limiter: -14.2 LUFS, peak -2 dBFS.
