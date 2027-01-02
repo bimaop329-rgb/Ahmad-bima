@@ -1,7 +1,7 @@
 # The sound of the whole film: voices in front, real recorded people and things, quiet places, a little music only where the story is quiet (D-046). No whooshes, no cartoon noises.
 # Reads timeline.json (times), audio/ (voices), ../../sounds/real (CC0 recordings), ../opening and ../fight audio/mix.wav.   kit python sound.py [from to] -> audio/film.wav
 import os, sys, json, math, re, numpy as np, soundfile as sf, scipy.signal as sg, functools, subprocess
-H = os.path.dirname(os.path.abspath(__file__)) + '/'; R = os.path.realpath(H + '../../sounds/real') + '/'; SR = 48000; D = json.load(open(H + 'timeline.json')); END = D['end'] + .6; N = int(END * SR)
+H = os.path.dirname(os.path.abspath(__file__)) + '/'; R = os.path.realpath(H + '../../sounds/real') + '/'; SR = 48000; sys.path.insert(0, os.path.realpath(H + '../../sounds')); import punch as PU, laughs as LA; D = json.load(open(H + 'timeline.json')); END = D['end'] + .6; N = int(END * SR)
 F4 = np.float32; rng = np.random.default_rng(7); T_ = lambda d: np.arange(int(d * SR)) / SR
 filt = lambda x, k, f, o=2: sg.sosfilt(sg.butter(o, f, k, fs=SR, output='sos'), x, axis=0)
 rms = lambda x: float(np.sqrt(np.mean(np.square(x)))) + 1e-9; dB = lambda v: 10 ** (v / 20)
@@ -12,9 +12,11 @@ def put(bus, x, at, g=1, pan=0):
     if i < 0: x = x[-i:]; i = 0
     n = min(len(x), N - i)
     if n > 0: bus[i:i + n] += (x[:n] * g).astype(F4)
+# single laughs: clean recordings in place of the old ones, which had no high tones (the owner heard a radio). Max = m1 m2 m7, mom = w2 w4 w5
+AS = dict(m7=('teen_b6', 0, -1.5), m1=('teen_b6', 3.0, -1.5), m2=('teen_b2', 0, -1), m3=('teen_b7', 0, 0), w2=('teen_g8', 0, -2), w4=('teen_g9', 0, -2), w5=('teen_g13', 0, -2))
 @functools.lru_cache(None)
 def real(n):
-    p = subprocess.run(['ffmpeg', '-v', 'error', '-i', R + n + '.mp3', '-f', 'f32le', '-ar', '48000', '-ac', '2', '-'], capture_output=True, check=True).stdout; x = np.frombuffer(p, F4).reshape(-1, 2).astype(float); return x / loud(x)
+    n, cut, st = AS.get(n, (n, 0, 0)); p = subprocess.run(['ffmpeg', '-v', 'error', '-i', R + n + ('.mp3' if os.path.exists(R + n + '.mp3') else '.ogg'), '-f', 'f32le', '-ar', '48000', '-ac', '2', '-'], capture_output=True, check=True).stdout; x = np.frombuffer(p, F4).reshape(-1, 2).astype(float)[int(cut * SR):]; x = pitch(x, st) if st else x; return x / loud(x)
 @functools.lru_cache(None)
 def ir(sec, bright): n = int(sec * SR * 1.3); q = np.random.default_rng(3); h = q.standard_normal((n, 2)) * np.exp(-np.arange(n) / SR * 6.9 / sec)[:, None]; h[:int(.014 * SR)] = 0; h = filt(filt(h, 'lp', bright), 'hp', 180); return h / np.sqrt((h ** 2).sum(0))
 def hall(x, sec, bright, wet):
@@ -41,19 +43,20 @@ def snd(at, name, db, a=0, d=None, st=0, pan=0, lp=None, hp=None, fin=.005, fout
     if pan: x = x * np.array([np.sqrt((1 - pan)), np.sqrt((1 + pan))])
     put(things if bus is None else bus, x, at, VO * dB(db))
 KIND = dict(kids=(['kids1', 'kids2', 'kids3', 'aud6', 'small_laugh'], (0, 3)), laugh=(['aud5', 'aud6', 'aud7', 'aud8', 'aud9', 'aud10'], (-1.5, 1.5)), bus=(['kids2', 'small_laugh', 'aud8'], (0, 3)), few=(['m1', 'm3', 'm7', 'w3', 'small_laugh'], (-1, 1)), clap=(['app1', 'app2', 'app3'], (-1, 1)), clapkids=(['app_mid', 'app_small', 'app1'], (0, 2)), fewclap=(['app_light', 'app_small'], (-1, 1)), cheer=(['cheer1', 'cheer2', 'cheer3', 'cheer6', 'cheer7'], (-1.5, 1.5)), awe=(['gasp2', 'gasp3'], (-2, 1)), murmur=(['murmur', 'murmur2'], (-2, 1)))
+FOLK = dict(kids=(22, 0, .5), laugh=(38, -.6, .5), bus=(9, .4, .5), few=(4, -4, 0))   # laughing: how many people, half tones, how many girls
 def crowd(kind, a, b, db, up=.25, down=.45, copies=3, where=None, seed=0, swell=1, lp=None):   # many people out of several recordings, each at another place and height; from a to b
     a, b = float(a), float(b); q = np.random.default_rng(int(a * 10) + seed); files, (lo, hi) = KIND[kind]; n = int((b - a) * SR); x = np.zeros((n, 2))
+    if kind in FOLK: m, deep, girls = FOLK[kind]; x = LA.group(max(2, round(m * min(1, .3 + .25 * copies))), b - a + .02, int(a * 10) + seed, start=min(1.6, up * 2), near=.75 if kind in ('bus', 'few') else .4, deep=deep, girls=girls)[:n]; files = []
     for f in files:
         for c in range(copies):
             y = pitch(real(f), q.uniform(lo, hi)); y = filt(y, 'lp', q.uniform(3800, 11000)); y = y[:, ::-1] if q.random() < .5 else y; t = -int(q.uniform(0, .5) * min(len(y), SR * 3)); pan = q.uniform(-.6, .6); y = fade(y * np.array([1 - max(0, pan), 1 + min(0, pan)]), .12, .2)
             while t < n: i = max(0, t); j = min(n, t + len(y)); x[i:j] += y[i - t:j - t] * q.uniform(.5, 1); t += int(len(y) * .88)
     t = np.arange(n) / SR; L = b - a; v = np.interp(t, [0, up, max(up, L * .5), L - min(down, L * .9), L], [0, 1, swell, swell, 0]); w = ROOM[where or place(at_shot(a + .05)['n'])]; x = x / rms(x); x = filt(x, 'lp', lp) if lp else x; x = x * v[:, None]; x = hall(x, *w) if w else x; put(people, x, a, VO * dB(db))
 # ---- made sounds: only weight, stone and blows (the same recipe as in tests/fight, liked by the owner) and hearts
-def blow(at, big, db, seed=1, slap=1., low=1., pan=0):
-    q = np.random.default_rng(seed); t = T_(.7); nz = lambda lo, hi, k, a=.0008: (lambda y: y / np.abs(y).max())(filt(q.standard_normal(len(t)), 'bp', [lo, hi])) * np.exp(-t * k) * np.minimum(1, t / a); f0 = 112 - 34 * big; body = np.sin(2 * np.pi * (f0 * t + 1.5 * (1 - np.exp(-t * 34)))) * np.exp(-t * (19 - 7 * big)) * np.minimum(1, t / .0015)
-    x = 1.5 * slap * nz(1300, 5600, 58) + .7 * slap * nz(2500, 9000, 170, .0003) + 1.9 * nz(420, 1500, 38) + 1.5 * nz(170, 520, 30) + (.20 + .12 * big) * low * body
-    if big > .5: x[int(.011 * SR):] += .55 * nz(300, 2600, 70)[:-int(.011 * SR)]
-    x = np.tanh(1.7 * x); x[-2400:] *= np.linspace(1, 0, 2400); x /= np.abs(x).max(); put(things, hall(x, 1.2, 3000, .14), at, dB(db), pan); put(things, hall(real('slaps')[int(q.integers(0, 12) * SR):][:int(.12 * SR)] * .05 * slap, 1.2, 3000, .1), at, dB(db))
+def blow(at, big, db, seed=1, slap=1., low=1., pan=0):   # sounds/punch.py: cloth, a real boxing recording, a real slap, a falling boom
+    put(things, PU.punch(min(1, big), seed, slap), at - PU.LEAD, dB(db - .5))
+def guard(at, db, seed=1, big=.6): put(things, PU.block(seed, big), at - PU.LEAD, dB(db))   # a blow into arms
+def swing(at, db, seed=1): x = PU.air(seed, .26, 220, 1500); put(things, hall(x, 1.2, 2600, .12), at - .24, dB(db))   # a fist that hits nothing
 def block(q, size): t = T_(.16); f = q.uniform(520, 900) / size; x = sum(filt(q.standard_normal(len(t)) * np.exp(-t * q.uniform(70, 150)), 'bp', [f * m * .86, min(f * m * 1.16, 11000)]) * a for m, a in ((1, 1), (1.73, .7), (2.6, .5), (4.1, .25))); return x / np.abs(x).max()
 def stone(at, db, n=18, seed=1, last=1.1, boom=1., tail=1.):
     q = np.random.default_rng(seed); bus = np.zeros((int((last + 2.6) * SR), 2)); g = 1
@@ -154,7 +157,7 @@ crowd('laugh', K12[0] + .55, K12[1] - .12, -9, up=.4, down=.5, copies=4); crowd(
 T1 = W(1301, 'fast') - .10; blow(T1, 1, -2, 70); stone(T1 + .05, -13, 12, 71, .9, .7); snd(T1 + .5, 'fall', -6); crowd('laugh', T1 + .7, E(1305), -13, up=.4, down=.8, copies=3, swell=.45); hearts(S(1306) + .1, E(1306), 126, -17)
 steps(S(1308) + .6, S(1308) + 1.4, .5, -17); steps(S(1309) + .5, S(1309) + 1.2, .45, -17); steps(S(1310) + .25, S(1310) + .9, .5, -18, heavy=-17); crowd('awe', S(1310) + 1.55, E(1310), -17, up=.1, copies=1); stone(S(1310) + 1.42, -21, 4, 81, .6, .5, .3)
 stone(S(1311) + 1.27, -20, 4, 82, .6, .5, .3); crowd('awe', S(1311) + 1.6, E(1311), -16, up=.1, copies=1, seed=3); stone(S(1312) + 1.45, -5, 26, 83, 1.2); crowd('awe', S(1312) + 1.7, E(1313), -16, up=.1, copies=1, seed=5)
-blow(S(1314) + 1.3, .8, -3, 84); stone(S(1314) + 1.36, -15, 10, 85, .8, .6); snd(S(1314) + 1.4, 'rubble', -13, a=1.6, d=1.0, lp=3600, fout=.5); hearts(S(1315), E(1315), 130, -18); blow(S(1316) + .75, .25, -9, 86, 1.1, .8); blow(S(1316) + 1.30, .35, -8, 87, 1.1, .8, .1); blow(S(1316) + 2.15, 1, -1, 88); stone(S(1316) + 2.2, -12, 14, 89, 1.0, .7); crowd('awe', S(1316) + 2.5, E(1317), -14, up=.1, copies=2); crowd('cheer', S(1317) + .9, E(1317) + .3, -17, up=.5, down=.4)
+swing(S(1310) + 1.35, -17, 1); swing(S(1311) + 1.2, -18, 2); swing(S(1312) + 1.4, -15, 3); guard(S(1314) + 1.3, -1, 84, 1); stone(S(1314) + 1.36, -15, 10, 85, .8, .6); snd(S(1314) + 1.4, 'rubble', -13, a=1.6, d=1.0, lp=3600, fout=.5); hearts(S(1315), E(1315), 130, -18); blow(S(1316) + .75, .25, -9, 86, 1.1, .8); blow(S(1316) + 1.30, .35, -8, 87, 1.1, .8, .1); blow(S(1316) + 2.15, 1, -1, 88); stone(S(1316) + 2.2, -12, 14, 89, 1.0, .7); crowd('awe', S(1316) + 2.5, E(1317), -14, up=.1, copies=2); crowd('cheer', S(1317) + .9, E(1317) + .3, -17, up=.5, down=.4)
 # the long fight: he is lifted up, thrown, lands; runs, slides, kicks; catches the fist; throws Grave on his back
 crowd('murmur', S(1318), S(1325) + 1.2, -23, up=.4, down=.3, lp=2600); [snd(S(1322) + d, 'rustle', -15, d=.3, st=-3, lp=3600, fout=.15) for d in (.1, .6)]
 blow(S(1318) + .85, .3, -12, 101, .8, .8); snd(S(1318) + .88, 'rustle', -7, d=.45, st=-3, lp=4200, fout=.2); snd(S(1318) + 1.3, 'gasp_m', -11, d=.45, st=3, where='arena'); crowd('awe', S(1318) + 1.1, E(1318), -16, up=.2, copies=1)
@@ -174,7 +177,16 @@ hearts(E(1505) - 1.3, E(1506) - .9, 96, -17); crowd('laugh', S(1508) + .06, E(15
 snd(W(1509, 'ha') - .03, 'm5', -6, d=.5, st=-2, fout=.12); snd(S(1510) + 1.05, 'knock', -5, a=.95, d=.5, st=-5); [snd(S(1510) + 1.05 + d, 'knock', -5 - 5 * (i + 1), a=.95, d=.4, st=-4) for i, d in enumerate((.28, .44))]
 crowd('awe', S(1510) + .1, E(1510), -18, up=.1, copies=1); snd(W(1512, 'ha') - .05, 'm6', -5, d=E(1513) - W(1512, 'ha') - 1.2, fout=1.2, where='arena')
 # 16 one thousand wins
-HIT = E(1601) - .30; hearts(S(1601) + .1, HIT - .5, 60, -16); blow(HIT, 1, 0, 95, 1.1, 1.3); stone(HIT + .03, -8, 20, 96, 1.2); stone(S(1603) + .95, -3, 34, 97, 1.5); snd(S(1603) + .95, 'gate', -7, a=10.8 if 0 else 8.0, d=1.6, st=-5, lp=3000, fout=.9); crowd('awe', S(1603) + .25, E(1603) + .6, -10, up=.1, down=.7, copies=2)
+import re as _re; HITF = float(_re.search(r'HITF = ([\d.]+)', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 's16.js')).read())[1])
+# 16 the last round: from below into the body; a wall of arms, and another one; under his arm; hook; uppercut; up over his head, and down
+hearts(S(1601) + .1, S(1601) + 1.0, 60, -16); steps(S(1601) + .82, S(1601) + 1.5, .2, -14, 'run_wood'); blow(S(1601) + 1.55, 1, 0, 95, 1.0); stone(S(1601) + 1.58, -14, 10, 96, .8, .6); snd(S(1601) + 1.62, 'm4', -11, d=.5, st=-5, where='arena', fout=.2); bed(S(1602), E(1602), 60, 260, -25, 16)
+guard(S(1608) + .85, -1, 141, .9); snd(S(1608) + .9, 'rubble', -15, a=1.6, d=.6, lp=3600, fout=.3); swing(S(1608) + 1.70, -16, 4); guard(S(1608) + 1.73, -1, 142, 1); crowd('awe', S(1608) + 1.0, E(1608), -17, up=.1, copies=1)
+swing(S(1609) + .80, -11, 5); snd(S(1609) + .7, 'rustle', -15, d=.3, st=-3, lp=3600, fout=.15); blow(S(1609) + 1.26, .75, -1, 143, 1.2); crowd('awe', S(1609) + 1.4, E(1609), -15, up=.1, copies=2, seed=3)
+swing(S(1610) + .58, -14, 6); blow(S(1610) + .62, 1, 1, 144, 1.1); snd(S(1610) + .7, 'm4', -12, a=.6, d=.4, st=-5, where='arena', fout=.2)
+snd(S(1611) + .15, 'rustle', -12, d=.6, st=-3, lp=4000, fout=.25); snd(S(1611) + .35, 'gasp_m', -9, d=.5, st=1, where='arena'); crowd('awe', S(1611) + .5, S(1611) + 2.0, -13, up=.4, down=.1, copies=2, seed=5); hearts(S(1611) + 1.0, S(1611) + 1.9, 80, -13)
+put(things, PU.slam(145), S(1611) + 2.05 - PU.LEAD, dB(2.5)); stone(S(1611) + 2.08, -3, 38, 146, 1.6); snd(S(1611) + 2.1, 'rubble', -7, a=1.6, d=1.7, lp=4600, fout=.8); snd(S(1612) + .1, 'rubble', -16, a=3.6, d=1.6, lp=3200, fout=.9); snd(S(1612) + .9, 'exhale', -11, a=1.2, d=.6, st=2, where='arena')
+# he wants to get up; the arm gives way; he hits the floor with his fist: he has lost, and he hates it
+snd(S(1613) + .15, 'rubble', -15, a=2.2, d=.9, lp=3600, fout=.3); snd(S(1613) + .35, 'm4', -11, a=.1, d=.6, st=-6, where='arena', fout=.25); thud(S(1613) + 1.32, -7, 70, 14, .7, 2600); put(things, PU.block(151, .9), S(1613) + HITF - PU.LEAD, dB(-1)); stone(S(1613) + HITF + .03, -15, 8, 152, .7, .5); snd(S(1613) + HITF + .25, 'exhale', -12, a=1.0, d=.8, st=-5, where='arena', fout=.3); crowd('awe', S(1613) + .2, E(1613), -19, up=.3, copies=1, seed=7)
 thud(S(1604) + .62, -9, 84, 20, .6, 3200); thud(S(1604) + 1.1, -7, 84, 20, .6, 3200); crowd('murmur', S(1605), E(1606), -24, lp=2500); snd(S(1607) + .9, 'app_light', -10, a=.5, d=1.3, fout=.3, where='arena'); hearts(S(1607) + 1.5, E(1607), 90, -15)
 # 17 the best sound in the world: it gets dull and far, only his heart stays near
 crowd('clap', S(1701) + .1, S(1704), -6, up=.9, down=.5, copies=3); crowd('cheer', S(1701) + .4, S(1704), -9, up=1.0, down=.5, copies=3); crowd('clap', S(1704) - .3, E(1706), -12, up=.4, down=.7, copies=3, lp=420); crowd('cheer', S(1704) - .3, E(1706), -12, up=.4, down=.7, copies=2, lp=380); crowd('cheer', E(1706) - .6, E(1708), -13, up=.5, down=.4, copies=2, lp=2400); crowd('cheer', E(1708) - .3, S(1716) + .6, -16, up=.4, down=.9, copies=2, seed=5)
@@ -204,13 +216,13 @@ snd(W(2016, 'letter') - .1, 'rustle', -18, d=.8, st=3, fout=.3)
 clink(W(2022, 'take') + .5, -25, 2400); POUR = W(2022, 'put') + .95; snd(POUR, 'pour', -7, a=.4, d=2.0, st=-2, fout=.8); [clink(POUR + .2 + .11 * i + .05 * rng.random(), -31 - i, 3200 + 300 * rng.random()) for i in range(7)]; thud(POUR + .1, -22, 150, 30, .6, 2600); [snd(S(2023) + .35 + .55 * i, 'splash2', -27, d=.12, st=6) for i in range(3)]
 snd(W(2024, 'ha') - .05, 'm2', -6); snd(S(2025) + .1, 'm7', -12, d=1.7, fout=.6); hearts(S(2027) + .2, E(2027), 72, -19)
 # the last picture: the empty arena at night. Fire, a deep quiet hum round her, his feet and his lightning that come past, a breath, and her eyes
-bed(S(2028), E(2035), 45, 300, -24, 9); loop(S(2028), E(2035), 'fire', -25, lp=4200); hum(S(2028) + .2, E(2035), -24)
+bed(S(2028), E(2035), 45, 300, -24, 9); loop(S(2028), E(2035), 'fire', -25, lp=4200); hum(S(2028) + .2, E(2035), -27)
 for a, b, x0 in ((S(2028), E(2028), 1.2), (S(2032), E(2032), 2.2)):   # one round a second: loudest when he is near (the angle of s20b.js)
     for k in range(9):
         t = a + ((math.pi / 2 - x0) / (2 * math.pi) + k)
         if a + .1 < t < b: zap(t - .12, -7 if a > S(2028) else -10, .34, k + int(a), .4); steps(t - .2, t + .2, .12, -13, 'run_wood')
 zap(S(2034), -14, .3, 31, .2); snd(S(2034) + .05, 'rubble', -19, a=1.6, d=.5, lp=3400, fout=.3); [snd(S(2034) + d, 'exhale', -7, a=1.2, d=.55, st=3, where='arena', fout=.2) for d in (.45, 1.15, 1.85)]; snd(S(2034) + 2.25, 'rustle', -19, d=.5, lp=3600, fout=.25)
-zap(S(2034) + 2.85, -4, .5, 32, .1); steps(S(2034) + 2.9, S(2034) + 3.6, .12, -16, 'run_wood'); zap(S(2034) + 3.75, -12, .3, 33, .4); thud(S(2035) + 1.5, -6, 48, 5, .25, 700)
+zap(S(2034) + 2.85, -4, .5, 32, .1); steps(S(2034) + 2.9, S(2034) + 3.6, .12, -16, 'run_wood'); zap(S(2034) + 3.75, -12, .3, 33, .4); 0
 # ---------------------------------------------------------------- music: soft low strings that stay on one note, a few piano notes. Only where the story is quiet
 NOTE = lambda s: 440 * 2 ** (({'C': -9, 'D': -7, 'E': -5, 'F': -4, 'G': -2, 'A': 0, 'B': 2}[s[0]] + s.count('#') - s.count('b') + 12 * (int(s[-1]) - 4)) / 12)
 def strings(a, b, notes, db, up=1.6, down=1.8, bright=900):
@@ -231,10 +243,28 @@ strings(S(1101), E(1101), 'D2 A2', -20); strings(S(1105) - 1, E(1105) + .3, 'D2 
 strings(S(1702) + .5, E(1706), 'F2 C3 A3', -14, 2, 1.5, 700); strings(S(1709), E(1710) - .12, 'D2 D3 Eb3', -16, 2, .05); strings(S(1801) + .4, E(1804), 'D3 A3', -20); strings(S(1805), E(1808), 'F2 C3 F3 A3', -17, 2, 2.5)
 phrase(S(1807) + .3, 'F4 - A4 - C5 - A4 - -', .55, -15); phrase(S(1809) + .2, 'F3+C5 - A4 - Bb4 - G4 - E3+G4 - C5 - A4 - F4 - -', .56, -15); strings(S(1813), E(1816) + .5, 'D3 A3 F4', -18, 2.5, 2); phrase(S(1813) + .5, 'D3+A4 - F4 - G4 - - - Bb2+F4 - D4 - E4 - - -  F3+A4 - C5 - A4 - - - C3+G4 - E4 - D4 - - -', .60, -16); strings(S(1817) - .3, E(1818), 'D2 A2 D3', -15, .8, .7)
 strings(S(1920) + .4, E(1902) + .5, 'F3 C4', -21, 2.5, 2); phrase(S(1920) + 1.0, 'F4 - C5 - A4 - - - G4 - Bb4 - A4', .62, -18); phrase(S(1908) + .9, 'F3+A4 - C5 - F5 - C5 - Bb2+D5 - C5 - A4 - - -', .55, -15); strings(S(1908) + .5, E(1912) + .6, 'F3 A3 C4', -18, 2, 2.2)
+def doom(a, hit_, end, db):   # the mother in the arena: slow, heavy and dark. One deep blow a bar, a growling bass that bends down, men who sing one note, a cold bell. Ours, no borrowed tune
+    BAR = 2.0; d = end - a; n = int((d + 2) * SR); t = np.arange(n) / SR; x = np.zeros((n, 2)); q = np.random.default_rng(66)
+    def add(y, at, g, pan=0): i = int(at * SR); m = min(len(y), n - i); m > 0 and x.__setitem__(slice(i, i + m), x[i:i + m] + (y if y.ndim == 2 else np.stack([y * (1 - max(0, pan)), y * (1 + min(0, pan))], 1))[:m] * g)
+    def bass(f, L, g, f2=None):   # an 808 that is driven hard: the low tone for big speakers, its edge for the small ones of a tablet
+        u = T_(L); fr = np.full(len(u), f) if f2 is None else f * (f2 / f) ** np.clip((u - L * .45) / (L * .25), 0, 1); ph = 2 * np.pi * np.cumsum(fr + 60 * np.exp(-u * 38)) / SR; y = np.tanh(3.2 * np.sin(ph) * np.exp(-u * 1.1)) * np.minimum(1, u / .004) * np.minimum(1, (L - u) / .08); return (y + .35 * filt(np.tanh(6 * y), 'bp', [180, 900])) * g
+    def choir(notes, L, g, dark=1.):   # "ooh": many voices, each a little beside the other
+        u = T_(L); y = np.zeros((len(u), 2))
+        for nn in notes.split():
+            for c in range(7): f = NOTE(nn) * 2 ** (q.uniform(-14, 14) / 1200); ph = 2 * np.pi * (f * u + .004 * f / 5 * np.sin(2 * np.pi * (4.4 + q.random()) * u + 6 * q.random())) + 6 * q.random(); v = sum(np.sin(h * ph) / h * (np.exp(-((h * f - 330) / 150) ** 2) + .55 * np.exp(-((h * f - 760 * dark) / 170) ** 2) + .10 * np.exp(-((h * f - 2500) / 400) ** 2) + .05) for h in range(1, 20) if h * f < 5000); pn = q.uniform(-.8, .8); y += np.stack([v * np.sqrt((1 - pn) / 2), v * np.sqrt((1 + pn) / 2)], 1)
+        return y / np.abs(y).max() * np.interp(u, [0, min(.5, L * .3), L - min(.9, L * .4), L], [0, 1, 1, 0])[:, None] * g
+    H_ = hit_ - a; bars = int(np.ceil(H_ / BAR)); first = H_ - bars * BAR; line = [('D1', None), ('D1', None), ('F1', 'Eb1'), ('D1', None)]; song = ['D3 A3', 'D3 A3', 'D3 F3 A3', 'D3 F3 Bb3']
+    for k in range(bars):
+        at = first + k * BAR; lift = .55 + .45 * k / max(1, bars - 1)
+        if at < 0: continue
+        add(PU.boom(120, 38, 1.5, 3.0, 22), at, .95 * lift); add(filt(PU.hit_of('thump1', .3, -5), 'lp', 1800), at, .5 * lift); b0, b1 = line[k % 4]; add(bass(NOTE(b0), 1.5, 1, b1 and NOTE(b1)), at, .40 * lift); k > 1 and add(PU.boom(110, 42, .7, 6, 24), at + 1.5, .5 * lift); k > 1 and add(bass(NOTE(b0), .45, 1), at + 1.5, .28 * lift)
+        add(choir(song[k % 4], BAR + .7, 1), at, .34 * lift); u = T_(2.2); bell = sum(np.sin(2 * np.pi * NOTE(('D5', 'A4', 'F5', 'Eb5')[k % 4]) * m * u) * np.exp(-u * kk) * g for m, kk, g in ((1, 1.8, 1), (2.01, 3, .5), (2.97, 4.5, .35), (4.2, 7, .2))); add(bell, at + 1.0, .045 * lift, (-.4, .4)[k % 2])
+    L = d - H_; add(PU.boom(140, 34, 1.9, 2.2, 18), H_, 1.5); add(bass(NOTE("D1"), max(.6, L), 1), H_, .6); add(choir('D2 D3 A3 Eb4', max(.7, L + .05), 1, 1.25), H_, .62); add(filt(q.standard_normal((int(.5 * SR), 2)) * np.exp(-T_(.5) * 9)[:, None], 'lp', 1500), H_, .22)
+    x = hall(x, 2.6, 2400, .38)[:n]; x = np.tanh(x * 1.1); x *= np.interp(t, [0, .05, d - .06, d], [0, 1, 1, 0])[:, None]; put(tune, x[:int(d * SR)], a, dB(db))
 def theme(at, db, n=99):
     seq = ('F3+A4 - C5 - A4 - G4 - Bb2+F4 - D4 - F4 - G4 - D3+A4 - - - F4 - E4 - C3+G4 - - - - - - -').split(); phrase(at, ' '.join(seq[:n]), .60, db)
 strings(S(2001) + .5, E(2003), 'F3 C4', -21, 2.5, 2); theme(S(2002) + .6, -19, 16); strings(S(2004), E(2006) + .3, 'D3 A3 F4', -18); strings(S(2007), E(2009), 'Bb2 F3 D4', -20, 2, 2); strings(S(2010) - .3, E(2010) + .5, 'D3 A3 F4', -17); theme(S(2010), -17, 12); strings(S(2011), E(2015), 'F3 C4 A4', -21, 1.5, 1.5); phrase(S(2011) + .3, 'F4 - C5 - A4 - C5 - ' * 3, .55, -20)
-strings(S(2016), E(2016) + .3, 'Bb2 F3', -20, 2, 2); strings(S(2017), E(2018) + .6, 'F2 C3 A3 F4', -15, 2, 2.5); theme(S(2017) + .1, -14, 17); strings(S(2020), E(2021) + .8, 'D3 A3 F4', -17, 2, 2.5); phrase(S(2020) + .5, 'D3+A4 - - - F4 - - - Bb2+G4 - - - A4 - - - F3+C5', .60, -16); strings(S(2026), E(2027) + .5, 'F3 C4 A4', -18, 1.2, 1.5); phrase(S(2026) + .2, 'F3+A4 - C5 - F5 - - - C5', .58, -15); strings(S(2028), S(2035) + 1.5, 'D2 D3 A3', -15, 1.5, .05); strings(S(2035) + 1.5, E(2035), 'D2 A2 Eb3', -12, .04, .25, 1300)
+strings(S(2016), E(2016) + .3, 'Bb2 F3', -20, 2, 2); strings(S(2017), E(2018) + .6, 'F2 C3 A3 F4', -15, 2, 2.5); theme(S(2017) + .1, -14, 17); strings(S(2020), E(2021) + .8, 'D3 A3 F4', -17, 2, 2.5); phrase(S(2020) + .5, 'D3+A4 - - - F4 - - - Bb2+G4 - - - A4 - - - F3+C5', .60, -16); strings(S(2026), E(2027) + .5, 'F3 C4 A4', -18, 1.2, 1.5); phrase(S(2026) + .2, 'F3+A4 - C5 - F5 - - - C5', .58, -15); doom(S(2028), S(2035) + 1.5, E(2035), -7)
 # ---------------------------------------------------------------- voices
 nv = lambda x: x / np.sqrt(np.mean(x[np.abs(x) > .02 * np.abs(x).max() * 2] ** 2)); missing = []
 WHO = dict(N=(1.0, 0, 70, None), Y=(.97, .6, 90, None), M=(.97, .7, 85, None), A=(.95, .7, 100, None), H=(.98, 1, 140, 'arena'), B=(1.0, 1, 110, 'arena'), F=(1, 1, 130, 'hall'), G=(1.05, 1, 55, 'arena'), C=(.9, 1, 150, 'arena'), L=(.95, 1, 140, 'tent'))

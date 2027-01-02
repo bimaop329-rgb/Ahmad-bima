@@ -107,15 +107,21 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 79 | Face expressions must be accurate (2 Jan 2027) | checked picture by picture beside its line; sad and worried eyes, brows and mouths drawn again in `engine/people/hero.js`; Max in 415 and 418 is afraid, not angry |
 
 ### After the first whole film (2 Jan 2027): "I love this story. My God, so good." Everything else is good; one more round for animation, sound and quality, no rush, then it is posted
-| 80 | People who laugh shake "as if they are dummies"; they must laugh like real people, also the ones in the bus | open |
-| 81 | The laughing sounds "like it's coming from a radio": laughs of young teenagers, 14 or 15 years old | open |
-| 82 | The builders: better animation, better quality, real builders' clothes | open |
-| 83 | Bus: the brother's head turned backwards without his body. Whoever turns round turns his body | open |
+| 80 | People who laugh shake "as if they are dummies"; they must laugh like real people, also the ones in the bus | built: engine/laugh.js, in crowd and people |
+| 81 | The laughing sounds "like it's coming from a radio": laughs of young teenagers, 14 or 15 years old | built: sounds/laughs.py, clean teenagers |
+| 82 | The builders: better animation, better quality, real builders' clothes | built: seven own builders (vest, hard hat, tool belt, gloves, boots), each laughs in his own way; in the next film render |
+| 83 | Bus: the brother's head turned backwards without his body. Whoever turns round turns his body | built: Max turns with feet and body; every far look turns the chest too (kit.js) |
 | 84 | The narrator's voice: "not bad, but it will not keep people". Look for a new voice for all long videos | open, samples go to the owner |
-| 85 | In some scenes the camera cuts too fast | open |
-| 86 | Where he faints and wakes up: seen through his own eyes. The lids close and open on what HE sees, from the bed up to his mother; never him and her from a camera in the room with lids over it | open |
+| 85 | In some scenes the camera cuts too fast | built: no picture with words under 2 s, fewer cuts inside a sentence (timeline.py, kit.js) |
+| 86 | Where he faints and wakes up: seen through his own eyes. The lids close and open on what HE sees, from the bed up to his mother; never him and her from a camera in the room with lids over it | built: 1817, 1818, 1920, 1921 through his eyes |
 | 87 | One more complete check of quality, animation and sound before posting | open |
 | 88 | The last part (Mom in the arena) is good, but its sound is not: it is an aura farming place, so it needs a real deep "doom" sound | open |
+| 90 | The punches "sound like something that is clicking": they must sound like an actual punch; study the videos the owner sent | built: sounds/punch.py, real boxing recordings |
+| 91 | **The most important part:** the fight looks like a "cartoon cardboard fight". It must be a real one, as in anime and films: the camera moves while they fight, close-ups of them, better movement and quality. "Has to be really, really good" | open |
+| 92 | Sent a video with five fight movements: study the PUNCHES only, how they move and how they sound. "This is what we'll use." More videos will follow | open |
+| 93 | Sent a second fight video: "Look at the moves. Maybe this can be his final move" (or part of it). "The other character will not just stand though [...] He will block, the grave will also block, he will do other things, grave will also try and fight". "Study it very, very well" | open |
+| 94 | "Just make it more interesting, bro. Make the camera shots better. Make the movements of the characters better. But that fight was good. It's just a little bit better." So: the sequence of the fight stays, camera and movement get better | open |
+| 95 | The end of the fight: "he just punches him, and he goes. No. [...] Actually defeat him and Grave should lose. Like a sore loser, like a normal loser." Grave never vanishes into the tunnel: he is beaten, lies there, and everybody sees it | built: 1611 to 1613, and he sits beaten in the pictures after it |
 | 89 | Keep looking for other faults as well | open |
 
 ## Still open, waits for the owner

@@ -23,12 +23,13 @@ def crowd(a, b, copies, seed, shift=0, dull=(1500, 5200), kind='l_'):
     return bus
 level = lambda x, a, b: x / rms(x[int(a * SR):int(b * SR)])
 # ---- a fist on a body. Parts by their share in the recording: skin and cloth (a dry slap), flesh (short, 80-500 Hz), weight (40-80 Hz), all pressed hard together
-def blow(big, seed, slap=1., low=1.):
-    q = np.random.default_rng(seed); t = T_(.7); nz = lambda lo, hi, k, a=.0008: (lambda y: y / np.abs(y).max())(filt(q.standard_normal(len(t)), 'bp', [lo, hi])) * np.exp(-t * k) * np.minimum(1, t / a)
-    f0 = 112 - 34 * big; body = np.sin(2 * np.pi * (f0 * t + 1.5 * (1 - np.exp(-t * 34)))) * np.exp(-t * (19 - 7 * big)) * np.minimum(1, t / .0015)
-    x = 1.5 * slap * nz(1300, 5600, 58) + .7 * slap * nz(2500, 9000, 170, .0003) + 1.9 * nz(420, 1500, 38) + 1.5 * nz(170, 520, 30) + (.20 + .12 * big) * low * body
-    if big > .5: x[int(.011 * SR):] += .55 * nz(300, 2600, 70)[:-int(.011 * SR)]   # the cloth behind it, a moment later
-    x = np.tanh(1.7 * x); x[-2400:] *= np.linspace(1, 0, 2400); return x / np.abs(x).max()
+# (the owner, 2 Jan 2027: "sounding like something that is clicking. It will sound like an actual punch"): built on real boxing recordings, see sounds/punch.py
+import sys; sys.path.insert(0, os.path.realpath(H0 + '/../../sounds')); import punch as PU, laughs as LA
+class Blow:   # a sound whose fist lands LEAD seconds after its start
+    def __init__(s, x): s.x = x / np.abs(x).max()
+blow = lambda big, seed, slap=1., low=1.: Blow(PU.punch(big, seed, slap))
+put0 = put
+def put(bus, x, at, g=1, pan=0): put0(bus, x.x, at - PU.LEAD, g, pan) if isinstance(x, Blow) else put0(bus, x, at, g, pan)
 # ---- stone: the crack of the slab (dry, several breaks in 60 ms), the boom below it, then blocks that land and roll
 def block(q, size): t = T_(.16); f = q.uniform(520, 900) / size; x = sum(filt(q.standard_normal(len(t)) * np.exp(-t * q.uniform(70, 150)), 'bp', [f * m * .86, min(f * m * 1.16, 11000)]) * a for m, a in ((1, 1), (1.73, .7), (2.6, .5), (4.1, .25))); return x / np.abs(x).max()
 def stone(bus, at, g, n, seed, last=1.1, boom=1.):
@@ -38,7 +39,7 @@ def stone(bus, at, g, n, seed, last=1.1, boom=1.):
     for i in range(n): u = .30 + (last - .30) * q.random() ** 1.2; s = q.uniform(.45, 1.9); v = g * .30 * q.uniform(.25, 1) * (1.25 - .75 * u / last) * min(1.4, s); put(bus, block(q, s), at + u, v, q.uniform(-.7, .7)); q.random() < .6 and put(bus, block(q, s), at + u + q.uniform(.07, .16), v * .38, q.uniform(-.7, .7))
     t = T_(last + .5); y = filt(q.standard_normal(len(t)), 'bp', [700, 5200]) * np.minimum(1, t / .12) * np.exp(-t * 3.0) * (.5 + .5 * np.abs(filt(q.standard_normal(len(t)), 'lp', 26) * 30).clip(0, 1)); put(bus, y / np.abs(y).max(), at + .05, g * .10)   # grit that runs down
 IN = C['HIT1']; hit = np.zeros((N, 2)); big = np.zeros((N, 2)); S_, H1, H2, A, B, K = (C[k] for k in ('STOMP', 'RET', 'HIT2', 'A', 'B', 'K'))
-stone(big, S_, .62, 26, 1); tick = blow(.1, 31, 1.3, .3)[:int(.06 * SR)]; tick *= np.linspace(1, 0, len(tick)) ** .6; put(hit, tick, IN, .42); put(hit, blow(1, 3), H1, 1.0); stone(big, H1 + .03, .30, 20, 5, 1.2, .8)
+stone(big, S_, .62, 26, 1); put(hit, blow(.5, 31, 1.2), IN, .8); put(hit, blow(1, 3), H1, 1.0); stone(big, H1 + .03, .30, 20, 5, 1.2, .8)
 at4 = CUT[4]; t = T_(.35); y = filt(r.standard_normal(len(t)), 'bp', [260, 1900]) * np.minimum(1, t / .05) * np.exp(-t * 9); put(hit, y / np.abs(y).max(), C['REL'], .10)   # his shoes leave the floor
 q = np.random.default_rng(9); put(hit, blow(.5, 11, .5, 1.1), CUT[4] - .10, .30); [put(big, block(q, 1.1), CUT[4] + d, .07, p) for d, p in ((.05, -.3), (.17, .2), (.31, -.1))]
 stone(big, H2, .46, 24, 7, 1.0)   # the miss: only the floor
@@ -64,7 +65,7 @@ while CH + k * BT < LAST + .05:
     k += 1
 chant = chant * .6 + hall(chant, 1.8, 3800, .03) * .8; stamp = stamp + hall(stamp, 1.7, 900, .02) * .8
 woo = crowd(C['UP'] + .3, FALL - .6, 3, 8, -1, kind='w_'); woo = level(woo * .3 + hall(woo, 2.1, 4200, .03), 12, 16) * env((0, 0), (C['UP'] + .1, 0), (CH + .1, 1), (13, .55), (LAST - .6, .55), (FALL - .35, 0), (END, 0))
-L0 = C['B1'] + 2.62; lau = crowd(L0 + .2, H2 + .6, 5, 2, 0); lau = level(lau * .45 + hall(lau, 1.6, 4200) * .9, 25, 28) * env((0, 0), (L0, 0), (L0 + .9, 1), (C['F5'] - .05, 1), (C['F5'] + .3, .50), (CUT[11] + 3, .46), (CUT[12], .40), (CUT[13], .30), (C['DROP'], .26), (H2 - .5, .26), (H2 - .06, .30), (H2 + .10, .06), (H2 + .4, 0), (END, 0))
+L0 = C['B1'] + 2.62; lau = np.zeros((N, 2)); [put(lau, LA.group(26, H2 + .6 - L0, sd, 1.1, .35, dp, .45), L0, g) for sd, dp, g in ((5, 0, 1), (17, -2, .8))]; lau = level(lau * .45 + hall(lau, 1.6, 4200) * .9, 25, 28) * env((0, 0), (L0, 0), (L0 + .9, 1), (C['F5'] - .05, 1), (C['F5'] + .3, .50), (CUT[11] + 3, .46), (CUT[12], .40), (CUT[13], .30), (C['DROP'], .26), (H2 - .5, .26), (H2 - .06, .30), (H2 + .10, .06), (H2 + .4, 0), (END, 0))
 put(hit, blow(.45, 41, .5, 1.0), FALL, .34)   # he sits down hard
 hit = hit + hall(hit, 1.2, 3000, .012) * .16; big = big + hall(big, 1.7, 2600, .02) * .26
 def breath(at, g, up, seed): q = np.random.default_rng(seed); t = T_(1.1); b = np.zeros((N, 2)); [put(b, filt(q.standard_normal(len(t)), 'bp', [f, f * 2.3]) * np.minimum(1, t / up) * np.exp(-t * q.uniform(3.4, 5)), at + q.uniform(0, .10), 1, q.uniform(-.9, .9)) for f in q.uniform(380, 950, 24)]; b += hall(b, 1.5, 2600) * .6; return b / rms(b[int(at * SR):int((at + .8) * SR)]) * g
