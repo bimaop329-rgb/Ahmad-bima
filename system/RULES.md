@@ -104,3 +104,6 @@ One list for both chats, made on 1 Jan 2027 from every instruction we have. In b
 
 ## Order of work the owner repeated on 2 Jan 2027
 "before you create anything, you have to show me the script and ask me if I like it. You have to give me script ideas from the videos". So: ideas that come from the videos the owner sent, the owner chooses, the full script is shown, the owner says it is liked, and only then anything is made (no voice, no test pictures, no new engine before that).
+
+## Stories for Shorts (owner, 2 Jan 2027)
+"an idea must not be a true story. We're not here making true stories. We're just creating stories that will be engaging for people." So: invented stories with a strong first picture, two failures, an oops moment and a clever end. Never say in the video, title or text that they are true.

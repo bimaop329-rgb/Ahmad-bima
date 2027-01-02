@@ -28,3 +28,5 @@ Build the channel on one video or one niche. Take a character, joke or title fro
 - Finish with your lines in `handover.md`: ready, where, decided, risky, do not break. Your answer to whoever called you: at most 15 lines.
 
 Fixed by the owner (2 Jan 2027): never change the style (drawn flat people with ink lines). Nothing is made before the owner has seen the full script and said yes.
+
+Owner, 2 Jan 2027: ideas are invented stories, not true ones, each with an oops moment. Never present them as true.
