@@ -5,7 +5,7 @@
 | You make | Read next |
 |---|---|
 | A long video | `studio/STATUS.md` (newest state, what the owner decided, what is next), the film's `wishes.md` and `checklist.md` beside its script, `studio/README.md` |
-| A Short | `channel/shorts-guide.md` step by step, `channel/story-director.md` (how to build the story), `channel/shorts-ideas.md`, `channel/shorts-log.csv`, `system/PIPELINE.md` ("A Short, step by step") |
+| A Short | `channel/shorts-guide.md` step by step, `channel/story-director.md` (kind 1: one strange rule), `channel/stickman-scripts.md` (kind 2: they laughed, he was right), `channel/shorts-ideas.md`, `channel/shorts-log.csv`, `system/PIPELINE.md` ("A Short, step by step") |
 | Both | `system/RULES.md`, last rows of `system/LESSONS.md`; before showing anything `system/QUALITY.md` |
 
 ## The ten rules that must never break
