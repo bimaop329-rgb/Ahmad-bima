@@ -11,3 +11,13 @@ A place is built once in Blender (free, as a Python package), painted by Cycles 
 `kit.py` holds the tools (boxes, turned things, glass, sky, sun, lamps). `saloon.py` and `street.py` belong to one town. Sign letters: Rye (SIL Open Font License).
 
 `LOOK` in place.js colours a shot: `place` only the place, `tint` only the people, `top` and `low` only the sky.
+
+## The film look (2 Jan, after the owner said the reference videos look far better)
+
+Measured side by side, their pictures win with four things. Every new place gets all four:
+1. **A real sky.** `skypaint.py` paints a sunset with clouds lit by the sun; `skypic(file, power)` lights the whole place with it.
+2. **Strong light against dark.** A low sun behind the place (`SUN` about 12 degrees high), long shadows towards the camera, lit windows and lanterns. Never an even, pale floor.
+3. **A full, lived-in place.** `tuft` (dry grass), `stone`, poles with wires, hay, posters, fences, cactus.
+4. **Film colours.** Run every finished plate through `grade.py in.jpg out.jpg` before it goes into `film/place/`. Then `LOOK.rim`, `rimCol`, `rimDir` put the sun on the edges of the drawn people. Keep the background sharp (`blur` 1.5 to 4).
+
+A camera that looks up needs its own view, or the sky is smeared.

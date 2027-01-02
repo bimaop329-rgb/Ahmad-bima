@@ -60,6 +60,16 @@ def sky(low, high, glow, sun3, power=1., clouds=.5):
     def mix(f, a, b, op='MIX'): m = N.new('ShaderNodeMix'); m.data_type = 'RGBA'; m.blend_type = op; K(f, m.inputs['Factor']) if hasattr(f, 'links') else setattr(m.inputs['Factor'], 'default_value', f); K(a, m.inputs['A']); K(b, m.inputs['B']) if hasattr(b, 'links') else setattr(m.inputs['B'], 'default_value', (*b, 1)); return m.outputs['Result']
     base = ramp(x.outputs[2], [(0, low), (.16, tuple((a * .55 + b * .45) for a, b in zip(low, high))), (.62, high)]); dot = N.new('ShaderNodeVectorMath'); dot.operation = 'DOT_PRODUCT'; K(d.outputs[0], dot.inputs[0]); dot.inputs[1].default_value = B(*sun3).normalized(); c = math_('POWER', math_('MAXIMUM', dot.outputs['Value'], 0.), 14.); col = mix(c, base, glow)
     mp = N.new('ShaderNodeMapping'); mp.inputs['Scale'].default_value = (1.6, 1.6, 7.5); K(d.outputs[0], mp.inputs[0]); no = N.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value = 1.7; no.inputs['Detail'].default_value = 9; no.inputs['Roughness'].default_value = .62; K(mp.outputs[0], no.inputs[0]); cl = ramp(no.outputs[0], [(.5, (0, 0, 0)), (.72, (1, 1, 1))]); col = mix(math_('MULTIPLY', cl, clouds), col, (1.25, 1.08, .88)); K(col, bg.inputs[0]); bg.inputs[1].default_value = power
+def skypic(path, power=1.): w = bpy.context.scene.world.node_tree; e = w.nodes.new('ShaderNodeTexEnvironment'); e.image = bpy.data.images.load(os.path.abspath(path)); w.links.new(e.outputs[0], w.nodes['Background'].inputs[0]); w.nodes['Background'].inputs[1].default_value = power       # a painted sky, see skypaint.py
+def tuft(name, x, z, h=.3, n=14, y=0., wide=.10):
+    """dry grass: thin bent blades out of one spot"""
+    for _ in range(n):
+        a, k, b = R.uniform(0, 6.28), R.uniform(.55, 1.1) * h, R.uniform(.15, .75) * h; w = .006 + h * .012; cx, cz = x + R.gauss(0, wide * .5), z + R.gauss(0, wide * .5); s, c = math.sin(a), math.cos(a); L = [(0, 0, w), (b * .28, k * .5, w * .8), (b, k, w * .1)]; u = R.random(); t = R.uniform(.6, 1.3)
+        for (d0, y0, w0), (d1, y1, w1) in zip(L, L[1:]): quad(name, [(cx + s * d0 - c * w0, y + y0, cz + c * d0 + s * w0), (cx + s * d0 + c * w0, y + y0, cz + c * d0 - s * w0), (cx + s * d1 + c * w1, y + y1, cz + c * d1 - s * w1), (cx + s * d1 - c * w1, y + y1, cz + c * d1 + s * w1)], [(u, y0), (u + .02, y0), (u + .02, y1), (u, y1)], t)
+def stone(name, x, z, r, y=0.):
+    g = lambda i, j: (lambda a, b, k: (x + math.cos(a) * math.cos(b) * r * k * 1.25, y + math.sin(b) * r * k * .7, z + math.sin(a) * math.cos(b) * r * k))(i * math.pi / 4, (j - 1) * .52, .78 + .3 * ((math.sin(i % 8 * 12.9 + j * 78.2 + x * 31 + z * 17) * 43758.5) % 1) if j < 4 else .9); t = R.uniform(.7, 1.2)
+    for i in range(8):
+        for j in range(4): c = [(i, j), (i + 1, j), (i + 1, j + 1), (i, j + 1)]; quad(name, [g(*q) for q in c], [(q[0] * .1 + x, q[1] * .1 + z) for q in c], t)
 def air(col, power): bg = bpy.context.scene.world.node_tree.nodes['Background']; bg.inputs[0].default_value = (*col, 1); bg.inputs[1].default_value = power
 def sun(dir3, col, power, soft=.6): L = bpy.data.lights.new('sun', 'SUN'); L.color = col; L.energy = power; L.angle = math.radians(soft); o = bpy.data.objects.new('sun', L); o.rotation_euler = B(*[-v for v in dir3]).to_track_quat('-Z', 'Y').to_euler(); bpy.context.collection.objects.link(o)        # dir3: from the ground to the sun
 def land(name, x0, x1, z0, z1, n, f, tint=1.):
@@ -69,15 +79,15 @@ def land(name, x0, x1, z0, z1, n, f, tint=1.):
         for i in range(nx): c = [(i, j + 1), (i + 1, j + 1), (i + 1, j), (i, j)]; quad(name, [(X[a], Y[b][a], Z[b]) for a, b in c], [(X[a] / tile, Z[b] / tile) for a, b in c], tint)
 def lamp(at, col, power, r=.06): L = bpy.data.lights.new('lamp', 'POINT'); L.color = col; L.energy = power; L.shadow_soft_size = r; o = bpy.data.objects.new('lamp', L); o.location = B(*at); bpy.context.collection.objects.link(o)
 def area(at, to, size, col, power): L = bpy.data.lights.new('area', 'AREA'); L.shape = 'RECTANGLE'; L.size, L.size_y = size; L.color = col; L.energy = power; o = bpy.data.objects.new('area', L); o.location = B(*at); o.rotation_euler = (B(*to) - B(*at)).to_track_quat('-Z', 'Y').to_euler(); bpy.context.collection.objects.link(o)
-def save(obs, name): [o.select_set(o in obs) for o in bpy.data.objects]; bpy.ops.export_scene.gltf(filepath=f'{OUT}/{name}.glb', use_selection=True, export_materials='PLACEHOLDER', export_normals=True, export_vertex_color='ACTIVE', export_all_vertex_colors=True, export_yup=True, export_image_format='NONE')
+def save(obs, name): [o.select_set(o in obs) for o in bpy.data.objects]; bpy.ops.export_scene.gltf(filepath=f'{OUT}/{name}.glb', use_selection=True, export_materials='PLACEHOLDER', export_normals=False, export_texcoords=False, export_vertex_color='NONE', export_yup=True, export_image_format='NONE')
 def look(path, at, to, fov=60, size=(1080, 1920), samples=20, pano=False):
     """one picture from a camera; fov is the upright angle"""
     s = bpy.context.scene; c = bpy.data.cameras.new('c'); o = bpy.data.objects.new('c', c); bpy.context.collection.objects.link(o); o.location = B(*at); s.camera = o; s.render.resolution_x, s.render.resolution_y = [int(v * (min(1, Q) ** .5)) for v in size]; s.cycles.samples = max(6, int(samples * min(1, Q * 2.5))); t = time.time(); im = s.render.image_settings
     if pano: c.type = 'PANO'; c.panorama_type = 'EQUIRECTANGULAR'; o.rotation_euler = (math.pi / 2, 0, 0); im.file_format = 'HDR'
     else: o.rotation_euler = (B(*to) - B(*at)).to_track_quat('-Z', 'Y').to_euler(); c.sensor_fit = 'VERTICAL'; c.angle = math.radians(fov); im.file_format = 'JPEG'; im.quality = 94
     s.render.filepath = os.path.abspath(path); bpy.ops.render.render(write_still=True); print(os.path.basename(path), round(time.time() - t), 's', flush=True)
-def plates(name, V):
+def plates(name, V, **fine):
     """V = {view: (camera, looks at, fov)}; also a json for place.js. Words on the command line choose some views"""
     import json; json.dump({k: dict(at=a, to=b, fov=f) for k, (a, b, f) in V.items()}, open(f'{OUT}/{name}.json', 'w')); ask = [v for v in sys.argv[1:] if v in V or v == 'env']
     for k, (a, b, f) in V.items():
-        if not ask or k in ask: look(f'{OUT}/{name}_{k}.jpg', a, b, f)
+        if not ask or k in ask: look(f'{OUT}/{name}_{k}.jpg', a, b, f, **fine)

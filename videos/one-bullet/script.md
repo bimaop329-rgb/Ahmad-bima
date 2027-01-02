@@ -1,6 +1,6 @@
 # He Had One Bullet for Four Outlaws
 
-## Version 2 (2 Jan, after "we can make the story better"; WAITS for the owner's yes)
+## Version 2 (2 Jan, after "we can make the story better"; approved by the owner 2 Jan: "I like it.")
 This kid took on four outlaws with one bullet. And he MISSED!
 You see, it's four grown men against one little boy. And his only bullet just flew past the boss's hat. Ping!
 So he checks his gun. Empty. He checks his pocket. A lollipop.
