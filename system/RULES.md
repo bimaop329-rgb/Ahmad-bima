@@ -48,7 +48,7 @@ One list for both chats, made on 1 Jan 2027 from every instruction we have. In b
 - S1. Follow `channel/shorts-guide.md` step by step: 5 ideas and the strongest named, wait; script with the check, wait; picture plan; first 15 seconds, show; full Short; a row in the log.
 - S2. The six story rules: a fight in the title; never go backwards; one hero, one object, one problem; lose, then lose worse; hide the answer until about two thirds; explain with something from the kitchen. (SG)
 - S3. 1080 x 1920, 40 to 65 s. Captions of 1 or 2 words, white with a black edge, just below the middle. Nothing important in the bottom fifth or at the right edge. (SG)
-- S4. Look: cartoon people with real cloth in a rich painted 3D world, one flying camera, very fast blurred swings between places. (`studio/engine/short/`)
+- S4. Look: cartoon people with real cloth in a rich painted 3D world, one flying camera, very fast blurred swings between places. (`studio/engine/short/`) **The style never changes, in no Short and by no specialist: drawn flat people with ink lines, never round 3D or realistic people.** "Better quality" or "like these videos" means better movement, story, light and clean pictures inside this style (owner, 2 Jan: "I did not tell you to change the style. Go back").
 - S5. Movement is timed to the words. Single beat words ("left, right") are slow and easy, about 0.95 s apart.
 - S6. Narrator: number 6, "energetic" (`channel/voices/README.md`). The old voice stays saved and is never changed or deleted.
 - S7. With a finished Short come title, description, 2 or 3 hashtags, script and a thumbnail: one giant face, a few big words, after a look at what similar creators do.
@@ -107,3 +107,9 @@ One list for both chats, made on 1 Jan 2027 from every instruction we have. In b
 | Arrows that show forces | A14 |
 | Brand built on the bridge Short, bolt logo | A50 |
 | Everyday-object documentaries as long format (`channel/long-form-plan.md`) | L1. The plan is on hold, not deleted |
+
+## Order of work the owner repeated on 2 Jan 2027
+"before you create anything, you have to show me the script and ask me if I like it. You have to give me script ideas from the videos". So: ideas that come from the videos the owner sent, the owner chooses, the full script is shown, the owner says it is liked, and only then anything is made (no voice, no test pictures, no new engine before that).
+
+## Stories for Shorts (owner, 2 Jan 2027)
+"an idea must not be a true story. We're not here making true stories. We're just creating stories that will be engaging for people." So: invented stories with a strong first picture, two failures, an oops moment and a clever end. Never say in the video, title or text that they are true.

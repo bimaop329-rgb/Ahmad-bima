@@ -83,3 +83,12 @@ Owner: "let's do something similar an an oops moment should be in the video". Se
 |---|---|---|
 | The Army in Backwards Armor (n3dsaoyNhUc) | 1.2 million views in 4 days | the first line holds something impossible: men are hit by arrows and smile; the key shouted word is bigger, yellow and a little tilted |
 | Why a glass skyscraper made the doormats smoke (_X74E9l4F5c) | 2.66 million views in 11 days | huge building against a tiny everyday thing; a proud builder opens it, then it goes wrong; bright, clean street |
+
+## Invented ideas offered on 2 Jan 2027 (the owner wants made-up stories; the older true ones stay here only as a store)
+| Idea | Story | Oops |
+|---|---|---|
+| This Castle Had No Door | a king builds a castle nobody can get into | he stands outside himself; he pays his enemy to break in; the enemy is inside, the wall is closed, and the king wins |
+| This Elevator Only Went Up | guests get stuck on the roof; the boss sends more help up | the help is stuck too; a huge lunch makes them heavy and the lift goes down |
+| This Army Fought With Pillows | the general orders 10,000 pillows by mistake | the enemy laughs, arrows stick in the pillows, the tired enemy falls asleep on them |
+| They Built a Ship Out of Ice | cannonballs slide off, pirates give up | the captain sails to a hot island |
+| They Built This Tower Upside Down | small at the bottom, huge at the top | the builder held the plan the wrong way round |
