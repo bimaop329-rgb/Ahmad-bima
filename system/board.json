@@ -6,7 +6,7 @@
  },
  "productions": [
   {"id": "one-bullet", "format": "short", "title": "He Had One Bullet for Four Outlaws", "folder": "videos/one-bullet", "stage": "animation", "state": "waiting", "next": "First 10 seconds sent 2 Jan. Waits for the owner's yes before the full Short",
-   "approvals": {"idea": ["create something similar using Red Dead Redemption reference", "2027-01-02"], "script": ["yes: Okay, now create the first 10 seconds for me with good quality", "2027-01-02"]}},
+   "approvals": {"idea": ["create something similar using Red Dead Redemption reference", "2027-01-02"], "script": ["Okay, now create the first 10 seconds for me with good quality", "2027-01-02"]}},
   {"id": "wobbly-bridge", "format": "short", "title": "They Built a Footbridge That Couldn't Handle Feet", "folder": "videos/wobbly-bridge", "stage": "final", "state": "waiting", "next": "Posted 1 Jan. 1,360 views after 9 hours, 66.4% stayed. On 3 Jan: a picture of the retention curve",
    "approvals": {"idea": ["i want the bridge script", "2027-01-01"], "script": ["i want the bridge script", "2027-01-01"], "animation": ["Bro, I think everything is good. It's only that the laugh is somehow", "2027-01-01"]}},
   {"id": "laughed-at", "format": "long", "title": "What If You Got STRONGER Every Time Someone LAUGHED at You?", "folder": "studio/tests/film", "stage": "final", "state": "working", "next": "second round after the owner's words: new fight, laughing, builders, sounds are built; then the owner picks the narrator, then the whole film is drawn once more",
