@@ -29,3 +29,4 @@ Read the last rows before starting. Columns: where it happened, what was weak an
 ## Goals for the next videos
 - Next Short: a place the camera really flies through from outside to inside, and better hands on things (A15).
 - Next long film: see `OPEN.md`, "Laughed At".
+| 2 Jan | Laughed At video | faults that no still shows: plain green second cameras, smeared room edges, a body that jumps for one single frame (own check) | `render.js cams` (all cameras without drawing, one minute), `tests/film/tools/glitch.py` (whole film: plain pictures, single odd frames), only the faulty frames drawn again (`render.js frames`) | Run both over every film before sending; look at contact sheets of the moving pieces, not only at stills |

@@ -1,0 +1,2 @@
+# more.sh <n>: waits until n new pieces are ready (or the workers stopped), then makes their sheet
+S=/tmp/claude-0/s/738666624199/scratchpad; F=$(cat $S/work?.log | grep -c FAILED); while true; do k=$(ls $S/ren | grep -v tmp | grep mp4 | sed 's/.mp4//' | grep -vxFf $S/seen.txt | wc -l); [ $k -ge $1 ] && break; [ $(cat $S/work?.log | grep -c FAILED) -gt $F ] && { echo FAILURE; break; }; [ -z "$(pgrep -f 'work.sh [0-9]')" ] && { echo workers stopped; break; }; sleep 10; done; bash $S/new.sh 2 9 290; date
