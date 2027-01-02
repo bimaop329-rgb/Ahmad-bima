@@ -98,4 +98,4 @@ m.music(pluck(45, 2.), w('but'), .14); m.music(pluck(44, 2.), w('but', 1), .14);
 A(SPL - .2, fade(whoosh(.24), .1, .04), .30); A(SPL, real('splash2'), .75); A(SPL, wham(.5), .22)
 for i in range(3): A(SPL + .5 + i * .21, ting(1500 + 250 * i, .12), .05)
 [m.music(pluck(k, 1.6), OOPS + .05 + i * .09, .15) for i, k in enumerate((52, 56, 59, 64))]; A(OOPS + .35, fade(real('small_laugh', 0, .6), .03, .25), .10)
-m.save('audio/mix.wav')
+m.save('audio/mix.wav', room=0)

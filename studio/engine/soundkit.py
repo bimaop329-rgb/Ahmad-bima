@@ -17,8 +17,8 @@ class Mix:
     def vo(s, path): x, r = sf.read(path); s._p(s.v, signal.resample_poly(x, SR, r), 0, 1)
     def music(s, x, at, g=.17): s._p(s.m, x, at, g)
     def fx(s, x, at, g=.4): s._p(s.f, x, at, g)
-    def save(s, path):
+    def save(s, path, room=.07):                     # room = echo on the voice; 0 for a clear narrator (the owner, 2 Jan 2027)
         q = tt(2.4); ir = _r.standard_normal(len(q)) * np.exp(-q * 2.6); ir /= np.sqrt((ir ** 2).sum()); rev = lambda x: signal.fftconvolve(x, ir)[:s.N]
         duck = 1 - .42 * np.clip(filt(np.abs(s.v), 5) / .06, 0, 1); t = np.arange(s.N) / SR   # music steps back under speech
-        o = np.stack([s.v * .95 + rev(s.v) * .07 + (s.m + rev(s.m) * .8) * duck * g + (s.f + rev(s.f) * .35) * (1 - (1 - duck) * .6) for g in (.92, .86)], 1)
+        o = np.stack([s.v * .95 + rev(s.v) * room + (s.m + rev(s.m) * .8) * duck * g + (s.f + rev(s.f) * .35) * (1 - (1 - duck) * .6) for g in (.92, .86)], 1)
         o *= np.clip(s.D - t, 0, 1)[:, None]; sf.write(path, o / np.abs(o).max() * .8, SR)
