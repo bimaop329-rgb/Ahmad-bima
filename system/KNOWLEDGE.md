@@ -92,3 +92,12 @@ Owner: "let's do something similar an an oops moment should be in the video". Se
 | This Army Fought With Pillows | the general orders 10,000 pillows by mistake | the enemy laughs, arrows stick in the pillows, the tired enemy falls asleep on them |
 | They Built a Ship Out of Ice | cannonballs slide off, pirates give up | the captain sails to a hot island |
 | They Built This Tower Upside Down | small at the bottom, huge at the top | the builder held the plan the wrong way round |
+
+## "How a Mirror Rigged a Horse Race" (Rick's Clips, sent by the owner as a recording, 2 Jan 2027: "just what I need, simple something")
+Seen in the recording: 159 thousand likes, 433 comments. Learn from it, never copy its story, people or lines.
+- **Story:** a calm man does something that looks stupid, with one silly object. Everybody laughs at him. The narrator asks the viewer's own question ("Wait, what's a mirror going to do?"). The laughing gets worse. Then the trick works, and only after that it is explained in two short sentences. The last sentence seems to run into the first one (the recording ends just before it).
+- **Words:** short, spoken like to a friend, a joke nearly every sentence ("lost a race to the milk cart, and it was pulling the milk cart").
+- **Picture:** plain clothes in one clear colour with one pattern piece (bow tie, waistcoat), smooth face, calm half closed eyes, one or two people big, lots of empty sky. People and objects sharp, far things soft.
+- **Movement:** the first second has one big event (a piggy bank is smashed) that shows the words. People hold still and only blink or lift a brow; one thing moves at a time. The camera glides from the man to the next thing in one piece; places change by a fast glide or a quarter second of melting, seldom by a hard cut.
+- **Light:** every place has its own colour (blue day, red room with sun on the floor, violet evening).
+Our drawn people stay our own (rule S4); we take the calm, the clean picture, the light and the glide.
