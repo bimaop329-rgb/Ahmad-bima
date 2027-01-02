@@ -48,3 +48,5 @@ The tone was made crisper with `voice_eq.py`; `voice_measure.py` gives the numbe
 ### New samples for the Shorts (2 Jan 2027, the owner wants a better voice; NOT chosen yet)
 The owner: "3 and 5 are good, but it can still be better. But keep 3 and 5". The cool narrator (1, and so 6) is not liked. Better versions of 3 and 5 are being made.
 `samples/new-1-cool` to `new-6-cool-with-character-voices`, made up with Qwen VoiceDesign (1, 2, 3 and the people) and the presets Ryan and Aiden (`design.py`). `samples/raw-*.flac` are the untouched first recordings; use them as reference, never an mp3. `clean.py` replaces the old chain: nothing stretched, no echo, no made-up air. 1 to 4 kHz is about 6 dB stronger than in the old narrator. People in the story get their own voice; the boss is set 5 half tones lower.
+
+Second round after "3 and 5 are good" (`design2.py`): `A-mix-of-3-and-5`, `B-better-3`, `C-better-5-with-a-smile`, `D-better-5-fast`; 169 to 200 words a minute without stretching. Waits for the owner.
