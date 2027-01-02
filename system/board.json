@@ -5,7 +5,7 @@
   "long": {"idea": "the owner picks the idea", "script": "the owner says yes to the script", "assets": "the owner says yes to the main characters", "places": "the owner says 'start the video' after seeing the pictures of the whole film", "final": "the owner has posted it"}
  },
  "productions": [
-  {"id": "one-bullet", "format": "short", "title": "He Had One Bullet for Four Outlaws", "folder": "videos/one-bullet", "stage": "final", "state": "working", "next": "New voice B goes into the whole Short",
+  {"id": "one-bullet", "format": "short", "title": "He Had One Bullet for Four Outlaws", "folder": "videos/one-bullet", "stage": "final", "state": "waiting", "next": "The owner watches the full Short with voice B",
    "approvals": {"idea": ["create something similar using Red Dead Redemption reference", "2027-01-02"], "script": ["I love this ending, but we can make it better. [...] And it can end like that.", "2027-01-02"], "animation": ["I love the first part of this script [...] Then we can start creating the full video.", "2027-01-02"]}},
   {"id": "wobbly-bridge", "format": "short", "title": "They Built a Footbridge That Couldn't Handle Feet", "folder": "videos/wobbly-bridge", "stage": "final", "state": "waiting", "next": "Posted 1 Jan. 1,360 views after 9 hours, 66.4% stayed. On 3 Jan: a picture of the retention curve",
    "approvals": {"idea": ["i want the bridge script", "2027-01-01"], "script": ["i want the bridge script", "2027-01-01"], "animation": ["Bro, I think everything is good. It's only that the laugh is somehow", "2027-01-01"]}},
