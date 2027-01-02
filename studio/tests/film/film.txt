@@ -161,9 +161,9 @@ Y: Mom, clap for me.
 @1404 2.1
 @1405 N: You need the ones who haven't laughed yet. And nobody laughs at a man who fights well.
 @1406 N: So here is your choice. For the first time in your life, you look like a hero. And you have to ruin it.
-@1407 2.0
+@1407 2.9
 ## 15
-@1501 2.0
+@1501 2.4
 @1502 2.6
 @1503 N: The other half wakes up. But it's not enough. @1504 Not for him.
 @1505 N: There is one thing left. You have practiced it every night. For the day you win.

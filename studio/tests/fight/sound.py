@@ -73,11 +73,12 @@ def tone(lo, hi, g): x = filt(r.standard_normal((N, 2)), 'bp', [lo, hi], 1); ret
 q = np.random.default_rng(6); fire = tone(70, 340, .0060)
 for i in range(120): t = T_(.03); f = q.uniform(700, 2600); x = filt(r.standard_normal(len(t)) * np.exp(-t * q.uniform(150, 400)), 'bp', [f * .7, f * 1.6]); put(fire, x / np.abs(x).max(), q.random() * END, .018 * q.random() ** 2, q.uniform(-.8, .8))
 V = np.zeros((N, 2)); tobi = np.zeros((N, 2)); nv = lambda x: x / np.sqrt(np.mean(x[np.abs(x) > .02] ** 2))
-for n, k in (('f5t', 'F5'), ('f1t', 'F1'), ('f2t', 'F2'), ('f4t', 'F4')): put(V, filt(nv(rd(H + n + '.wav')), 'hp', 75), C[k], .17)
+for n, k in (('f4t', 'F4'),): put(V, filt(nv(rd(H + n + '.wav')), 'hp', 75), C[k], .17)
 put(tobi, filt(nv(rd(H + 'f3t.wav')), 'hp', 90), C['F3'], .165); tobi += hall(tobi, 1.4, 3600, .03) * .22; man = np.zeros((N, 2)); put(man, filt(nv(rd(H + 'b1t.wav')), 'hp', 110), C['B1'], .175, -.08); m2 = rd(OP + 'l_chris.wav'); e = np.abs(m2); m2 = m2[np.argmax(e > .1 * e.max()):][:int(2.2 * SR)].copy(); m2 = pitch(m2 / rms(m2), 0); m2[-12000:] *= np.linspace(1, 0, 12000); put(man, m2, L0 - .02, .095, -.08); man += hall(man, 1.5, 3800, .03) * .30
 duck = 1 - .0 * tt[:, None]
 for h, g in ((S_, .6), (H1, 1), (H2, .6), (K, 1)): duck = duck * (1 - g * .75 * np.clip(1 - np.abs((tt - h - .03) / .10), 0, 1)[:, None])   # everything else makes room for a hit
-bed = (lau * .031 + chant * .052 + stamp * .55 + woo * .011 + fire + tone(60, 420, .0035)) * duck + breath(H2 + .10, .020, .09, 1) + breath(K + .16, .024, .12, 2); mix = V + tobi + man + hit * .60 + big * .52 + bed; mix *= mute * np.clip((END - tt) / .05, 0, 1)[:, None]; mix /= np.abs(mix).max() / .84; sf.write(H + 'mix.wav', mix.astype(np.float32), SR)
+bed = (lau * .031 + chant * .052 + stamp * .55 + woo * .011) * duck   # no fire, no room, no gasps while they fight (the owner, 2 Jan 2027)
+mix = V + tobi + man + hit * .60 + big * .52 + bed; mix *= mute * np.clip((END - tt) / .05, 0, 1)[:, None]; mix /= np.abs(mix).max() / .84; sf.write(H + 'mix.wav', mix.astype(np.float32), SR)
 db = lambda x: round(float(20 * np.log10(rms(x))), 1); part = lambda x, a, b: db(x[int(a * SR):int(b * SR)])
 def share(a, b): x = mix[int(a * SR):int(b * SR)].mean(1); F = np.abs(np.fft.rfft(x)) ** 2; f = np.fft.rfftfreq(len(x), 1 / SR); return [round(100 * F[(f >= l) & (f < h)].sum() / F.sum()) for l, h in ((20, 80), (80, 200), (200, 500), (500, 1500), (1500, 5000), (5000, 16000))]
 print('share 20-80 | -200 | -500 | -1500 | -5k | up:  stomp', share(S_, S_ + .4), ' hit', share(H1, H1 + .25), ' A', share(A, A + .2), ' K', share(K, K + .25))

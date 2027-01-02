@@ -42,11 +42,16 @@ def snd(at, name, db, a=0, d=None, st=0, pan=0, lp=None, hp=None, fin=.005, fout
     x = real(name)[int(a * SR):int((a + d) * SR) if d else None]; x = pitch(x, st) if st else x; x = filt(x, 'lp', lp) if lp else x; x = filt(x, 'hp', hp) if hp else x; x = fade(x, fin, fout); q = ROOM[where or (place(at_shot(at)['n']) if at_shot(at)['n'] else 'dry')]; x = hall(x, *q) if q else x
     if pan: x = x * np.array([np.sqrt((1 - pan)), np.sqrt((1 + pan))])
     put(things if bus is None else bus, x, at, VO * dB(db))
-KIND = dict(kids=(['kids1', 'kids2', 'kids3', 'aud6', 'small_laugh'], (0, 3)), laugh=(['aud5', 'aud6', 'aud7', 'aud8', 'aud9', 'aud10'], (-1.5, 1.5)), bus=(['kids2', 'small_laugh', 'aud8'], (0, 3)), few=(['m1', 'm3', 'm7', 'w3', 'small_laugh'], (-1, 1)), clap=(['app1', 'app2', 'app3'], (-1, 1)), clapkids=(['app_mid', 'app_small', 'app1'], (0, 2)), fewclap=(['app_light', 'app_small'], (-1, 1)), cheer=(['cheer1', 'cheer2', 'cheer3', 'cheer6', 'cheer7'], (-1.5, 1.5)), awe=(['gasp2', 'gasp3'], (-2, 1)), murmur=(['murmur', 'murmur2'], (-2, 1)))
+KIND = dict(kids=(['kids1', 'kids2', 'kids3', 'aud6', 'small_laugh'], (0, 3)), laugh=(['aud5', 'aud6', 'aud7', 'aud8', 'aud9', 'aud10'], (-1.5, 1.5)), bus=(['kids2', 'small_laugh', 'aud8'], (0, 3)), few=(['m1', 'm3', 'm7', 'w3', 'small_laugh'], (-1, 1)), clap=([], (0, 0)), clapkids=([], (0, 0)), fewclap=([], (0, 0)), cheer=(['cheer1', 'cheer2', 'cheer3', 'cheer6', 'cheer7'], (-1.5, 1.5)), awe=(['gasp2', 'gasp3'], (-2, 1)), murmur=(['murmur', 'murmur2'], (-2, 1)))
+CLAP = dict(clap=(320, .09, 1.), clapkids=(46, .3, 1.08), fewclap=(7, .6, .95)); import claps as CL
 FOLK = dict(kids=(22, 0, .5), laugh=(38, -.6, .5), bus=(9, .4, .5), few=(4, -4, 0))   # laughing: how many people, half tones, how many girls
+# the owner, 2 Jan 2027: "I don't want to hear any background noise while they are fighting [...] The crowd should not shout. They should just be in awe": from the first blow of scene 13 to his fall, and in the last round, only fists, feet, stone, breath and voices
 def crowd(kind, a, b, db, up=.25, down=.45, copies=3, where=None, seed=0, swell=1, lp=None):   # many people out of several recordings, each at another place and height; from a to b
-    a, b = float(a), float(b); q = np.random.default_rng(int(a * 10) + seed); files, (lo, hi) = KIND[kind]; n = int((b - a) * SR); x = np.zeros((n, 2))
+    a, b = float(a), float(b)
+    if quiet(a): return
+    q = np.random.default_rng(int(a * 10) + seed); files, (lo, hi) = KIND[kind]; n = int((b - a) * SR); x = np.zeros((n, 2))
     if kind in FOLK: m, deep, girls = FOLK[kind]; x = LA.group(max(2, round(m * min(1, .3 + .25 * copies))), b - a + .02, int(a * 10) + seed, start=min(1.6, up * 2), near=.75 if kind in ('bus', 'few') else .4, deep=deep, girls=girls)[:n]; files = []
+    if kind in CLAP: m, near, k = CLAP[kind]; files = []; x = CL.group(round(m * (.5 + copies / 6)), b - a, int(a * 10) + seed, build=max(.15, up * 1.6), near=near, slow=k)[:n]   # every person claps with his own hands, see sounds/claps.py
     for f in files:
         for c in range(copies):
             y = pitch(real(f), q.uniform(lo, hi)); y = filt(y, 'lp', q.uniform(3800, 11000)); y = y[:, ::-1] if q.random() < .5 else y; t = -int(q.uniform(0, .5) * min(len(y), SR * 3)); pan = q.uniform(-.6, .6); y = fade(y * np.array([1 - max(0, pan), 1 + min(0, pan)]), .12, .2)
@@ -69,6 +74,7 @@ def thud(at, db, f=66, k=12, slap=.4, hi=2400): t = T_(.6); x = np.sin(2 * np.pi
 def lub(at, db, f=52):   # one heartbeat, felt more than heard
     for d, g in ((0, 1), (.20, .7)): t = T_(.22); x = np.sin(2 * np.pi * (f * t + .4 * (1 - np.exp(-t * 40)))) * np.exp(-t * 19) * np.minimum(1, t / .006); x = x + .25 * np.sin(2 * np.pi * 2.1 * f * t) * np.exp(-t * 30); put(things, x, at + d, g * dB(db))
 def hearts(a, b, bpm, db, rough=0, f=52):
+    if any(x <= a < y for x, y in HUSH): return
     q = np.random.default_rng(int(a)); t = a
     while t < b - .25: lub(t, db, f); t += 60 / bpm * (1 + rough * q.uniform(-.45, .7))
 def beep(at, db=-26, f=880): t = T_(.11); put(things, hall(np.sin(2 * np.pi * f * t) * np.minimum(1, t / .006) * np.minimum(1, (.11 - t) / .03), .4, 4200, .12), at, dB(db))
@@ -107,6 +113,7 @@ FAST = {int(k): (v if isinstance(v, list) else [v, 0]) for k, v in json.load(ope
 class Sh(float):   # the begin of a shot that runs faster than it was built (speed.json): + seconds of the built shot gives the film time
     def __add__(s, x): v, o = FAST.get(s.n, (1, 0)); return float(s) + (x - o) / v
 def S(n): q = Sh(s_(n)); q.n = n; return q
+QUIET = [(S(1301) - .2, S(1501)), (S(1601) - .02, S(1701) - .05)]; HUSH = [(S(1201), S(1501)), (S(1601) - .02, S(1607) + 1.2)]; quiet = lambda t: any(x <= float(t) < y for x, y in QUIET)
 E, W = e_, w_
 # 2 the garden
 snd(S(201) + .25, 'exhale', -17, a=1.2, lp=5000); snd(S(202) + .5, 'rustle', -20, d=.8, lp=3600, fout=.3); snd(S(203) + 1.05, 'door_open', -18, a=.75, d=.9); steps(S(203) + .1, S(203) + .9, .46, -20)
@@ -182,12 +189,12 @@ snd(S(1325) + .30, 'rustle', -11, d=.5, st=-2, lp=4200, fout=.2); snd(S(1325) + 
 crowd('awe', S(1325) + 1.5, E(1326), -8, up=.12, down=.6, copies=4, seed=8); crowd('murmur', E(1326) - .4, E(1327), -23, up=.4, down=.4, lp=2600); snd(S(1328) + .5, 'rubble', -12, a=3.6, d=1.2, lp=3400, fout=.5); crowd('awe', S(1328) + 1.0, E(1328), -17, up=.3, copies=1); steps(S(1328) + 1.3, S(1328) + 2.3, .6, -18, heavy=-14)
 # 14 the problem
 blow(W(1402, 'hit') + .10, .8, -4, 90); stone(W(1402, 'hit') + .15, -20, 5, 91, .6, .5, .3); crowd('murmur', S(1403), E(1405), -25, up=.5, down=.5, lp=2400); crowd('few', S(1403), W(1403, 'half') + .9, -18, up=.1, down=.5, copies=1); snd(S(1404) + .7, 'yawn', -11, a=4.3 - 4.3 + 2.2 * 2, d=.9, st=-4) if 0 else snd(S(1404) + .6, 'yawn', -12, a=2.2, d=1.4, st=-4)
-steps(S(1407) + .25, S(1407) + 1.0, .17, -13, 'run_wood'); snd(S(1407) + 1.05, 'rubble', -16, a=3.7, d=.5, lp=4000)
+steps(S(1407) + .58, S(1407) + 1.36, .156, -13, 'run_wood'); snd(S(1407) + 1.39, 'rustle', -11, d=.35, st=-2, lp=4200, fout=.15); snd(S(1407) + 1.50, 'gasp_m', -9, d=.4, st=3, where='arena'); thud(S(1407) + 1.80, -2, 56, 11, .6, 2200); snd(S(1407) + 1.81, 'fall', -4); [thud(S(1407) + 1.80 + d, -12 - i * 3, 74, 16, .5, 2600) for i, d in enumerate((.11, .46))]; snd(S(1407) + 1.88, 'rubble', -12, a=3.7, d=.7, lp=4200, fout=.4)
 # 15 the face
-thud(S(1501) + .12, -9, 66, 12, .6, 1800); thud(S(1501) + .60, -7, 60, 12, .6, 1800); snd(S(1501) + .6, 'fall', -6); crowd('laugh', S(1501) + .75, E(1502), -7, up=.3, down=.5, copies=4); blow(S(1502) + .55, .1, -14, 92, 1.2, .5); blow(S(1502) + 1.1, .1, -14, 93, 1.2, .5); crowd('laugh', S(1503), E(1504), -12, up=.1, down=.6, copies=4); crowd('laugh', S(1505), W(1505, 'practiced'), -20, up=.2, down=1.6, copies=2)
+snd(S(1501) + .45, 'rustle', -14, d=.5, st=-2, lp=3800, fout=.2); thud(S(1501) + 1.12, -10, 66, 12, .5, 1800); crowd('laugh', S(1501) + .25, E(1502), -7, up=.5, down=.5, copies=4); blow(S(1502) + .55, .1, -14, 92, 1.2, .5); blow(S(1502) + 1.1, .1, -14, 93, 1.2, .5); crowd('laugh', S(1503), E(1504), -12, up=.1, down=.6, copies=4); crowd('laugh', S(1505), W(1505, 'practiced'), -20, up=.2, down=1.6, copies=2)
 hearts(E(1505) - 1.3, E(1506) - .9, 96, -17); crowd('laugh', S(1508) + .06, E(1508) + .25, -4, up=.10, down=.35, copies=5); snd(S(1508) + .5, 'child2', -12, d=2, fout=.5)
 snd(W(1509, 'ha') - .03, 'm5', -6, d=.5, st=-2, fout=.12); snd(S(1510) + 1.05, 'knock', -5, a=.95, d=.5, st=-5); [snd(S(1510) + 1.05 + d, 'knock', -5 - 5 * (i + 1), a=.95, d=.4, st=-4) for i, d in enumerate((.28, .44))]
-crowd('awe', S(1510) + .1, E(1510), -18, up=.1, copies=1); snd(W(1512, 'ha') - .05, 'm6', -5, d=E(1513) - W(1512, 'ha') - 1.2, fout=1.2, where='arena')
+snd(W(1512, 'ha') - .05, 'm6', -5, d=E(1513) - W(1512, 'ha') - 1.2, fout=1.2, where='arena')
 # 16 one thousand wins
 import re as _re; HITF = float(_re.search(r'HITF = ([\d.]+)', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 's16.js')).read())[1])
 # 16 the last round: from below into the body; a wall of arms, and another one; under his arm; hook; uppercut; up over his head, and down
@@ -199,7 +206,7 @@ snd(S(1611) + .15, 'rustle', -12, d=.6, st=-3, lp=4000, fout=.25); snd(S(1611) +
 put(things, PU.slam(145), S(1611) + 2.05 - PU.LEAD, dB(2.5)); stone(S(1611) + 2.08, -3, 38, 146, 1.6); snd(S(1611) + 2.1, 'rubble', -7, a=1.6, d=1.7, lp=4600, fout=.8); snd(S(1612) + .1, 'rubble', -16, a=3.6, d=1.6, lp=3200, fout=.9); snd(S(1612) + .9, 'exhale', -11, a=1.2, d=.6, st=2, where='arena')
 # he wants to get up; the arm gives way; he hits the floor with his fist: he has lost, and he hates it
 snd(S(1613) + .15, 'rubble', -15, a=2.2, d=.9, lp=3600, fout=.3); snd(S(1613) + .35, 'm4', -11, a=.1, d=.6, st=-6, where='arena', fout=.25); thud(S(1613) + 1.32, -7, 70, 14, .7, 2600); put(things, PU.block(151, .9), S(1613) + HITF - PU.LEAD, dB(-1)); stone(S(1613) + HITF + .03, -15, 8, 152, .7, .5); snd(S(1613) + HITF + .25, 'exhale', -12, a=1.0, d=.8, st=-5, where='arena', fout=.3); crowd('awe', S(1613) + .2, E(1613), -19, up=.3, copies=1, seed=7)
-thud(S(1604) + .62, -9, 84, 20, .6, 3200); thud(S(1604) + 1.1, -7, 84, 20, .6, 3200); crowd('murmur', S(1605), E(1606), -24, lp=2500); snd(S(1607) + .9, 'app_light', -10, a=.5, d=1.3, fout=.3, where='arena'); hearts(S(1607) + 1.5, E(1607), 90, -15)
+thud(S(1604) + .62, -9, 84, 20, .6, 3200); thud(S(1604) + 1.1, -7, 84, 20, .6, 3200); crowd('murmur', S(1605), E(1606), -24, lp=2500); x = CL.group(1, 1.55, 5, 0, 1., .62); put(people, hall(x / rms(x), *ROOM['arena']), S(1607) + .75, VO * dB(-9)); x = CL.group(9, .95, 8, .8, .5, .85); put(people, hall(x / rms(x), *ROOM['arena']), S(1607) + 1.5, VO * dB(-11)); hearts(S(1607) + 1.5, E(1607), 90, -15)
 # 17 the best sound in the world: it gets dull and far, only his heart stays near
 crowd('clap', S(1701) + .1, S(1704), -6, up=.9, down=.5, copies=3); crowd('cheer', S(1701) + .4, S(1704), -9, up=1.0, down=.5, copies=3); crowd('clap', S(1704) - .3, E(1706), -12, up=.4, down=.7, copies=3, lp=420); crowd('cheer', S(1704) - .3, E(1706), -12, up=.4, down=.7, copies=2, lp=380); crowd('cheer', E(1706) - .6, E(1708), -13, up=.5, down=.4, copies=2, lp=2400); crowd('cheer', E(1708) - .3, S(1716) + .6, -16, up=.4, down=.9, copies=2, seed=5)
 hearts(S(1704), E(1706), 64, -8, .8); hearts(S(1719), E(1710) - .2, 54, -10, .9); thud(S(1706) + .5, -14, 66, 14, .4, 1500); steps(S(1707) + .1, E(1707), .31, -14, heavy=-13); crowd('awe', S(1710) + .2, E(1710) - .1, -17, up=.3, copies=1); snd(E(1710) - .10, 'temple', -4, a=.35, d=1.3, st=-3, fout=.9); blow(E(1710) - .10, .6, -9, 98, .6)
@@ -295,6 +302,8 @@ e = np.abs(voice).max(1); n = int(.02 * SR); e = np.maximum.reduceat(e, np.arang
 _g = np.full(N, 1.6, F4)
 for _k in (1, 12, 13, 16, 17): _a, _b = scene(_k); _g[int(_a * SR):int(_b * SR)] = 1.
 things *= sg.fftconvolve(_g, np.ones(9600, F4) / 9600, 'same')[:, None]
+_t = np.arange(N) / SR
+for x, y in HUSH: k = (1 - np.clip(np.minimum(_t - x, y - _t) / .25, 0, 1))[:, None].astype(F4); beds *= k; tune *= k   # no fire, no hall tone, no music under the fight
 mix = voice + people * (1 - .62 * duck) + things * (1 - .40 * duck) + beds * (1 - .30 * duck) + tune * (1 - .42 * duck)
 _sos = sg.butter(2, [500, 5000], 'bp', fs=SR, output='sos'); WANT = 13.; rest = mix - voice; down = np.zeros(N, F4); _bad = []
 # every line has to be easy to understand: voice against all the rest, 500 to 5000 Hz. Where it is less than WANT dB the rest goes down further for that line, softly
