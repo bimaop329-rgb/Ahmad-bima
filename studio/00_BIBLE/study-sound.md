@@ -26,3 +26,17 @@ The owner, 31 Dec 2026: "i dont like the sound as before study the other channel
 - Music and effects: `tests/undo/sound.py`, our own notes, made in code. Low strings hold each scene, a soft piano carries the feeling, and a climbing chord is cut dead at the black screen.
 - `speed` in `cues.json` plays picture and sound 1.1 times faster than the time list, which matches their pace.
 - Check: measure loudness, voice level and the level between words against the table, and let the speech recogniser read the finished mix. Every line must be understood.
+
+## The narrator the owner wants (recording of 2 Jan 2027, 86 s, 33 sentences measured)
+"I want this narrator's voice. Study it carefully." We make an own, made-up voice with these qualities; the real person is never copied.
+
+| What | Measured | How it sounds |
+|---|---|---|
+| Pitch | middle 115 Hz, moves between 90 and 161 | a relaxed man of about thirty, medium-low, not a deep trailer voice |
+| Melody | 4.3 half tones in a sentence | lively, never flat |
+| End of a sentence | falls 5.6 half tones, often to 60 to 75 Hz with a little creak | like a secret; it makes every line sound certain |
+| Pace | long sentences 180 to 245 words a minute, short ones 70 to 130 | he runs through the story, then stops on the short heavy line ("That was a mistake.") |
+| Pauses | small inside a story, about 0.4 to 0.9 s before and after a short line | the picture changes in that gap |
+| Sentences | 7 words on average | |
+| Tone | 2 to 5 kHz at -7.7 dB, above 5 kHz -10.6 dB | close to the microphone, dry, every consonant clear |
+| Feeling | calm, dry humour, never shouting, never an announcer | the story is strange, the voice is not |

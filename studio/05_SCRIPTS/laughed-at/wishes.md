@@ -125,6 +125,7 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 96 | "Don't forget the voice": the narrator AND the characters must be very clear (2 Jan) | built: `clear()` in `sound.py`, every line at least 13 dB over the rest |
 | 97 | Good sound effects, in the whole film (2 Jan) | built: effects louder in quiet scenes, new punches, laughs, doom |
 | 98 | Hospital, where the baby's heart is looked after and the brother stands there: the small people ("looks like a baby and it has a beard") are wrong, make them big; his FATHER stands there instead (2 Jan) | built: 2002, 2003 with Dad, a nurse, children in beds; `young` crowds have no beards |
+| 99 | The narrator's voice as in the recording of 2 Jan, 08:03 ("I want this narrator's voice. Study it carefully"): measured in `00_BIBLE/study-sound.md`; an own made-up voice with the same qualities, never a copy of the real person | in work |
 | 89 | Keep looking for other faults as well | open |
 
 ## Still open, waits for the owner
