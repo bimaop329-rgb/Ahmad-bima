@@ -103,6 +103,7 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 75 | The other people in the ward must not be tiny | 2003 |
 | 76 | The pages "Day 30" and "Sunday" were not understood | 2011, 2012, 2027: real scenes, a heart that fills with every laugh |
 | 77 | No attack at the end and no "Who touched my son?": in scene 18 she saves him in her normal state; the cliffhanger is her sitting in the arena, aura farming, while Flash trains at high speed behind her and she oversees him | 2028, 2032, 2034, 2035 |
+| 78 | Mom sits at the side, in a corner of the arena, not in the middle | 2028 to 2034: a bench at the wall, place edge_broken |
 
 ## Still open, waits for the owner
 The narrator's voice; the calmer way of moving.

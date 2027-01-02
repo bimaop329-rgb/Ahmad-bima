@@ -331,8 +331,8 @@ N: Two.
 = 1.0
 * Today: Mom laughs, Max laughs. Two laughs, and the heart is full.
 = 1.5
-* The arena, at night. Nobody in the rows, only the fires burn. In the middle somebody sits on a stone, and lightning runs in circles round her.
-* It is Mom. Black clothes, a scar, a violet aura. She does not move. Behind her Spark runs his rounds, as fast as he can: she trains the fighters.
+* The arena, at night. Nobody in the rows, only the fires burn. At the side, on a stone bench at the wall, somebody sits. In the ring, lightning runs in circles.
+* It is Mom. Black clothes, a scar, a violet aura. She does not move. Behind her, in the ring, Spark runs his rounds, as fast as he can: she trains the fighters.
 * He stops beside her, out of breath, hands on his knees. She waves one hand, without a word. He runs again.
 * Close: she closes her eyes. They open, and they glow.
 = 1.0
