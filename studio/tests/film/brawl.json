@@ -6,10 +6,22 @@
  "1305": { "bz": 0.95, "gz": -0.95, "ev": [
    {"w": "opens", "o": 0.3, "by": "G", "hand": "L", "as": "slip", "tell": 1, "keep": 0.5},
    {"w": "comes", "o": 0.25, "by": "B", "hand": "R", "at": "body"} ] },
+ "1309": { "bz": 0.50, "gz": -1.10, "ev": [
+   {"t": 0.50, "by": "G", "hand": "R", "as": "block"},
+   {"t": 1.40, "by": "B", "hand": "L", "at": "guard", "has": 1},
+   {"t": 1.88, "by": "G", "hand": "L", "as": "duck"},
+   {"t": 2.40, "by": "B", "hand": "R", "at": "body", "has": 1},
+   {"t": 2.72, "by": "B", "hand": "L", "at": "body"},
+   {"t": 3.22, "by": "G", "hand": "R", "as": "slip"},
+   {"t": 3.80, "by": "B", "hand": "R", "at": "body", "has": 1},
+   {"t": 4.25, "by": "G", "hand": "L", "as": "block"},
+   {"t": 4.68, "by": "B", "hand": "L", "at": "guard"} ] },
  "1308": { "bz": 0.55, "gz": -1.00, "ev": [
    {"t": 0.42, "by": "G", "hand": "R", "as": "slip"},
    {"t": 0.80, "by": "B", "hand": "R", "at": "body"},
-   {"t": 1.25, "by": "G", "hand": "L", "as": "back"} ] },
+   {"t": 1.25, "by": "G", "hand": "L", "as": "back"},
+   {"t": 1.72, "by": "B", "hand": "L", "at": "guard"},
+   {"t": 1.98, "by": "B", "hand": "R", "at": "body"} ] },
  "1327": { "bz": 0.22, "gz": -1.28, "ev": [
    {"t": 0.38, "by": "B", "hand": "L", "at": "body"},
    {"t": 0.6, "by": "B", "hand": "R", "at": "body"},

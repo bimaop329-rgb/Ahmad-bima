@@ -115,7 +115,7 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 85 | In some scenes the camera cuts too fast | built: no picture with words under 2 s, fewer cuts inside a sentence (timeline.py, kit.js) |
 | 86 | Where he faints and wakes up: seen through his own eyes. The lids close and open on what HE sees, from the bed up to his mother; never him and her from a camera in the room with lids over it | built: 1817, 1818, 1920, 1921 through his eyes |
 | 87 | One more complete check of quality, animation and sound before posting | open |
-| 88 | The last part (Mom in the arena) is good, but its sound is not: it is an aura farming place, so it needs a real deep "doom" sound | open |
+| 88 | The last part (Mom in the arena) is good, but its sound is not: it is an aura farming place, so it needs a real deep "doom" sound | built: slow dark theme (`doom()`), then the aura sound of wish 107; sent 2 Jan, waiting for the owner's word |
 | 90 | The punches "sound like something that is clicking": they must sound like an actual punch; study the videos the owner sent | built: sounds/punch.py, real boxing recordings |
 | 91 | **The most important part:** the fight looks like a "cartoon cardboard fight". It must be a real one, as in anime and films: the camera moves while they fight, close-ups of them, better movement and quality. "Has to be really, really good" | built: every blow from scene 12 to 16 has a flying camera |
 | 92 | Sent a video with five fight movements: study the PUNCHES only, how they move and how they sound. "This is what we'll use." More videos will follow | built, fight clip sent 2 Jan: waiting for the owner's word |
@@ -132,6 +132,8 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 103 | "Even if he think of an idea, he should think it in his head. He should keep fighting. The camera should not transfer to my character's face and the character does a sound." | built: 1304, 1305, 1308, 1403, 1405, 1406 are fighting now while the narrator speaks; the close-ups 1302, 1303, 1309, 1311, 1313, 1315, 1320 and the "Oh" are out |
 | 104 | The fight guide and ten production rules (beats, positions, who begins and who answers, one side of the camera, weight, five stages): `00_BIBLE/fight-guide.md` counts for every fight | built for this fight: `fight-beats.md` beside this file |
 | 105 | Voice samples "are echoing so bad. He says one thing and he says the same thing again" | repaired and sent again (left and right were 0.9 s apart); `tests/film/tools/echo.py` is run on every sound file before it is sent |
+| 106 | The voice still "echoes too much like a radio": "the voice is okay, but the sound is not good" (2 Jan, after the repaired samples) | new way of speaking: `tests/film/narrator.py` (own voice long-1, nothing stretched, nothing pressed, no made-up air); heard in the fight clip sent 2 Jan, waiting for the owner's word; then the whole film is spoken with it |
+| 107 | The very end: when she makes the angry face, "there should be like a crazy aura sound that will end it, and we end the video" | built: `sounds/aura.py`, 2035 burns 3 s longer in a dark hall, the sound rings out over black (2030), then the film is over |
 | 89 | Keep looking for other faults as well | open |
 
 ## Still open, waits for the owner

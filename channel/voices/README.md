@@ -42,3 +42,5 @@ Then `videos/wobbly-bridge/join_voice.py`: pace about 190 words a minute, no pau
 | `long-4` | c, 5 | 95 Hz, 2.4, -4.6, 113 |
 
 The tone was made crisper with `voice_eq.py`; `voice_measure.py` gives the numbers. Read by `speak.py`, voice 1 rises to 136 to 149 Hz: bring it back to about 115 before it goes into the film.
+
+`long-1-clean.flac` is the untouched first recording of our own long-1: `studio/tests/film/narrator.py` speaks the long videos from it (2 Jan 2027, heard in the fight clip, not yet approved).

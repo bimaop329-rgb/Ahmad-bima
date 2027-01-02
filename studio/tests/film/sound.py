@@ -160,14 +160,15 @@ crowd('laugh', K12[0] + .55, K12[1] - .12, -9, up=.4, down=.5, copies=4); crowd(
 # 13 his left shoulder, and the fight
 # the exchanges: brawl.json is the beat sheet for the picture and for the sound
 for n_, P_ in json.load(open(H + 'brawl.json')).items():
-    n_ = int(n_)
+    n_ = int(n_); at_ = next(c['s'] for c in D['clips'] if c['a'] == 40.2) if n_ == 1309 else s_(n_)
     for i_, e_v in enumerate(P_['ev']):
-        t_ = W(n_, e_v['w'], e_v.get('k', 1)) + e_v.get('o', 0) if 'w' in e_v else s_(n_) + e_v['t']; talk = any(l['who'] == 'N' and l['s'] - .1 < t_ < l['e'] + .1 for l in D['lines']); q_ = -3.5 if talk else 0; z_ = n_ * 7 + i_
+        t_ = W(n_, e_v['w'], e_v.get('k', 1)) + e_v.get('o', 0) if 'w' in e_v else at_ + e_v['t']; talk = n_ == 1309 and e_v['t'] < 3.3 or any(l['who'] == 'N' and l['s'] - .1 < t_ < l['e'] + .1 for l in D['lines']); q_ = -3.5 if talk else 0; z_ = n_ * 7 + i_
+        if e_v.get('has'): continue   # the finished piece brings this blow itself
         if e_v['by'] == 'G': swing(t_, -12 + q_, z_); (guard(t_, -2 + q_, z_, .95), snd(t_ + .05, 'rubble', -19 + q_, a=1.6, d=.5, lp=3400, fout=.3)) if e_v['as'] == 'block' else None
         elif e_v['by'] == 'B': (guard(t_, -6 + q_, z_, .55) if e_v['at'] == 'guard' else blow(t_, .45 if e_v['at'] == 'body' else .8, (-5 if e_v['at'] == 'body' else -2.5) + q_, z_, 1.15, .9)); snd(t_ + .06, 'm4', -19 + q_, d=.35, st=-5, where='arena', fout=.15) if e_v['at'] != 'guard' and i_ % 2 else None
         else: guard(t_, -1, z_, 1); blow(t_, 1, 0, z_, .9, 1.3); stone(t_ + .04, -5, 26, z_, 1.2); snd(t_ + .06, 'rubble', -9, a=1.6, d=1.0, lp=4200, fout=.5); crowd('awe', t_ + .25, E(n_) + .3, -13, up=.1, copies=2, seed=9)
 T1 = W(1301, 'fast') - .10; blow(T1, 1, -2, 70); stone(T1 + .05, -13, 12, 71, .9, .7); snd(T1 + .5, 'fall', -6); crowd('laugh', T1 + .7, E(1304) + .4, -13, up=.4, down=.8, copies=3, swell=.45); hearts(S(1306) + .1, E(1306), 126, -17)
-steps(S(1310) + .25, S(1310) + .9, .5, -18, heavy=-17); crowd('awe', S(1310) + 1.55, E(1310), -17, up=.1, copies=1); stone(S(1310) + 1.42, -21, 4, 81, .6, .5, .3)
+crowd('murmur', s_(1308) - 5.0, S(1318) + .6, -20, up=.4, down=.5, lp=2600, seed=12); crowd('awe', S(1310) + 1.55, E(1310), -17, up=.1, copies=1); stone(S(1310) + 1.42, -21, 4, 81, .6, .5, .3)
 stone(S(1312) + 1.45, -5, 26, 83, 1.2); crowd('awe', S(1312) + 1.7, E(1312) + .5, -16, up=.1, copies=1, seed=5)
 swing(S(1310) + 1.35, -17, 1); swing(S(1312) + 1.4, -15, 3); guard(S(1314) + 1.3, -1, 84, 1); stone(S(1314) + 1.36, -15, 10, 85, .8, .6); snd(S(1314) + 1.4, 'rubble', -13, a=1.6, d=1.0, lp=3600, fout=.5); blow(S(1316) + .75, .25, -9, 86, 1.1, .8); blow(S(1316) + 1.30, .35, -8, 87, 1.1, .8, .1); blow(S(1316) + 2.15, 1, -1, 88); stone(S(1316) + 2.2, -12, 14, 89, 1.0, .7); crowd('awe', S(1316) + 2.5, E(1317), -14, up=.1, copies=2)
 # the long fight: he is lifted up, thrown, lands; runs, slides, kicks; catches the fist; throws Grave on his back
@@ -227,7 +228,7 @@ snd(W(2016, 'letter') - .1, 'rustle', -18, d=.8, st=3, fout=.3)
 clink(W(2022, 'take') + .5, -25, 2400); POUR = W(2022, 'put') + .95; snd(POUR, 'pour', -7, a=.4, d=2.0, st=-2, fout=.8); [clink(POUR + .2 + .11 * i + .05 * rng.random(), -31 - i, 3200 + 300 * rng.random()) for i in range(7)]; thud(POUR + .1, -22, 150, 30, .6, 2600); [snd(S(2023) + .35 + .55 * i, 'splash2', -27, d=.12, st=6) for i in range(3)]
 snd(W(2024, 'ha') - .05, 'm2', -6); snd(S(2025) + .1, 'm7', -12, d=1.7, fout=.6); hearts(S(2027) + .2, E(2027), 72, -19)
 # the last picture: the empty arena at night. Fire, a deep quiet hum round her, his feet and his lightning that come past, a breath, and her eyes
-bed(S(2028), E(2035), 45, 300, -24, 9); loop(S(2028), E(2035), 'fire', -25, lp=4200); hum(S(2028) + .2, E(2035), -27)
+bed(S(2028), S(2035) + 1.4, 45, 300, -24, 9); loop(S(2028), S(2035) + 1.4, 'fire', -25, lp=4200); hum(S(2028) + .2, S(2035) + 1.4, -27)
 for a, b, x0 in ((S(2028), E(2028), 1.2), (S(2032), E(2032), 2.2)):   # one round a second: loudest when he is near (the angle of s20b.js)
     for k in range(9):
         t = a + ((math.pi / 2 - x0) / (2 * math.pi) + k)
@@ -270,12 +271,12 @@ def doom(a, hit_, end, db):   # the mother in the arena: slow, heavy and dark. O
         if at < 0: continue
         add(PU.boom(120, 38, 1.5, 3.0, 22), at, .95 * lift); add(filt(PU.hit_of('thump1', .3, -5), 'lp', 1800), at, .5 * lift); b0, b1 = line[k % 4]; add(bass(NOTE(b0), 1.5, 1, b1 and NOTE(b1)), at, .40 * lift); k > 1 and add(PU.boom(110, 42, .7, 6, 24), at + 1.5, .5 * lift); k > 1 and add(bass(NOTE(b0), .45, 1), at + 1.5, .28 * lift)
         add(choir(song[k % 4], BAR + .7, 1), at, .34 * lift); u = T_(2.2); bell = sum(np.sin(2 * np.pi * NOTE(('D5', 'A4', 'F5', 'Eb5')[k % 4]) * m * u) * np.exp(-u * kk) * g for m, kk, g in ((1, 1.8, 1), (2.01, 3, .5), (2.97, 4.5, .35), (4.2, 7, .2))); add(bell, at + 1.0, .045 * lift, (-.4, .4)[k % 2])
-    L = d - H_; add(PU.boom(140, 34, 1.9, 2.2, 18), H_, 1.5); add(bass(NOTE("D1"), max(.6, L), 1), H_, .6); add(choir('D2 D3 A3 Eb4', max(.7, L + .05), 1, 1.25), H_, .62); add(filt(q.standard_normal((int(.5 * SR), 2)) * np.exp(-T_(.5) * 9)[:, None], 'lp', 1500), H_, .22)
-    x = hall(x, 2.6, 2400, .38)[:n]; x = np.tanh(x * 1.1); x *= np.interp(t, [0, .05, d - .06, d], [0, 1, 1, 0])[:, None]; put(tune, x[:int(d * SR)], a, dB(db))
+    # her eyes light up: no music any more, the air is sucked in and then the aura itself (sounds/aura.py)
+    x = hall(x, 2.6, 2400, .38)[:n]; x = np.tanh(x * 1.1); x *= np.interp(t, [0, .05, d - .35, d], [0, 1, 1, 0])[:, None]; put(tune, x[:int(d * SR)], a, dB(db))
 def theme(at, db, n=99):
     seq = ('F3+A4 - C5 - A4 - G4 - Bb2+F4 - D4 - F4 - G4 - D3+A4 - - - F4 - E4 - C3+G4 - - - - - - -').split(); phrase(at, ' '.join(seq[:n]), .60, db)
 strings(S(2001) + .5, E(2003), 'F3 C4', -21, 2.5, 2); theme(S(2002) + .6, -19, 16); strings(S(2004), E(2006) + .3, 'D3 A3 F4', -18); strings(S(2007), E(2009), 'Bb2 F3 D4', -20, 2, 2); strings(S(2010) - .3, E(2010) + .5, 'D3 A3 F4', -17); theme(S(2010), -17, 12); strings(S(2011), E(2015), 'F3 C4 A4', -21, 1.5, 1.5); phrase(S(2011) + .3, 'F4 - C5 - A4 - C5 - ' * 3, .55, -20)
-strings(S(2016), E(2016) + .3, 'Bb2 F3', -20, 2, 2); strings(S(2017), E(2018) + .6, 'F2 C3 A3 F4', -15, 2, 2.5); theme(S(2017) + .1, -14, 17); strings(S(2020), E(2021) + .8, 'D3 A3 F4', -17, 2, 2.5); phrase(S(2020) + .5, 'D3+A4 - - - F4 - - - Bb2+G4 - - - A4 - - - F3+C5', .60, -16); strings(S(2026), E(2027) + .5, 'F3 C4 A4', -18, 1.2, 1.5); phrase(S(2026) + .2, 'F3+A4 - C5 - F5 - - - C5', .58, -15); doom(S(2028), S(2035) + 1.5, E(2035), -7)
+strings(S(2016), E(2016) + .3, 'Bb2 F3', -20, 2, 2); strings(S(2017), E(2018) + .6, 'F2 C3 A3 F4', -15, 2, 2.5); theme(S(2017) + .1, -14, 17); strings(S(2020), E(2021) + .8, 'D3 A3 F4', -17, 2, 2.5); phrase(S(2020) + .5, 'D3+A4 - - - F4 - - - Bb2+G4 - - - A4 - - - F3+C5', .60, -16); strings(S(2026), E(2027) + .5, 'F3 C4 A4', -18, 1.2, 1.5); phrase(S(2026) + .2, 'F3+A4 - C5 - F5 - - - C5', .58, -15); doom(S(2028), S(2035) + 1.5, S(2035) + .9, -7); import aura as AU; put(tune, AU.aura(E(2035) - S(2035) - 1.5, 2.3), S(2035) + 1.5 - AU.LEAD, dB(-1.5))
 # ---------------------------------------------------------------- voices
 # every voice clear (the owner, 2 Jan 2027: "the narrator and the characters should be very clear"): less mud at 300 Hz, more of what makes words easy to hear (2 to 5 kHz), a little air, and quiet word ends lifted towards the loud ones
 def clear(x, hp):
@@ -286,7 +287,7 @@ WHO = dict(N=(1.0, 0, 70, None), Y=(.97, .6, 90, None), M=(.97, .7, 85, None), A
 for l in D['lines']:
     f = f"{H}audio/{l['id']}.wav"
     if not os.path.exists(f): missing.append(l['id']); continue
-    x, s = sf.read(f); x = x if x.ndim == 1 else x.mean(1); x = x if s == SR else sg.resample_poly(x, SR, s); g, wet, hp, w = WHO[l['who']]; x = clear(nv(x), hp); q = ROOM[w or place(at_shot(l['s'])['n'])] if l['who'] != 'N' else None; y = hall(x, q[0], q[1], q[2] * wet * .6) if q and wet else x; put(voice, y, l['t0'], VO * g)
+    x, s = sf.read(f[:-4] + '.n.wav' if os.path.exists(f[:-4] + '.n.wav') else f); x = x if x.ndim == 1 else x.mean(1); x = x if s == SR else sg.resample_poly(x, SR, s); g, wet, hp, w = WHO[l['who']]; own = os.path.exists(f[:-4] + '.n.wav'); x = nv(x) if own else clear(nv(x), hp); q = ROOM[w or place(at_shot(l['s'])['n'])] if l['who'] != 'N' else None; y = hall(x, q[0], q[1], q[2] * wet * .6) if q and wet else x; put(voice, y, l['t0'], VO * g)
 missing and print('not spoken yet:', missing)
 # what lies under a voice goes a little down while it speaks
 e = np.abs(voice).max(1); n = int(.02 * SR); e = np.maximum.reduceat(e, np.arange(0, N, n)); e = sg.lfilter([.18], [1, -.82], np.minimum(1, e / .12)); e = np.maximum(e, np.concatenate([e[4:], np.zeros(4)])); duck = np.interp(np.arange(N), np.arange(len(e)) * n, e).astype(F4)[:, None]
@@ -304,7 +305,7 @@ for l in D['lines']:
 down = sg.fftconvolve(down, np.hanning(int(.3 * SR)) / np.hanning(int(.3 * SR)).sum(), 'same'); rest *= (10 ** (-down / 20))[:, None].astype(F4); mix = voice + rest
 print('voice over the rest, the ten worst lines now (dB):', sorted((round(float(_over(l)), 1), l['id'], l['who']) for l in D['lines'])[:10])
 for c in D['clips']:   # the finished pieces bring their own sound
-    f = f"{H}../{c['clip']}/audio/mix.wav"; x, s = sf.read(f, start=int(c['a'] * SR), stop=int(c['b'] * SR)); i = int(c['s'] * SR); k = {'opening': 1.0, 'fight': 1.0}[c['clip']]; x = fade(x, .01, .02); mix[i:i + len(x)] = mix[i:i + len(x)] * np.minimum(1, np.linspace(1, 0, len(x)) * 12 - 11).clip(0, 1)[:, None] + x * k
+    f = f"{H}../{c['clip']}/audio/mix.wav"; x, s = sf.read(f, start=int(c['a'] * SR), stop=int(c['b'] * SR)); i = int(c['s'] * SR); k = {'opening': 1.0, 'fight': 1.0}[c['clip']]; x = fade(x, .01, .02); mix[i:i + len(x)] = mix[i:i + len(x)] * (1 if c['a'] == 40.2 else 0) + x * k if c['a'] == 40.2 else mix[i:i + len(x)] * np.minimum(1, np.linspace(1, 0, len(x)) * 12 - 11).clip(0, 1)[:, None] + x * k
 mix *= np.interp(np.arange(N) / SR, [0, D['end'] - .5, D['end']], [1, 1, 0])[:, None]
 a, b = (float(v) for v in sys.argv[1:3]) if len(sys.argv) > 2 else (0, D['end']); out = mix[int(a * SR):int(b * SR)]; print('peak', round(float(np.abs(out).max()), 2)); sf.write(H + 'audio/film.wav', out / 2, SR, subtype='FLOAT')   # half level: room for the peaks
 db = lambda x: round(float(20 * np.log10(rms(x))), 1); print('scene: all | voice | people | things | music')
