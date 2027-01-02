@@ -279,6 +279,10 @@ for l in D['lines']:
 missing and print('not spoken yet:', missing)
 # what lies under a voice goes a little down while it speaks
 e = np.abs(voice).max(1); n = int(.02 * SR); e = np.maximum.reduceat(e, np.arange(0, N, n)); e = sg.lfilter([.18], [1, -.82], np.minimum(1, e / .12)); e = np.maximum(e, np.concatenate([e[4:], np.zeros(4)])); duck = np.interp(np.arange(N), np.arange(len(e)) * n, e).astype(F4)[:, None]
+# things people touch are easier to hear in the quiet scenes ("give me good sound effects", 2 Jan 2027). The fight scenes are loud enough, and words still come first
+_g = np.full(N, 1.6, F4)
+for _k in (1, 12, 13, 16, 17): _a, _b = scene(_k); _g[int(_a * SR):int(_b * SR)] = 1.
+things *= sg.fftconvolve(_g, np.ones(9600, F4) / 9600, 'same')[:, None]
 mix = voice + people * (1 - .62 * duck) + things * (1 - .40 * duck) + beds * (1 - .30 * duck) + tune * (1 - .42 * duck)
 _sos = sg.butter(2, [500, 5000], 'bp', fs=SR, output='sos'); WANT = 13.; rest = mix - voice; down = np.zeros(N, F4); _bad = []
 # every line has to be easy to understand: voice against all the rest, 500 to 5000 Hz. Where it is less than WANT dB the rest goes down further for that line, softly
