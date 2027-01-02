@@ -25,7 +25,7 @@ Solved points move to `RULES.md` or `studio/00_BIBLE/decisions.md` with the owne
 | Universe skill: full documents for each step / "do not introduce unnecessary complexity" | one `handover.md` a video | yes |
 
 ## 3. Laughed At: where it waits
-Every wish of 1 Jan 2027 is in `studio/05_SCRIPTS/laughed-at/wishes.md` (#43 to #70) and built into the pictures by the long-video chat. The owner still has to look at the new pictures. **Waiting for the words "start the video".**
+Every wish of 1 Jan 2027 is in `studio/05_SCRIPTS/laughed-at/wishes.md` (#43 to #70) and built into the pictures by the long-video chat. The owner gave the go-ahead on 2 Jan 2027, the film is drawn and sent. **Waiting for the word on the whole film.**
 
 ## 4. Missing or unfinished
 | What | Where | Who |
