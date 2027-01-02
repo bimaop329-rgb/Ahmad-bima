@@ -158,6 +158,7 @@ snd(W(905, 'goat') - .25, 'goat', -12, d=1.4, fout=.4); snd(S(905) + .5, 'bikebe
 # 10 the jump
 crowd('murmur', S(1001), E(1002), -23, up=.3, down=.3, where='hall', lp=3600); steps(S(1001) + .1, S(1002) + 1.0, .5, -16); thud(S(1003) + .16, -9, 72, 13, .6, 1800); snd(S(1003) + .14, 'fall', -7); crowd('kids', S(1003) + .42, W(1005, 'jump') + .2, -7, up=.12, down=.5, copies=3)
 thud(W(1005, 'jump') + .05, -12, 60, 10, .5, 1500); crowd('awe', W(1005, 'jump') + .2, E(1006), -15, up=.1, down=1.0, copies=1); bed(S(1006), W(1007, 'problem'), 200, 1200, -27, 77); thud(S(1008) + .55, -6, 56, 9, .6, 2200); snd(S(1008) + .58, 'wood2', -4, a=1.9, d=.7); snd(S(1009) + .0, 'wood4', -9, d=1.6, where='far')
+import aura as _AU; x = _AU.aura(.85, .9, 4); put(things, x / np.abs(x).max(), S(1010) + .55 - _AU.LEAD, dB(-9)); snd(S(1010) + .1, 'wood2', -14, a=1.9, d=.5, lp=3000)   # his power wakes up: a small one of the sound his mother gets at the end
 # 11 and 12: they laugh, he counts
 snd(E(1101) - 2.0, 'rubble', -22, a=3.6, d=1.6, lp=3000, fin=.3, fout=.8); crowd('laugh', S(1103) + .15, E(1105), -8, up=1.6, down=.8, copies=4, swell=.7); snd(S(1104) + 1.05, 'rubble', -12, a=4.0, d=1.1, fout=.5)
 K12 = W(1201, 'knocks') + .12, W(1203, 'knocks') + .12, S(1204) + .52

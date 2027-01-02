@@ -143,6 +143,8 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 114 | The man who stands up and says "this guy is too weak" must not look like Grave: "He should have his own look and his own character" (2 Jan 2027) | `CHAR_HECKLER_v02`: blue helmet with two drinks and straws, big dark moustache, red and white scarf, green jumper (`gear.js` superfan); drawn, waits for the owner's word |
 | 115 | The commentator after the win: "he should not just say, I have no words for this", but speak "like commentators do in fighting animes" (2 Jan 2027) | "Unbelievable! Grave is down! A thousand wins, and it ends tonight! Ladies and gentlemen, we have a new champion!", shouted, in three pictures (1605, 1614, 1615); waits for the owner's word |
 | 116 | The fight is approved except for 114 and 115 ("Okay, perfect"). "Ask me to confirm first before you start creating the full video" (2 Jan 2027) | **The full video is not started before the owner says yes** |
+| 117 | The way into the arena: "it should not be like this place was fixed before", "because he's the son, his power activated, and he opened the portal" (2 Jan 2027). Of my proposal: "This is best", change "that one narrator line and the quick eye glow" | line is now "And something inside you... wakes up."; new picture 1010, his eyes light up violet; the floor in the red circle is the same as the rest (`plates/hall_same`) |
+| 118 | "After that, when you are ready, let me know so we start the video" (2 Jan 2027) | **ask, then start only after the owner's word** |
 | 89 | Keep looking for other faults as well | open |
 
 ## Still open, waits for the owner

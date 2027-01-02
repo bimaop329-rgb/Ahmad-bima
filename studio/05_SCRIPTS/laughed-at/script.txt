@@ -51,7 +51,7 @@ N: Once a year, a doctor listens to your heart. He frowns. He always frowns. And
 M: Careful, doctor. Last time, he cried because of the lollipop.
 * The doctor laughs. Two nurses laugh. Mom tries not to. The doctor listens again, and taps his stethoscope.
 N: Then the doctor listens a second time. And everything is fine. You just think, great. Now the doctor knows, too.
-* Sports day. The school hall, full. You stand in the red circle. Inside it, the boards are newer than the others. Your best friend has the microphone. Your friends sit in front.
+* Sports day. The school hall, full. You stand in the red circle. Your best friend has the microphone. Your friends sit in front.
 F: Ladies and gentlemen! My best friend will now lift the teacher's barbell!
 N: A hundred and fifty kilos. Three hundred and twelve people. You pull. Nothing moves. You pull harder. And your trousers rip. From the front to the back.
 * One second of silence. Then the whole hall explodes.
@@ -144,8 +144,8 @@ N: Your whole school is laughing at you. And you have never felt so light. So yo
 * You fly up, past the lamps, to the hole you made in the ceiling. For one second you look down at all of them. You are happy.
 = 0.8
 N: The problem with jumping is the second half.
-* You land in the red circle. On the newer boards. They crack, and there is no ground under them.
-N: Somebody has closed this hole before.
+* You land in the red circle. The boards crack. For a split second your eyes light up violet. Then the floor breaks, and there is no ground under it.
+N: And something inside you... wakes up.
 * Black. The ring of light. The stone. The lamps. The roar. Very fast, the pictures from the teaser.
 H: Choose... your fighter!
 * The screen over the gate: six fighters, faces and names. Each card jumps forward on its name.
