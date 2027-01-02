@@ -1,11 +1,12 @@
 // LAUGHED AT, the fight (scenes 11 and 13): strike, Grave shows off like a wrestler while the hall shouts his name, "He's too weak!", everybody laughs; then "His left shoulder": Grave stamps the floor to pieces and strikes, the hall laughs, Tobi sees the shoulder drop, the next strike hits air, and he hits back with Grave's own moves.
 // Places, screen and fire are those of tests/opening (linked); the broken floor is sets3d/stonebreak.py. All times stand in cues.json; fight rules: end of 00_BIBLE/study-movement.md.
 // Grave looks toward +z, Tobi toward -z; the side camera stands at +x, so Tobi is on the left. Every fist that lands is put exactly on the body it hits (land), with a straight arm and a straight wrist.
-import { hit, stones, flash } from '/engine/impact.js';
+import { dress } from '/engine/people/gear.js'; import { hit, stones, flash } from '/engine/impact.js';
 import { T, S, shot, loadPerson, sm, cl, mix, LOOK, MOODS, out, W, H, seeded, cel3, add } from '/engine/stage3.js'; import { actor, flow, snap, lips } from '/engine/acting.js'; import { plate } from '/engine/plate.js'; import { live, fly } from '/engine/live.js'; import { smoke } from '/engine/smoke.js'; import { stadium, RIG } from '/engine/stadium.js'; import { flames, fade } from '/fx.js';
 LOOK.clean = 1; const sin = Math.sin, cos = Math.cos, PI = Math.PI, C = await fetch('/cues.json').then(r => r.json()), CUT = C.CUT, NEED = ['gate_lit', 'gate_fire', 'gate_broken', 'ring_broken', 'crowd_lit', 'fans_fire', 'side_fire', 'side_broken', 'foot_fire', 'foot_broken'], P = Object.fromEntries(await Promise.all(NEED.map(async n => [n, await plate('/plates/' + n, { mood: 'O_' + n, wind: 0 })])));
 const FIRE = { tint: '#ffd9b0', shade: '#4a2c62', who3: '#ffe6d2', bounce: '#7a3a2c', sunEdge: '#d8762a' }; for (const n of NEED) Object.assign(MOODS['O_' + n], FIRE); P.live = await live('/plates/arena3d', { mood: 'O_live' }); Object.assign(MOODS.O_live, FIRE);
-const [B, BIG, FAN] = await Promise.all(['CHAR_TOBI_v12', 'CHAR_RIVAL_v01', 'CHAR_HECKLER_v01'].map(n => loadPerson(n)));
+const [B, BIG, FAN] = await Promise.all(['CHAR_TOBI_v12', 'CHAR_RIVAL_v01', 'CHAR_HECKLER_v02'].map(n => loadPerson(n)));
+dress(FAN, 'superfan');   // his own look (the owner, 2 Jan 2027), no longer hair like Grave
 const SEAT = [-5.69, 1.71, 9.18]; // the man in the third row
 const HALL = Object.fromEntries(['gate_lit', 'crowd_lit', 'ring_broken', 'fans_fire', 'side_fire', 'foot_fire'].map(n => [n, stadium(P[n].info.seats.filter(q => n === 'fans_fire' ? Math.hypot(q[0] - SEAT[0], q[2] - SEAT[2]) > .42 : n !== 'crowd_lit' || Math.hypot(q[0] - .34, q[2] - 8.6) > .95), { at: P[n].info.at, seed: 9 })]));
 HALL.live = stadium(P.live.info.seats, { at: [0, 2, 0], seed: 9 });

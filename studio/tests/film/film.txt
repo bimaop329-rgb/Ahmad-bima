@@ -185,7 +185,7 @@ Y: Mom, clap for me.
 @1612 1.9
 @1613 2.8
 @1604 2.2
-@1605 H: I... I don't have a word for this.
+@1605 H: Unbelievable! Grave is down! @1614 A thousand wins, and it ends tonight! @1615 Ladies and gentlemen, we have a new champion!
 @1606 N: You won. You. The kid who can't open a bottle of water.
 @1607 2.4
 ## 17

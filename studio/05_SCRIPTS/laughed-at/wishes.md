@@ -140,6 +140,9 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 111 | "I did not see the impact frame I put" (black and white, Grave's first punch) | it was always in scene 11 (`tests/fight`, 5.65 to 6.05 s), the clip only began later; the next clip starts before it; sent 2 Jan, 13:35 UTC, waiting for the owner's word |
 | 112 | "Him tripping on his feet intentionally did not really do it well" | built again: 1407 and 1501, he looks at the loose lace, makes up his mind, runs, steps on it, falls flat, slides to the feet of Grave, sits up dizzy; sent 2 Jan, 13:35 UTC, waiting for the owner's word |
 | 113 | "I don't know why you are changing the script from fight. Or is it that you are showing me?" | the script was not changed, the clip left out scene 15. Preview clips are always complete and in the order of the script; sent 2 Jan, 13:35 UTC, waiting for the owner's word |
+| 114 | The man who stands up and says "this guy is too weak" must not look like Grave: "He should have his own look and his own character" (2 Jan 2027) | `CHAR_HECKLER_v02`: blue helmet with two drinks and straws, big dark moustache, red and white scarf, green jumper (`gear.js` superfan); drawn, waits for the owner's word |
+| 115 | The commentator after the win: "he should not just say, I have no words for this", but speak "like commentators do in fighting animes" (2 Jan 2027) | "Unbelievable! Grave is down! A thousand wins, and it ends tonight! Ladies and gentlemen, we have a new champion!", shouted, in three pictures (1605, 1614, 1615); waits for the owner's word |
+| 116 | The fight is approved except for 114 and 115 ("Okay, perfect"). "Ask me to confirm first before you start creating the full video" (2 Jan 2027) | **The full video is not started before the owner says yes** |
 | 89 | Keep looking for other faults as well | open |
 
 ## Still open, waits for the owner

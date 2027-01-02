@@ -49,7 +49,7 @@ if __name__ == '__main__':
     part, parts = int(sys.argv[1]), int(sys.argv[2]); J = [(q['id'], q['who'], q['text']) for q in lines()] + EXTRA; J = J[part::parts]; from speak import Talk; import words as WD; T = Talk(2); ear = WD.recognizer()
     for id, w, text in J:
         key = hashlib.md5((str(V[w]) + text).encode()).hexdigest(); f = A + id
-        if os.path.exists(f + '.json') and json.load(open(f + '.json'))['key'] == key: continue
+        if os.path.exists(f + '.json') and json.load(open(f + '.json'))['key'] in (key, 'narrator', 'chosen'): continue   # lines spoken elsewhere (narrator.py, chosen takes) stay
         best = None
         for take in range(4):
             tone, temp, pace, shift = V[w]; tone = ENERGY if tone == 'energy' else tone; x = tidy(T.say(text, tone, seed=int(key[:6], 16) % 9999 + take * 31, temp=temp - .1 * (take > 1), shift=shift)); save(x, f + '.wav', pace); subprocess.run([sys.executable, KIT + '/words.py', f + '.wav'], capture_output=True); W = json.load(open(f + '.words.json')) if os.path.exists(f + '.words.json') else []
