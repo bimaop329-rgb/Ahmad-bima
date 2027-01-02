@@ -2,11 +2,11 @@
 import sys; from kit import *
 from mathutils import noise
 s = fresh(96)
-material('sand', 'th_red_laterite_soil_stones', (2.9, 4.5, 4.0), 2.4, bump=1.3); material('rock', 'th_red_laterite_soil_stones', (3.1, 4.0, 4.0), 26, bump=2)
+material('sand', 'th_red_laterite_soil_stones', (1.30, 1.34, 1.02), 2.4, bump=.75); material('rock', 'th_red_laterite_soil_stones', (2.1, 2.3, 2.1), 26, bump=2)
 for k, tex, tint, t in (('grey', 'th_brown_planks_003', (1.5, 1.28, 1.05), 2.2), ('brown', 'th_weathered_planks', (2.0, 1.55, 1.15), 2.2), ('tan', 'th_brown_planks_009', (1.05, .9, .72), 2.2), ('dirt', 'th_wood_planks_dirt', (1.25, 1.1, .95), 2.2)): material(k, tex, tint, t)
-material('green', 'th_green_rough_planks', (1.2, 1.25, 1.0), 1.7, 'u'); material('beam', 'th_rough_wood', (1.1, .85, .64), 1.3); material('deck', 'th_weathered_brown_planks', (1.35, 1.2, 1.0), 2.6, 'u'); material('iron', 'acg_rust_002', (.9, .8, .75), 1.); plain('glass', (.10, .11, .12), .08, .2); plain('hole', (.012, .01, .01), .9); plain('dark', (.03, .03, .035), .4, .8); plain('paper', (.75, .68, .52), .8)
+material('green', 'th_green_rough_planks', (1.2, 1.25, 1.0), 1.7, 'u'); material('beam', 'th_rough_wood', (1.1, .85, .64), 1.3); material('deck', 'th_weathered_brown_planks', (1.35, 1.2, 1.0), 2.6, 'u'); material('iron', 'acg_rust_002', (.9, .8, .75), 1.); plain('glass', (.10, .11, .12), .08, .2); plain('hole', (.012, .01, .01), .9); plain('dark', (.03, .03, .035), .4, .8); material('grass', 'th_weathered_planks', (1.9, 1.5, .7), .5); material('stone', 'th_red_laterite_soil_stones', (2.2, 2.6, 2.4), .8, bump=2); material('hay', 'th_weathered_planks', (2.6, 1.9, .7), .35, bump=2); material('cactus', 'th_green_rough_planks', (.55, .95, .5), .8); plain('warm', (1, .36, .07), .5, glow=1.1); plain('flame', (1, .42, .10), .5, glow=7); plain('black', (.02, .018, .018), .5, .5); plain('paper', (.75, .68, .52), .8)
 hgt = lambda x, z: (.10 * noise.noise(Vector((x * .5, z * .5, 1))) + .035 * noise.noise(Vector((x * 2.2, z * 1.3, 5))) - .07 * sum(math.exp(-((x - q - .15 * math.sin(z * .25)) / .11) ** 2) for q in (-1.5, -.1, 1.15, 2.4)) + .03 * sum(math.exp(-((abs(x - q - .15 * math.sin(z * .25)) - .2) / .09) ** 2) for q in (-1.5, 2.4))) * (1 if abs(x) < 4 else .3)
-land('sand', -5, 5, -34, 12, (150, 460), hgt); land('sand', -400, 400, -420, -34, (40, 40), lambda x, z: -.1, .95); land('sand', -60, 60, 12, 90, (10, 10), lambda x, z: -.08, .95)
+land('sand', -5, 5, -34, 12, (150, 460), hgt); land('sand', -400, 400, -420, -34, (40, 40), lambda x, z: -.1, .95); land('sand', -60, 60, 12, 90, (10, 10), lambda x, z: -.08, .95); land('sand', -400, 400, 90, 420, (30, 20), lambda x, z: -.1, .95)
 for sd in (-1, 1): land('sand', sd * 32.5 - 27.5, sd * 32.5 + 27.5, -34, 12, (6, 6), lambda x, z: -.05, .95)
 def house(side, z, w, h, mat, kind=0, roof=True, name=None):
     """a house with a false front; side -1 left, 1 right; z its middle, w its width along the street"""
@@ -18,7 +18,7 @@ def house(side, z, w, h, mat, kind=0, roof=True, name=None):
             y0 = q[3]
         a += b + .006
     for v, ww, lo, hi in holes:
-        box('glass' if lo else 'hole', (.03, hi - lo, ww), t(.1, (lo + hi) / 2, v)); [box('beam', (.13, hi - lo + .24, .12), t(-.03, (lo + hi) / 2, v + q * (ww / 2 + .04))) for q in (-1, 1)]; box('beam', (.16, .13, ww + .36), t(-.04, hi + .05, v))
+        box(('warm' if (int(abs(z) * 10 + v * 3) % 3 != 1) else 'glass') if lo else 'hole', (.03, hi - lo, ww), t(.1, (lo + hi) / 2, v)); [box('beam', (.13, hi - lo + .24, .12), t(-.03, (lo + hi) / 2, v + q * (ww / 2 + .04))) for q in (-1, 1)]; box('beam', (.16, .13, ww + .36), t(-.04, hi + .05, v))
         if lo: box('beam', (.2, .07, ww + .36), t(-.06, lo - .03, v)); box('beam', (.07, hi - lo, .05), t(.06, (lo + hi) / 2, v)); box('beam', (.07, .05, ww), t(.06, (lo + hi) / 2 + .1, v))
     box(mat, (7, h - 1.3, .06), t(3.6, (h - 1.3) / 2 + .1, -w / 2 + .05)); box(mat, (7, h - 1.3, .06), t(3.6, (h - 1.3) / 2 + .1, w / 2 - .05)); box('grey', (7.2, .08, w), t(3.7, h - .9, 0), (0, 0, side * -.08))
     box('beam', (.3, .16, w + .2), t(-.06, h + .05, 0)); box('beam', (.2, .1, w + .1), t(-.04, h - .22, 0)); [box('beam', (.22, .26, .1), t(-.08, h - .1, v * w / 2)) for v in (-.94, -.56, -.19, .19, .56, .94)]; [box('beam', (.12, h - .3, .18), t(-.03, h / 2 + .15, v * (w / 2 - .06))) for v in (-1, 1)]
@@ -62,10 +62,44 @@ for cx, cz, w, h, sd in ((-78, -350, 80, 34, 1), (62, -395, 105, 46, 2), (4, -41
     def P(i, j): r, y = prof[j]; a = 2 * math.pi * i / N; k = 1 + .22 * noise.noise(Vector((math.sin(a) * 1.7, math.cos(a) * 1.7, sd * 9))) + .10 * noise.noise(Vector((math.sin(a) * 7, math.cos(a) * 7, sd * 9 + y))); return (cx + math.sin(a) * r * w * .5 * k, y * h * (1 + .06 * noise.noise(Vector((math.sin(a) * 2, sd, 1)))) - 1, cz + math.cos(a) * r * w * .4 * k), (i * w * 3 / N / 26, y * h / 26)
     for i in range(N):
         for j in range(len(prof) - 1): c = [P(i, j), P(i + 1, j), P(i + 1, j + 1), P(i, j + 1)]; quad('rock', [q[0] for q in c], [q[1] for q in c], 1)
+# ---- what makes a street lived in: lanterns, poles with wires, hay, posters, fences, cactus, stones, dry grass
+def lantern(x, y, z, lit=1): lathe('black', [(0, .0), (.075, .0), (.075, .03), (.05, .05)], (x, y, z), 12, 1); lathe('flame' if lit else 'glass', [(.045, .05), (.06, .12), (.045, .2)], (x, y, z), 12, 1); lathe('black', [(.075, .2), (.08, .215), (.03, .29), (0, .29)], (x, y, z), 12, 1); [box('black', (.008, .17, .008), (x + math.sin(i * 1.571) * .066, y + .12, z + math.cos(i * 1.571) * .066)) for i in range(4)]; box('black', (.01, .2, .01), (x, y + .38, z)); lit and lamp((x + (.14 if x < 0 else -.14), y + .1, z), (1, .52, .2), 22, .05)
+for x, z in ((-4.1, 2.9), (-4.1, -.4), (4.1, .2), (-4.1, -5.8), (4.1, -4.1), (4.1, -11.6), (-4.1, -13.)): lantern(x, 2.28, z)
+def pole(x, z, h): box('beam', (.17, h, .17), (x, h / 2, z), (0, .2, .012)); [(box('beam', (1.5, .1, .1), (x, h - q, z)), [lathe('glass', [(.035, 0), (.05, .05), (.03, .12), (0, .12)], (x + v, h - q + .05, z), 8, 1) for v in (-.65, -.3, .3, .65)]) for q in (.35, .85)]
+PO = [(3.05, 14, 7.4), (3.05, 1.3, 7.4), (3.05, -10.9, 7.2), (3.05, -24, 7.4), (4.4, -40, 7.4), (6.5, -60, 7.4)]; [pole(*q) for q in PO]; PO2 = [(-3.6, 17, 7), (-4.4, 32, 7), (-5.6, 50, 7), (-7.5, 75, 7)]; [pole(*q) for q in PO2]
+for L in (PO, PO2):
+    for (x0, z0, h0), (x1, z1, h1) in zip(L, L[1:]):
+        for v, q in ((-.65, .35), (.65, .35), (-.3, .85), (.3, .85)):
+            P_ = [Vector((x0 + (x1 - x0) * i / 10 + v, h0 + (h1 - h0) * i / 10 - q + .17 - 2.2 * (i / 10) * (1 - i / 10), z0 + (z1 - z0) * i / 10)) for i in range(11)]
+            for a, b in zip(P_, P_[1:]): d = b - a; box('black', (.018, .018, d.length + .01), (a + b) / 2, (-math.atan2(d.y, math.hypot(d.x, d.z)) * (1 if d.z > 0 else -1), math.atan2(d.x, d.z) if d.z > 0 else math.atan2(-d.x, -d.z), 0))
+def bale(x, y, z, a): box('hay', (.95, .46, .5), (x, y + .23, z), (0, a, 0)); [box('brown', (.03, .475, .515), (x + math.cos(a) * q, y + .23, z - math.sin(a) * q), (0, a, 0)) for q in (-.25, .25)]; [tuft('hay', x + R.uniform(-.5, .5), z + R.uniform(-.35, .35), .1, 5, y) for _ in range(6)]
+for q in ((3.45, 0, 3.3, .2), (3.5, .46, 3.25, .5), (3.4, 0, -18.6, .3), (-3.5, 0, -12.4, 1.2), (-3.55, .46, -12.5, .9), (-3.5, 0, 7.6, .4)): bale(*q)
+for side, z, y, w in ((-1, 3.9, 1.75, .38), (-1, -4.6, 1.8, .34), (-1, -8.9, 1.7, .4), (1, .6, 1.8, .36), (1, -3.1, 1.7, .4), (1, -10.6, 1.8, .36), (1, -14.6, 1.75, .4)): box('paper', (.012, w * 1.35, w), (side * 5.83, y, z), (R.uniform(-.06, .06), 0, 0), 1); box('black', (.014, w * .09, w * .75), (side * 5.826, y + w * .52, z), tint=1); box('black', (.014, w * .5, w * .45), (side * 5.826, y + w * .08, z), tint=1); box('black', (.014, w * .07, w * .6), (side * 5.826, y - w * .42, z), tint=1)
+def fence(x0, z0, x1, z1):
+    n = max(1, round(math.hypot(x1 - x0, z1 - z0) / 2)); a = math.atan2(x1 - x0, z1 - z0)
+    for i in range(n + 1): box('beam', (.14, 1.35, .14), (x0 + (x1 - x0) * i / n, .6, z0 + (z1 - z0) * i / n), (R.uniform(-.06, .06), .3, R.uniform(-.06, .06)))
+    for i in range(n): [box('grey', (.05, .13, math.hypot(x1 - x0, z1 - z0) / n + .1), (x0 + (x1 - x0) * (i + .5) / n, y + R.uniform(-.03, .03), z0 + (z1 - z0) * (i + .5) / n), (R.uniform(-.04, .04), a, 0)) for y in (.55, 1.05)]
+fence(-3.2, 13.6, -6.5, 30); fence(2.9, 16, 5.6, 36); fence(3.3, -27, 4.6, -37); fence(-3.4, -27, -5.5, -38)
+def cactus(x, z, h, k=1):
+    def tube(P, r): [lathe('cactus', [(r, 0), (r, (Vector(b) - Vector(a)).length)], a, 12, 1, tuple((Matrix(((1, 0, 0), (0, 1, 0), (0, 0, 1))) @ Vector((0, 1, 0)).rotation_difference(Vector(b) - Vector(a)).to_matrix()).to_euler('XYZ'))) for a, b in zip(P, P[1:])]
+    r = .17 * k; lathe('cactus', [(r * .85, 0), (r, h * .3), (r, h * .9), (r * .7, h * .97), (0, h)], (x, -.1, z), 14, 1)
+    for s_, y, l, u in ((-1, h * .42, .42, h * .32), (1, h * .55, .38, h * .25)): box('cactus', (l * k, r * 1.3, r * 1.3), (x + s_ * l * k * .5, y, z), tint=1); lathe('cactus', [(r * .7, -.06), (r * .72, u * .85), (r * .5, u * .96), (0, u)], (x + s_ * l * k, y, z), 12, 1)
+for q in ((-2.9, 21, 3.4), (3.7, 26, 2.8), (-7, 44, 4.2, 1.3), (8, 52, 4, 1.3), (1.8, 62, 3.6, 1.2), (-4.2, -31, 3.2), (6.2, -34, 3.6)): cactus(*q)
+inside_ = lambda x, z: -24.5 < z < 13 and abs(x) > 4.0
+for _ in range(420):
+    x = R.choice((-1, 1)) * R.triangular(.9, 4.2, 3.6); z = R.uniform(-33, 12)
+    if inside_(x, z) or (abs(x) < 2.3 and R.random() < .75): continue
+    tuft('grass', x, z, R.uniform(.07, .17) if abs(x) < 2.4 else R.uniform(.14, .42), R.randint(9, 20), hgt(x, z) - .01)
+for _ in range(900): z = R.choice((R.uniform(12.5, 60), R.uniform(-90, -28))); x = R.uniform(-1, 1) * (4 + abs(z) * .32); (abs(x) > 1.9) and tuft('grass', x, z, R.uniform(.2, .6), R.randint(8, 14), -.1, .22)
+for _ in range(520): x, z = R.gauss(0, 2.3), R.uniform(-32, 11); inside_(x, z) or stone('stone', x, z, R.choice((.014, .02, .03, .045, .07 if abs(x) > 1.5 else .02)) * R.uniform(.7, 1.3), hgt(x, z))
+for _ in range(170): z = R.choice((R.uniform(12.5, 60), R.uniform(-90, -28))); x = R.uniform(-1, 1) * (4 + abs(z) * .32); stone('stone', x, z, R.uniform(.06, .42) if abs(x) > 2 else .05, -.1)
+for _ in range(46): x, z = R.choice((-1, 1)) * R.uniform(1.4, 3.9), R.uniform(-22, 10); box('dirt', (R.uniform(.05, .11), .02, R.uniform(.2, .7)), (x, hgt(x, z) + .02, z), (R.uniform(-.1, .1), R.uniform(0, 3), 0))
 ob = build('street'); extra = []
 for name, p, at, side, L in SIGNS:                                        # painted signs, each its own picture
     me = bpy.data.meshes.new('sign'); x, y, z = at; e = L / 2; hh = e * .25; c = [(x, y - hh, z - e * side * -1), (x, y - hh, z + e * side * -1), (x, y + hh, z + e * side * -1), (x, y + hh, z - e * side * -1)]; me.from_pydata([B(*q) for q in c], [], [(0, 1, 2, 3)]); me.uv_layers.new(name='UVMap').data.foreach_set('uv', [1, 0, 0, 0, 0, 1, 1, 1]); mt = bpy.data.materials.new('sign'); mt.use_nodes = True; im = mt.node_tree.nodes.new('ShaderNodeTexImage'); im.image = bpy.data.images.load(os.path.abspath(p)); mt.node_tree.links.new(im.outputs[0], mt.node_tree.nodes['Principled BSDF'].inputs['Base Color']); me.materials.append(mt); o = bpy.data.objects.new('sign', me); bpy.context.collection.objects.link(o); extra.append(o)
-SUN = (.30, .62, -.70); sky((1.15, .66, .30), (.07, .25, .72), (2.3, 1.45, .62), SUN, 1.0, .6); sun(SUN, (1, .78, .5), 6.2, .6); bpy.context.scene.view_settings.exposure = .25
-VIEWS = dict(duel=((.1, .42, 2.3), (.2, 2.55, -14), 62), hero=((1.8, 1.25, -3.6), (-3.6, 2.7, 1.2), 56))
-save([ob] + extra, 'street'); plates('street', VIEWS)
+SUN = (.17, .215, -1)
+if not os.path.exists(os.environ.get('SKY', f'{OUT}/sky.hdr')): from skypaint import paint; paint(f'{OUT}/sky.hdr', SUN)
+skypic(os.environ.get('SKY', f'{OUT}/sky.hdr'), .50); sun(SUN, (1, .50, .20), 6.5, .9); sun((.8, .45, .4), (1, .62, .38), 1.1, 25); bpy.context.scene.view_settings.exposure = .55; bpy.context.scene.view_settings.look = 'AgX - Punchy'
+VIEWS = dict(duel=((.1, .42, 2.3), (.2, 2.55, -14), 62), hero=((1.8, 1.25, -3.6), (-3.6, 2.7, 1.2), 56), gang=((-.02, 1.3, .2), (.05, 1.65, -14), 60), row=((-.1, .42, .5), (-.05, 1.75, -2.7), 74), fly=((.2, 1.95, -4.2), (.55, 3.3, -25.5), 62), kid=((-.55, 1.55, -5.2), (.1, 1.5, 3), 60))
+save([ob] + extra, 'street'); plates('street', VIEWS, size=(1440, 2560), samples=26)
 if 'env' in sys.argv: look(f'{OUT}/street_env.hdr', (0, 1.5, 0), 0, size=(512, 256), samples=48, pano=True)

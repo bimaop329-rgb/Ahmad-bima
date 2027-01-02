@@ -1,4 +1,27 @@
-# He Had One Bullet for Four Outlaws (script, waits for the owner's yes)
+# He Had One Bullet for Four Outlaws
+
+## Version 2 (2 Jan, after "we can make the story better"; approved by the owner 2 Jan: "I like it.")
+This kid took on four outlaws with one bullet. And he MISSED!
+You see, it's four grown men against one little boy. And his only bullet just flew past the boss's hat. Ping!
+So he checks his gun. Empty. He checks his pocket. A lollipop.
+Creeeak. "What was that?" "Your knees, boss."
+So the boss walks up, nice and slow, and puts his gun right on the kid's nose. "Any last words?"
+"Yeah. Don't step back."
+And the boss isn't stupid. So all four of them... step back. CRACK!
+Now, why would a kid with no bullets start licking a lollipop?
+Well, he never aimed at the boss. He aimed at one rusty bolt. And that bolt was holding up the water tower.
+It falls. It rolls. And it comes down the street like a rolling pin!
+Four outlaws. WHAM! Three. WHAM! Two. WHAM!
+And the boss? He runs into the strongest house in town, and locks the door. "Ha! I'm safe!"
+It's the jail. Oops.
+So the kid walks into the saloon. "One glass of water, please."
+"Kid... you just broke the water."
+And that's how...
+
+Nobody is ever hit by the bullet; the three are knocked over, flat and dizzy. The last words run into the first line.
+Against the sent videos: the bang is in the first second, the trouble starts at once, something big happens every two or three seconds, one place, the question at two thirds, every clue seen before (ping, creak, the tower behind them).
+
+## Version 1 (first 10 seconds were made from this)
 Four outlaws want this cowboy dead. And he's only got one bullet!
 You see, he walks into the saloon, and orders... a glass of water.
 "WATER?!" The boss throws it right in his face. "Outside. Twelve o'clock. Four against one!"
