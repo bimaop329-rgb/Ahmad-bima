@@ -58,7 +58,7 @@ const dot = (c, x, y, a, kind, th) => { c.save(); c.translate(x, y); c.rotate(a)
 export function person(c, w, o = {}) {
   const ST = o.stick ?? w.stick ?? STICK.on;
   const hip = o.hip || [0, 0], le = o.lean || 0, hem = o.hem || 0, W = w.w || 1, sq = o.squash || 1; c.save(); c.scale(1 / Math.sqrt(sq), sq); const hy = -.432 + hip[1], feet = o.feet || { L: [-.07, 0, 0], R: [.07, 0, 0] };
-  const legs = () => { for (const [k, s] of [['L', -1], ['R', 1]]) { const f = feet[k], p = bend(hip[0] + s * .048 * W, hy, f[0], f[1] - .045, .1945, .1945, f[3] ?? s * -1); if (ST) { noodle(c, p, STICK.leg, 1.3); c.save(); c.translate(f[0], f[1] - .016); c.rotate((f[2] || 0) * (f[4] || s)); stroke(c, [[0, -.03], [0, .0], [(f[4] || s) * .05, .004]], .029); c.restore(); continue; } boot(c, f[0], f[1] - .042, f[4] || s, f[2] || 0, w.boot); limb(c, p, [.095 * W, .078, .07], w.leg, s > 0 ? 21 : 22); } };
+  const legs = () => { for (const [k, s] of [['L', -1], ['R', 1]]) { const f = feet[k], p = bend(hip[0] + s * .048 * W, hy, f[0], f[1] - .045, .1945, .1945, f[3] ?? s * -1); if (ST) { noodle(c, p, STICK.leg, 1.3); c.save(); c.translate(f[0], f[1] - .016); c.rotate((f[2] || 0) * (f[4] || s)); stroke(c, [[0, -.03], [0, .0], [(f[4] || s) * .05, .004]], STICK.leg * 1.055); c.restore(); continue; } boot(c, f[0], f[1] - .042, f[4] || s, f[2] || 0, w.boot); limb(c, p, [.095 * W, .078, .07], w.leg, s > 0 ? 21 : 22); } };
   if (w.behind) { c.save(); c.translate(hip[0], hy); c.rotate(le); c.translate(0, .43); w.behind(c, o); c.restore(); }
   legs(); c.save(); c.translate(hip[0], hy); c.rotate(le); c.translate(0, .43);
   if (o.back) o.back(c);
