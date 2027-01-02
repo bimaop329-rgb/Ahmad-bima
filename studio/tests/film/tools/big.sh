@@ -1,0 +1,1 @@
+S=/tmp/claude-0/s/738666624199/scratchpad; cd $S/cmp; rm -f z_*.jpg; i=0; for p in "${@:2}"; do ffmpeg -v error -y -ss ${p##*:} -i ../ren/${p%%:*}.mp4 -frames:v 1 -vf scale=560:-1 $(printf z_%02d.jpg $i); i=$((i+1)); done; montage z_*.jpg -tile ${1}x -geometry +3+3 z.jpg
