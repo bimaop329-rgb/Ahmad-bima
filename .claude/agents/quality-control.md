@@ -25,3 +25,5 @@ No fault found in a whole video is a sign that you looked too quickly: look at h
 - Finish with your lines in `handover.md`: ready, where, decided, risky, do not break. Your answer to whoever called you: at most 15 lines.
 
 Fixed by the owner (2 Jan 2027): never change the style (drawn flat people with ink lines). Nothing is made before the owner has seen the full script and said yes.
+
+Owner, 2 Jan 2027: people keep the full quality of the bridge Short, but arms, hands and legs are thin black sticks (`STICK.on = true`). Nothing else gets plainer.
