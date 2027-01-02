@@ -1,0 +1,46 @@
+{
+ "1304": { "bz": 0.72, "gz": -1.2, "low": 1, "ev": [
+   {"t": 0.95, "by": "G", "hand": "R", "as": "block"},
+   {"w": "strike", "o": 0.25, "by": "G", "hand": "L", "as": "back", "tell": 1},
+   {"w": "drops", "o": 0.42, "by": "G", "hand": "L", "as": "block", "tell": 1} ] },
+ "1305": { "bz": 0.95, "gz": -0.95, "ev": [
+   {"w": "opens", "o": 0.3, "by": "G", "hand": "L", "as": "slip", "tell": 1, "keep": 0.5},
+   {"w": "comes", "o": 0.25, "by": "B", "hand": "R", "at": "body"} ] },
+ "1308": { "bz": 0.55, "gz": -1.00, "ev": [
+   {"t": 0.42, "by": "G", "hand": "R", "as": "slip"},
+   {"t": 0.80, "by": "B", "hand": "R", "at": "body"},
+   {"t": 1.25, "by": "G", "hand": "L", "as": "back"} ] },
+ "1327": { "bz": 0.22, "gz": -1.28, "ev": [
+   {"t": 0.38, "by": "B", "hand": "L", "at": "body"},
+   {"t": 0.6, "by": "B", "hand": "R", "at": "body"},
+   {"t": 0.84, "by": "B", "hand": "L", "at": "guard"},
+   {"t": 1.18, "by": "G", "hand": "L", "as": "duck"},
+   {"t": 1.5, "by": "B", "hand": "R", "at": "body"},
+   {"t": 1.72, "by": "B", "hand": "L", "at": "body"},
+   {"t": 2.06, "by": "G", "hand": "R", "as": "block"},
+   {"t": 2.72, "by": "X"} ] },
+ "1403": { "bz": 0.35, "gz": -1.2, "ev": [
+   {"t": 0.4, "by": "G", "hand": "R", "as": "block"},
+   {"t": 0.84, "by": "B", "hand": "L", "at": "guard"},
+   {"t": 1.25, "by": "G", "hand": "L", "as": "duck"},
+   {"t": 4.95, "by": "B", "hand": "R", "at": "body"},
+   {"t": 5.25, "by": "B", "hand": "L", "at": "body"},
+   {"t": 5.75, "by": "G", "hand": "R", "as": "block"},
+   {"t": 6.25, "by": "G", "hand": "L", "as": "slip"},
+   {"t": 6.6, "by": "B", "hand": "L", "at": "guard"} ] },
+ "1405": { "bz": 0.4, "gz": -1.15, "ev": [
+   {"t": 0.28, "by": "G", "hand": "L", "as": "slip"},
+   {"w": "laughs", "o": 0.0, "by": "G", "hand": "R", "as": "block"},
+   {"w": "man", "o": 0.0, "by": "B", "hand": "L", "at": "guard"},
+   {"w": "fights", "o": 0.1, "by": "G", "hand": "L", "as": "duck"},
+   {"w": "well", "o": 0.2, "by": "B", "hand": "R", "at": "body"} ] },
+ "1406": { "bz": 0.5, "gz": -1.2, "ev": [
+   {"t": 0.55, "by": "G", "hand": "R", "as": "block"},
+   {"t": 0.95, "by": "B", "hand": "R", "at": "body"},
+   {"t": 1.25, "by": "B", "hand": "L", "at": "guard"},
+   {"t": 1.75, "by": "G", "hand": "R", "as": "slip"},
+   {"w": "first", "o": 0.35, "by": "G", "hand": "L", "as": "duck"},
+   {"t": 3.0, "by": "G", "hand": "R", "as": "block"},
+   {"t": 3.42, "by": "B", "hand": "R", "at": "body"},
+   {"w": "like", "o": 0.3, "by": "B", "hand": "L", "at": "jaw"} ] }
+}

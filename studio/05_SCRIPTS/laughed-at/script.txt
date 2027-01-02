@@ -187,28 +187,26 @@ N: Only one man in here can count.
 # 13. His left shoulder
 * Grave stands still. Very long. Then three frames, and you are on the floor.
 N: But strong is not enough. His strike is too fast to see.
-* The same picture. Stillness. His left shoulder drops, a little. Three frames. You are on the floor.
+* You are up again and fight on while the voice thinks: you block, you step back, you block. Each time his left shoulder drops first.
 N: Or is it? Before every strike, his left shoulder drops. Like a door that opens, before somebody comes through.
-* The same picture a third time. Stillness. The shoulder drops. His fist hits air. You are standing beside it.
-= 0.8
-Y: Oh.
-* You look at his feet and put yours the same way. His hands. Yours. You stand exactly like him, only very small.
+* The shoulder drops. His fist hits air. You are standing beside it, and your first punch lands.
 N: The best fighter in the world is giving you lessons. He just doesn't know it.
 * You strike back. Left, right, his own moves. He blocks. He blocks. He does not block. The crowd is quiet with open mouths.
-* The long fight. He grabs you by the hoodie, lifts you up and throws you across the ring. You turn over in the air and land on your feet. You wipe your mouth. You smile.
+* The long fight. He grabs you by the hoodie, lifts you up and throws you across the ring. You turn over in the air and land on your feet.
 * You both run. You slide between his legs, under his fist, and kick the back of his knee. The giant is on one knee.
-* He whirls round and strikes. You catch his fist with both hands. Your shoes dig into the stone. You turn, and throw him over your shoulder. Crash. The hall jumps up.
-* You look at your own hands. You can't believe it. Behind you, in the dust, he gets up. He wipes his shoulder. His fists come up again.
+* He whirls round and strikes. You catch his fist with both hands. Your shoes dig into the stone. You turn, and throw him over your shoulder. Crash. Nobody cheers, they stare.
+* He gets up. He wipes his shoulder. You go at each other, faster than anybody can count: blows, blocks, a duck, and then fist on fist.
 
 # 14. The problem
 * You hit him in the middle of the chest, with everything you have. He does not move. He looks down at your fist.
 N: And then you hit him. With everything you have. And nothing happens.
+* You go on fighting while the voice thinks.
 N: Because you're too good now. Half of them have laughed. The other half just stare. And every person only counts once.
 * The five others lean on the wall by the gate. Hammer yawns behind his helmet. Grave closes his hand.
 N: You need the ones who haven't laughed yet. And nobody laughs at a man who fights well.
 = 1.0
 N: So here is your choice. For the first time in your life, you look like a hero. And you have to ruin it.
-* You lift your fists. You take a run at him. And you step on your own shoelace.
+* You leap and hit his chin. You take a run at him. And you step on your own shoelace.
 
 # 15. The face
 * You fall. You roll. You sit up, and everything turns. You get up and box the wrong way, dizzy, with your back to him. The whole hall howls.

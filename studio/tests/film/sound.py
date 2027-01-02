@@ -101,9 +101,13 @@ for a, b in ((204, 211), (601, 605), (902, 902), (903, 907)): x, y = span(a, b);
 for a, b in ((301, 309), (801, 806), (901, 901)): x, y = span(a, b); loop(x, y, 'birds', -37, lp=3200, hp=1200)
 for a, b in ((317, 311), (704, 704)): x, y = span(a, b); loop(x, y, 'bus2', -22, lp=900)
 loop(*span(312, 313), 'murmur', -27, lp=3000)
-for a, b in ((1401, 1710), (1101, 1101), (1103, 1317), (1801, 1806)): x, y = span(a, b); loop(x, y, 'fire', -33, lp=5000)
+for a, b in ((1402, 1710), (1101, 1101), (1103, 1327), (1801, 1806)): x, y = span(a, b); loop(x, y, 'fire', -33, lp=5000)
 # ---------------------------------------------------------------- what happens, shot by shot
-S, E, W = s_, e_, w_
+FAST = {int(k): (v if isinstance(v, list) else [v, 0]) for k, v in json.load(open(H + 'speed.json')).items()}
+class Sh(float):   # the begin of a shot that runs faster than it was built (speed.json): + seconds of the built shot gives the film time
+    def __add__(s, x): v, o = FAST.get(s.n, (1, 0)); return float(s) + (x - o) / v
+def S(n): q = Sh(s_(n)); q.n = n; return q
+E, W = e_, w_
 # 2 the garden
 snd(S(201) + .25, 'exhale', -17, a=1.2, lp=5000); snd(S(202) + .5, 'rustle', -20, d=.8, lp=3600, fout=.3); snd(S(203) + 1.05, 'door_open', -18, a=.75, d=.9); steps(S(203) + .1, S(203) + .9, .46, -20)
 steps(S(204) + .3, S(204) + 2.6, .52, -17, 'grass_walk'); clink(S(205) + .35, -27, 1500); clink(S(206) + .2, -29, 1480); snd(S(206) + .5, 'gasp_m', -24, d=.35, st=2, lp=3500)
@@ -154,23 +158,30 @@ for i, k in enumerate(K12): blow(k, (1, .9, .7)[i], (-3, -4, -5)[i], 50 + i); st
 snd(K12[0] + .45, 'fall', -6); snd(K12[1] + .4, 'fall', -9); snd(K12[2] + .08, 'rubble', -13, a=1.6, d=.9, lp=3600, fout=.4)
 crowd('laugh', K12[0] + .55, K12[1] - .12, -9, up=.4, down=.5, copies=4); crowd('laugh', K12[1] + .5, K12[2] - .1, -9, up=.3, down=.4, copies=4, seed=3); crowd('laugh', K12[2] + .5, E(1205), -10, up=.3, down=.9, copies=4, seed=6); crowd('laugh', S(1206), E(1207), -21, up=.2, down=.9, copies=2, lp=1800); steps(S(1206) + 1.3, S(1206) + 1.9, .45, -18, heavy=-16)
 # 13 his left shoulder, and the fight
-T1 = W(1301, 'fast') - .10; blow(T1, 1, -2, 70); stone(T1 + .05, -13, 12, 71, .9, .7); snd(T1 + .5, 'fall', -6); crowd('laugh', T1 + .7, E(1305), -13, up=.4, down=.8, copies=3, swell=.45); hearts(S(1306) + .1, E(1306), 126, -17)
-steps(S(1308) + .6, S(1308) + 1.4, .5, -17); steps(S(1309) + .5, S(1309) + 1.2, .45, -17); steps(S(1310) + .25, S(1310) + .9, .5, -18, heavy=-17); crowd('awe', S(1310) + 1.55, E(1310), -17, up=.1, copies=1); stone(S(1310) + 1.42, -21, 4, 81, .6, .5, .3)
-stone(S(1311) + 1.27, -20, 4, 82, .6, .5, .3); crowd('awe', S(1311) + 1.6, E(1311), -16, up=.1, copies=1, seed=3); stone(S(1312) + 1.45, -5, 26, 83, 1.2); crowd('awe', S(1312) + 1.7, E(1313), -16, up=.1, copies=1, seed=5)
-swing(S(1310) + 1.35, -17, 1); swing(S(1311) + 1.2, -18, 2); swing(S(1312) + 1.4, -15, 3); guard(S(1314) + 1.3, -1, 84, 1); stone(S(1314) + 1.36, -15, 10, 85, .8, .6); snd(S(1314) + 1.4, 'rubble', -13, a=1.6, d=1.0, lp=3600, fout=.5); hearts(S(1315), E(1315), 130, -18); blow(S(1316) + .75, .25, -9, 86, 1.1, .8); blow(S(1316) + 1.30, .35, -8, 87, 1.1, .8, .1); blow(S(1316) + 2.15, 1, -1, 88); stone(S(1316) + 2.2, -12, 14, 89, 1.0, .7); crowd('awe', S(1316) + 2.5, E(1317), -14, up=.1, copies=2); crowd('cheer', S(1317) + .9, E(1317) + .3, -17, up=.5, down=.4)
+# the exchanges: brawl.json is the beat sheet for the picture and for the sound
+for n_, P_ in json.load(open(H + 'brawl.json')).items():
+    n_ = int(n_)
+    for i_, e_v in enumerate(P_['ev']):
+        t_ = W(n_, e_v['w'], e_v.get('k', 1)) + e_v.get('o', 0) if 'w' in e_v else s_(n_) + e_v['t']; talk = any(l['who'] == 'N' and l['s'] - .1 < t_ < l['e'] + .1 for l in D['lines']); q_ = -3.5 if talk else 0; z_ = n_ * 7 + i_
+        if e_v['by'] == 'G': swing(t_, -12 + q_, z_); (guard(t_, -2 + q_, z_, .95), snd(t_ + .05, 'rubble', -19 + q_, a=1.6, d=.5, lp=3400, fout=.3)) if e_v['as'] == 'block' else None
+        elif e_v['by'] == 'B': (guard(t_, -6 + q_, z_, .55) if e_v['at'] == 'guard' else blow(t_, .45 if e_v['at'] == 'body' else .8, (-5 if e_v['at'] == 'body' else -2.5) + q_, z_, 1.15, .9)); snd(t_ + .06, 'm4', -19 + q_, d=.35, st=-5, where='arena', fout=.15) if e_v['at'] != 'guard' and i_ % 2 else None
+        else: guard(t_, -1, z_, 1); blow(t_, 1, 0, z_, .9, 1.3); stone(t_ + .04, -5, 26, z_, 1.2); snd(t_ + .06, 'rubble', -9, a=1.6, d=1.0, lp=4200, fout=.5); crowd('awe', t_ + .25, E(n_) + .3, -13, up=.1, copies=2, seed=9)
+T1 = W(1301, 'fast') - .10; blow(T1, 1, -2, 70); stone(T1 + .05, -13, 12, 71, .9, .7); snd(T1 + .5, 'fall', -6); crowd('laugh', T1 + .7, E(1304) + .4, -13, up=.4, down=.8, copies=3, swell=.45); hearts(S(1306) + .1, E(1306), 126, -17)
+steps(S(1310) + .25, S(1310) + .9, .5, -18, heavy=-17); crowd('awe', S(1310) + 1.55, E(1310), -17, up=.1, copies=1); stone(S(1310) + 1.42, -21, 4, 81, .6, .5, .3)
+stone(S(1312) + 1.45, -5, 26, 83, 1.2); crowd('awe', S(1312) + 1.7, E(1312) + .5, -16, up=.1, copies=1, seed=5)
+swing(S(1310) + 1.35, -17, 1); swing(S(1312) + 1.4, -15, 3); guard(S(1314) + 1.3, -1, 84, 1); stone(S(1314) + 1.36, -15, 10, 85, .8, .6); snd(S(1314) + 1.4, 'rubble', -13, a=1.6, d=1.0, lp=3600, fout=.5); blow(S(1316) + .75, .25, -9, 86, 1.1, .8); blow(S(1316) + 1.30, .35, -8, 87, 1.1, .8, .1); blow(S(1316) + 2.15, 1, -1, 88); stone(S(1316) + 2.2, -12, 14, 89, 1.0, .7); crowd('awe', S(1316) + 2.5, E(1317), -14, up=.1, copies=2)
 # the long fight: he is lifted up, thrown, lands; runs, slides, kicks; catches the fist; throws Grave on his back
 crowd('murmur', S(1318), S(1325) + 1.2, -23, up=.4, down=.3, lp=2600); [snd(S(1322) + d, 'rustle', -15, d=.3, st=-3, lp=3600, fout=.15) for d in (.1, .6)]
 blow(S(1318) + .85, .3, -12, 101, .8, .8); snd(S(1318) + .88, 'rustle', -7, d=.45, st=-3, lp=4200, fout=.2); snd(S(1318) + 1.3, 'gasp_m', -11, d=.45, st=3, where='arena'); crowd('awe', S(1318) + 1.1, E(1318), -16, up=.2, copies=1)
 snd(S(1319) + .5, 'rustle', -12, d=.5, st=-4, lp=3000, fout=.3); stone(S(1319) + 1.07, -12, 9, 102, .8, .7); thud(S(1319) + 1.07, -7, 64, 12, .6, 2000); snd(S(1319) + 1.15, 'rubble', -11, a=1.6, d=1.1, lp=4200, fout=.6); crowd('awe', S(1319) + 1.25, E(1319), -14, up=.1, copies=2, seed=4)
-snd(S(1320) + .15, 'exhale', -12, a=1.2, d=.6, st=2, where='arena'); snd(S(1320) + .55, 'rustle', -18, d=.35, lp=4000, fout=.15); hearts(S(1320), E(1320), 138, -17)
-steps(S(1321), S(1321) + .8, .16, -11, 'run_wood'); steps(S(1321), S(1321) + .8, .23, -18, heavy=-13); snd(S(1321) + .80, 'rubble', -9, a=3.6, d=1.0, lp=4600, fout=.5); snd(S(1321) + .98, 'rustle', -15, d=.3, st=-6, lp=2400, fout=.15)
-blow(S(1322) + .80, .45, -5, 103, 1.1, .9); thud(S(1322) + 1.12, -4, 46, 7, .5, 1100); stone(S(1322) + 1.14, -14, 10, 104, .8, .7); snd(S(1322) + .86, 'm4', -14, d=.5, st=-4, where='arena', fout=.2); crowd('cheer', S(1322) + 1.0, E(1322) + .2, -14, up=.3, down=.3)
+steps(S(1321) + 0, S(1321) + .8, .16, -11, 'run_wood'); steps(S(1321) + 0, S(1321) + .8, .23, -18, heavy=-13); snd(S(1321) + .80, 'rubble', -9, a=3.6, d=1.0, lp=4600, fout=.5); snd(S(1321) + .98, 'rustle', -15, d=.3, st=-6, lp=2400, fout=.15)
+blow(S(1322) + .80, .45, -5, 103, 1.1, .9); thud(S(1322) + 1.12, -4, 46, 7, .5, 1100); stone(S(1322) + 1.14, -14, 10, 104, .8, .7); snd(S(1322) + .86, 'm4', -14, d=.5, st=-4, where='arena', fout=.2); crowd('awe', S(1322) + 1.0, E(1322) + .2, -15, up=.15, down=.3, copies=2, seed=6)
 blow(S(1323) + .95, .8, -2, 105, 1.2, 1); stone(S(1323) + 1.0, -11, 14, 106, 1.0, .8); snd(S(1323) + 1.0, 'rubble', -8, a=1.6, d=1.4, lp=4200, fout=.5); crowd('awe', S(1323) + 1.2, E(1324), -15, up=.1, copies=2, seed=7); snd(S(1324) + .05, 'rubble', -9, a=3.4, d=1.0, lp=3800, fout=.4)
 snd(S(1325) + .30, 'rustle', -11, d=.5, st=-2, lp=4200, fout=.2); snd(S(1325) + .72, 'gasp_m', -9, d=.5, st=1, where='arena'); blow(S(1325) + 1.32, 1, 1, 107, .9, 1.3); stone(S(1325) + 1.34, -3, 34, 108, 1.4)
-crowd('cheer', S(1325) + 1.6, E(1327) + .15, -7, up=.35, down=.5, copies=4); crowd('cheer', S(1327), S(1328) + 1.1, -14, up=.1, down=.9, copies=2, seed=3); snd(S(1328) + .5, 'rubble', -12, a=3.6, d=1.2, lp=3400, fout=.5); crowd('awe', S(1328) + 1.0, E(1328), -17, up=.3, copies=1); steps(S(1328) + 1.3, S(1328) + 2.3, .6, -18, heavy=-14)
+crowd('awe', S(1325) + 1.5, E(1326), -8, up=.12, down=.6, copies=4, seed=8); crowd('murmur', E(1326) - .4, E(1327), -23, up=.4, down=.4, lp=2600); snd(S(1328) + .5, 'rubble', -12, a=3.6, d=1.2, lp=3400, fout=.5); crowd('awe', S(1328) + 1.0, E(1328), -17, up=.3, copies=1); steps(S(1328) + 1.3, S(1328) + 2.3, .6, -18, heavy=-14)
 # 14 the problem
 blow(W(1402, 'hit') + .10, .8, -4, 90); stone(W(1402, 'hit') + .15, -20, 5, 91, .6, .5, .3); crowd('murmur', S(1403), E(1405), -25, up=.5, down=.5, lp=2400); crowd('few', S(1403), W(1403, 'half') + .9, -18, up=.1, down=.5, copies=1); snd(S(1404) + .7, 'yawn', -11, a=4.3 - 4.3 + 2.2 * 2, d=.9, st=-4) if 0 else snd(S(1404) + .6, 'yawn', -12, a=2.2, d=1.4, st=-4)
-crowd('cheer', W(1406, 'hero') - 2.0, E(1406), -23, up=1.0, down=.6); steps(S(1407) + .25, S(1407) + 1.0, .17, -13, 'run_wood'); snd(S(1407) + 1.05, 'rubble', -16, a=3.7, d=.5, lp=4000)
+steps(S(1407) + .25, S(1407) + 1.0, .17, -13, 'run_wood'); snd(S(1407) + 1.05, 'rubble', -16, a=3.7, d=.5, lp=4000)
 # 15 the face
 thud(S(1501) + .12, -9, 66, 12, .6, 1800); thud(S(1501) + .60, -7, 60, 12, .6, 1800); snd(S(1501) + .6, 'fall', -6); crowd('laugh', S(1501) + .75, E(1502), -7, up=.3, down=.5, copies=4); blow(S(1502) + .55, .1, -14, 92, 1.2, .5); blow(S(1502) + 1.1, .1, -14, 93, 1.2, .5); crowd('laugh', S(1503), E(1504), -12, up=.1, down=.6, copies=4); crowd('laugh', S(1505), W(1505, 'practiced'), -20, up=.2, down=1.6, copies=2)
 hearts(E(1505) - 1.3, E(1506) - .9, 96, -17); crowd('laugh', S(1508) + .06, E(1508) + .25, -4, up=.10, down=.35, copies=5); snd(S(1508) + .5, 'child2', -12, d=2, fout=.5)
@@ -239,7 +250,7 @@ def phrase(at, notes, gap, db):   # notes one after another, '-' = rest, 'A3+E4'
 strings(S(314), E(314) + .8, 'F3 C4 A4', -21); strings(S(418), E(419) + .6, 'D3 A3', -19); strings(S(614), E(615) + .4, 'D3 A3 F4', -19); strings(S(710), E(711), 'A2 E3', -22)
 strings(S(806), E(809), 'D2 A2 D3', -19); strings(S(810) - .5, E(812), 'Bb2 F3 D4', -18); strings(S(812) + 3, E(816) + .4, 'D3 A3 F4', -18, 2, 2.4); phrase(W(814, 'thats'), 'A4 - F4 - D4 - E4 - -  D4', .62, -17)
 strings(S(1004), W(1007, 'problem') + .3, 'F3 C4 A4 E5', -16, .8, .35, 1500)
-strings(S(1101), E(1101), 'D2 A2', -20); strings(S(1105) - 1, E(1105) + .3, 'D2 D3', -18); strings(S(1205), E(1207) + .2, 'D2 D3 A3', -17); strings(S(1302), E(1306), 'D2 A2 D3', -18, 1, .3); strings(S(1307), S(1310) + 1.2, 'D2 D3 F3', -18); strings(S(1313), S(1316) + .5, 'D2 D3 G3', -18, .6, .5); strings(S(1403), E(1406) - 1.2, 'C2 C3 G3', -20, 2, 2); strings(S(1505), E(1505), 'D2 A2', -20)
+strings(S(1101), E(1101), 'D2 A2', -20); strings(S(1105) - 1, E(1105) + .3, 'D2 D3', -18); strings(S(1205), E(1207) + .2, 'D2 D3 A3', -17); strings(S(1306), E(1305), 'D2 A2 D3', -18, 1, .3); strings(S(1308), S(1310) + 1.2, 'D2 D3 F3', -18); strings(S(1314), S(1316) + .5, 'D2 D3 G3', -18, .6, .5); strings(S(1403), E(1406) - 1.2, 'C2 C3 G3', -20, 2, 2); strings(S(1505), E(1505), 'D2 A2', -20)
 strings(S(1702) + .5, E(1706), 'F2 C3 A3', -14, 2, 1.5, 700); strings(S(1709), E(1710) - .12, 'D2 D3 Eb3', -16, 2, .05); strings(S(1801) + .4, E(1804), 'D3 A3', -20); strings(S(1805), E(1808), 'F2 C3 F3 A3', -17, 2, 2.5)
 phrase(S(1807) + .3, 'F4 - A4 - C5 - A4 - -', .55, -15); phrase(S(1809) + .2, 'F3+C5 - A4 - Bb4 - G4 - E3+G4 - C5 - A4 - F4 - -', .56, -15); strings(S(1813), E(1816) + .5, 'D3 A3 F4', -18, 2.5, 2); phrase(S(1813) + .5, 'D3+A4 - F4 - G4 - - - Bb2+F4 - D4 - E4 - - -  F3+A4 - C5 - A4 - - - C3+G4 - E4 - D4 - - -', .60, -16); strings(S(1817) - .3, E(1818), 'D2 A2 D3', -15, .8, .7)
 strings(S(1920) + .4, E(1902) + .5, 'F3 C4', -21, 2.5, 2); phrase(S(1920) + 1.0, 'F4 - C5 - A4 - - - G4 - Bb4 - A4', .62, -18); phrase(S(1908) + .9, 'F3+A4 - C5 - F5 - C5 - Bb2+D5 - C5 - A4 - - -', .55, -15); strings(S(1908) + .5, E(1912) + .6, 'F3 A3 C4', -18, 2, 2.2)

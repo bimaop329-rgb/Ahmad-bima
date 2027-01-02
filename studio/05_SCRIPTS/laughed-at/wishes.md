@@ -126,6 +126,12 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 97 | Good sound effects, in the whole film (2 Jan) | built: effects louder in quiet scenes, new punches, laughs, doom |
 | 98 | Hospital, where the baby's heart is looked after and the brother stands there: the small people ("looks like a baby and it has a beard") are wrong, make them big; his FATHER stands there instead (2 Jan) | built: 2002, 2003 with Dad, a nurse, children in beds; `young` crowds have no beards |
 | 99 | The narrator's voice as in the recording of 2 Jan, 08:03 ("I want this narrator's voice. Study it carefully"): measured in `00_BIBLE/study-sound.md`; an own made-up voice with the same qualities, never a copy of the real person. Four voices sent (`channel/voices/long-1` to `long-4`), the owner chooses the number | open: owner chooses |
+| 100 | No laughing while they fight: "He's not supposed to laugh" (2 Jan, after the 1:42 fight clip) | built: Grave is serious until he lies beaten (1601); his one laugh stays in scene 15, the approved turn of the story |
+| 101 | The fans in the arena do not clap or cheer during the fight; only after he has won | built: shocked, silent hall in scenes 13, 14, 16, in picture and sound |
+| 102 | "The pace is too slow": a little faster, better movement, better quality of the fight | built: `speed.json` (shots run 1.15 to 1.3 times as fast, waiting cut), new exchanges in `brawl.js` / `brawl.json` |
+| 103 | "Even if he think of an idea, he should think it in his head. He should keep fighting. The camera should not transfer to my character's face and the character does a sound." | built: 1304, 1305, 1308, 1403, 1405, 1406 are fighting now while the narrator speaks; the close-ups 1302, 1303, 1309, 1311, 1313, 1315, 1320 and the "Oh" are out |
+| 104 | The fight guide and ten production rules (beats, positions, who begins and who answers, one side of the camera, weight, five stages): `00_BIBLE/fight-guide.md` counts for every fight | built for this fight: `fight-beats.md` beside this file |
+| 105 | Voice samples "are echoing so bad. He says one thing and he says the same thing again" | repaired and sent again (left and right were 0.9 s apart); `tests/film/tools/echo.py` is run on every sound file before it is sent |
 | 89 | Keep looking for other faults as well | open |
 
 ## Still open, waits for the owner
