@@ -76,3 +76,10 @@ Shorts: `videos/wobbly-bridge/` (everything), brand pictures `channel/brand/bann
 
 ## Skills
 `original-animated-universe-studio`: the owner's rulebook for long stories. The other 15 in `.claude/skills/` are styles of a free kit (MIT); use one only when the owner asks for that style.
+
+## Two Shorts the owner sent for the next Short (2 Jan 2027)
+Owner: "let's do something similar an an oops moment should be in the video". Seen only as public pictures, numbers and the opening words; the films themselves could not be opened.
+| Short | Numbers on 2 Jan | What to learn (never copy story, people or lines) |
+|---|---|---|
+| The Army in Backwards Armor (n3dsaoyNhUc) | 1.2 million views in 4 days | the first line holds something impossible: men are hit by arrows and smile; the key shouted word is bigger, yellow and a little tilted |
+| Why a glass skyscraper made the doormats smoke (_X74E9l4F5c) | 2.66 million views in 11 days | huge building against a tiny everyday thing; a proud builder opens it, then it goes wrong; bright, clean street |
