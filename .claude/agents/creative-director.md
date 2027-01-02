@@ -30,3 +30,5 @@ Build the channel on one video or one niche. Take a character, joke or title fro
 Fixed by the owner (2 Jan 2027): never change the style (drawn flat people with ink lines). Nothing is made before the owner has seen the full script and said yes.
 
 Owner, 2 Jan 2027: ideas are invented stories, not true ones, each with an oops moment. Never present them as true.
+
+Owner, 2 Jan 2027: people keep the full quality of the bridge Short, but arms, hands and legs are thin black sticks (`STICK.on = true`). Nothing else gets plainer.

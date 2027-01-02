@@ -101,3 +101,12 @@ Seen in the recording: 159 thousand likes, 433 comments. Learn from it, never co
 - **Movement:** the first second has one big event (a piggy bank is smashed) that shows the words. People hold still and only blink or lift a brow; one thing moves at a time. The camera glides from the man to the next thing in one piece; places change by a fast glide or a quarter second of melting, seldom by a hard cut.
 - **Light:** every place has its own colour (blue day, red room with sun on the floor, violet evening).
 Our drawn people stay our own (rule S4); we take the calm, the clean picture, the light and the glide.
+
+## The Rivet: "They Counted to Six", "He Stole Every Sword in Japan", "A Dentist, a Cannon and a Cow" (three recordings from the owner, 2 Jan 2027)
+- **First sentence:** somebody does something impossible or is in danger right now ("He shot four outlaws after he ran out of bullets"). Then "You see, ..." and the rules of the game in one breath (four guns, one grandpa, six shots).
+- **A game the viewer plays along:** counting, a limit, a clock. The rule is broken (seven!), then broken the other way, so the enemy learns the wrong lesson.
+- **Question at two thirds** ("Now, why would a dead man smile?"), then one small real thing nobody noticed explains it. Every clue was seen before.
+- **The last line is the first line again.**
+- **People talk** in very short lines, joking even in danger. Shouted word in capitals.
+- **Picture:** one place for nearly the whole film, strong light, things break and fly, camera flies with a bullet or through a gun. Far views soft, people sharp with thick black lines, thin black arms and legs.
+- Looked at on 2 Jan: the goose script was refused ("this doesn't make sense, give me something people will actually want to watch").
