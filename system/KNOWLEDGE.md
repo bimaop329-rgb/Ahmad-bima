@@ -11,7 +11,8 @@ Oopsbolt. Line: "Everything has a strange story". Logo, banner, About text: `cha
 | Heat Melted Everything He Made. Then Heat Saved It | lump of rubber; goods melt in summer; mailbags melt too and he goes to prison for debts; rubber with sulfur on a hot stove; raw egg gets firm | IDEA |
 | This Train Was So Fast, Tunnels Went BOOM | nose of a Japanese bullet train; the arm on the roof screams; tunnels still boom; a kingfisher's beak; cork into a bottle | IDEA |
 | They Invented the Can and Forgot the Opener | tin can; hammer and chisel, bayonets; an opener so dangerous that the shop opens it; a small wheel that rolls round the edge; pizza cutter | IDEA |
-| They Built a Footbridge That Couldn't Handle Feet | bridge; soup | MADE, `videos/wobbly-bridge/`, ready to post |
+| They Built a Footbridge That Couldn't Handle Feet | bridge; soup | POSTED 1 Jan, 1,360 views after 9 hours |
+| This Skyscraper Kept Dropping Its Windows | one window of the John Hancock Tower, Boston, 1970s; windows fall, plywood goes in, then more trouble; the edge of the double glass was joined too stiffly | IDEA, offered 2 Jan. Check every fact before the script |
 | Scene 1 of "Laughed At" as an upright Short | the owner's wish (D-062) | waits for the film; `TALL=1` |
 | Six true stories: lost suitcase, the 7-day week, airplane food, London's smell, lifts, the object nobody invented | `channel/long-form-plan.md` (on hold as long videos, so their stories are free) | IDEA, ask the owner |
 
@@ -75,3 +76,10 @@ Shorts: `videos/wobbly-bridge/` (everything), brand pictures `channel/brand/bann
 
 ## Skills
 `original-animated-universe-studio`: the owner's rulebook for long stories. The other 15 in `.claude/skills/` are styles of a free kit (MIT); use one only when the owner asks for that style.
+
+## Two Shorts the owner sent for the next Short (2 Jan 2027)
+Owner: "let's do something similar an an oops moment should be in the video". Seen only as public pictures, numbers and the opening words; the films themselves could not be opened.
+| Short | Numbers on 2 Jan | What to learn (never copy story, people or lines) |
+|---|---|---|
+| The Army in Backwards Armor (n3dsaoyNhUc) | 1.2 million views in 4 days | the first line holds something impossible: men are hit by arrows and smile; the key shouted word is bigger, yellow and a little tilted |
+| Why a glass skyscraper made the doormats smoke (_X74E9l4F5c) | 2.66 million views in 11 days | huge building against a tiny everyday thing; a proud builder opens it, then it goes wrong; bright, clean street |
