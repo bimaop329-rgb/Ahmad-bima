@@ -106,6 +106,18 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 78 | Mom sits at the side, in a corner of the arena, not in the middle | 2028 to 2034: a bench at the wall, place edge_broken |
 | 79 | Face expressions must be accurate (2 Jan 2027) | checked picture by picture beside its line; sad and worried eyes, brows and mouths drawn again in `engine/people/hero.js`; Max in 415 and 418 is afraid, not angry |
 
+### After the first whole film (2 Jan 2027): "I love this story. My God, so good." Everything else is good; one more round for animation, sound and quality, no rush, then it is posted
+| 80 | People who laugh shake "as if they are dummies"; they must laugh like real people, also the ones in the bus | open |
+| 81 | The laughing sounds "like it's coming from a radio": laughs of young teenagers, 14 or 15 years old | open |
+| 82 | The builders: better animation, better quality, real builders' clothes | open |
+| 83 | Bus: the brother's head turned backwards without his body. Whoever turns round turns his body | open |
+| 84 | The narrator's voice: "not bad, but it will not keep people". Look for a new voice for all long videos | open, samples go to the owner |
+| 85 | In some scenes the camera cuts too fast | open |
+| 86 | Where he faints and wakes up: seen through his own eyes. The lids close and open on what HE sees, from the bed up to his mother; never him and her from a camera in the room with lids over it | open |
+| 87 | One more complete check of quality, animation and sound before posting | open |
+| 88 | The last part (Mom in the arena) is good, but its sound is not: it is an aura farming place, so it needs a real deep "doom" sound | open |
+| 89 | Keep looking for other faults as well | open |
+
 ## Still open, waits for the owner
 The narrator's voice; the calmer way of moving.
 
