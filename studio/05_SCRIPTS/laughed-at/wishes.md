@@ -117,14 +117,14 @@ Made on 1 Jan 2027 from the whole chat, because the owner asked: "study our chat
 | 87 | One more complete check of quality, animation and sound before posting | open |
 | 88 | The last part (Mom in the arena) is good, but its sound is not: it is an aura farming place, so it needs a real deep "doom" sound | open |
 | 90 | The punches "sound like something that is clicking": they must sound like an actual punch; study the videos the owner sent | built: sounds/punch.py, real boxing recordings |
-| 91 | **The most important part:** the fight looks like a "cartoon cardboard fight". It must be a real one, as in anime and films: the camera moves while they fight, close-ups of them, better movement and quality. "Has to be really, really good" | open |
+| 91 | **The most important part:** the fight looks like a "cartoon cardboard fight". It must be a real one, as in anime and films: the camera moves while they fight, close-ups of them, better movement and quality. "Has to be really, really good" | built: every blow from scene 12 to 16 has a flying camera |
 | 92 | Sent a video with five fight movements: study the PUNCHES only, how they move and how they sound. "This is what we'll use." More videos will follow | open |
 | 93 | Sent a second fight video: "Look at the moves. Maybe this can be his final move" (or part of it). "The other character will not just stand though [...] He will block, the grave will also block, he will do other things, grave will also try and fight". "Study it very, very well" | open |
 | 94 | "Just make it more interesting, bro. Make the camera shots better. Make the movements of the characters better. But that fight was good. It's just a little bit better." So: the sequence of the fight stays, camera and movement get better | open |
 | 95 | The end of the fight: "he just punches him, and he goes. No. [...] Actually defeat him and Grave should lose. Like a sore loser, like a normal loser." Grave never vanishes into the tunnel: he is beaten, lies there, and everybody sees it | built: 1611 to 1613, and he sits beaten in the pictures after it |
-| 96 | "Don't forget the voice": the narrator AND the characters must be very clear (2 Jan) | open |
-| 97 | Good sound effects, in the whole film (2 Jan) | open |
-| 98 | Hospital, where the baby's heart is looked after and the brother stands there: the small people ("looks like a baby and it has a beard") are wrong, make them big; his FATHER stands there instead (2 Jan) | open |
+| 96 | "Don't forget the voice": the narrator AND the characters must be very clear (2 Jan) | built: `clear()` in `sound.py`, every line at least 13 dB over the rest |
+| 97 | Good sound effects, in the whole film (2 Jan) | built: effects louder in quiet scenes, new punches, laughs, doom |
+| 98 | Hospital, where the baby's heart is looked after and the brother stands there: the small people ("looks like a baby and it has a beard") are wrong, make them big; his FATHER stands there instead (2 Jan) | built: 2002, 2003 with Dad, a nurse, children in beds; `young` crowds have no beards |
 | 89 | Keep looking for other faults as well | open |
 
 ## Still open, waits for the owner
