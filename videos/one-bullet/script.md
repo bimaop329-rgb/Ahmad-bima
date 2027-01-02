@@ -1,5 +1,19 @@
 # He Had One Bullet for Four Outlaws
 
+## Version 3 (2 Jan: the ending is the owner's own)
+Everything as in version 2 until "Two. WHAM!", then:
+
+And the boss? He runs into the strongest house in town. He locks the door, and throws the key out of the window. "Ha! You can't get me now!"
+The kid looks up at the sign. JAIL.
+So he fills a glass with water, and goes to see the boss.
+"But... but you MISSED!"
+The kid licks his lollipop. "Did I?"
+SPLASH!
+"Oops."
+
+The owner's words: "I love this ending, but we can make it better. He runs to jail, and then the kid sees that he's in jail, and he goes to get water ... He goes to the jail and sees the boss, and the boss says, but you missed ... and said, did I? Then the boy throws the glass of water on the boss and said, oops. And it can end like that."
+The saloon ending is out: "It doesn't really make sense." The water for the glass comes from the broken tower, which he broke himself.
+
 ## Version 2 (2 Jan, after "we can make the story better"; approved by the owner 2 Jan: "I like it.")
 This kid took on four outlaws with one bullet. And he MISSED!
 You see, it's four grown men against one little boy. And his only bullet just flew past the boss's hat. Ping!
